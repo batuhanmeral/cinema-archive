@@ -162,3 +162,57 @@ describe('rule requirements', () => {
     expect(rulesNeedWikidataGenres(contents.slice(0, 1))).toBe(false)
   })
 })
+
+describe('buildCollections hand lists', () => {
+  const us = content('us', { countries: ['US'] })
+
+  it('adds a hand film the rule does not match, but never an excluded one', () => {
+    const films = [
+      makeFilm({ tmdbId: 1, year: 1950, countries: ['US'] }),
+      makeFilm({ tmdbId: 2, year: 1940, countries: ['FR'] }),
+      makeFilm({ tmdbId: 3, year: 1960, countries: ['FR'] }),
+    ]
+    const { collections, sizes } = buildCollections(
+      [{ ...us, rule: { countries: ['US'], excludeTmdbIds: [3] } }],
+      films,
+      () => noFacts,
+      new Map([['us', [2, 3]]]),
+    )
+    expect(collections[0]?.filmIds).toEqual([2, 1])
+    expect(sizes.get('us')).toBe(2)
+  })
+
+  it('keeps hand films under the cap, fills the rest by votes and counts the union', () => {
+    const films = Array.from({ length: COLLECTION_MAX_FILMS + 1 }, (_, i) =>
+      makeFilm({ tmdbId: i + 1, year: 1900 + i, voteCount: 1000 - i, countries: ['US'] }),
+    )
+    const lowest = [COLLECTION_MAX_FILMS, COLLECTION_MAX_FILMS + 1]
+    const { collections, sizes } = buildCollections(
+      [us],
+      [...films, makeFilm({ tmdbId: 500, year: 2100, voteCount: 0, countries: ['FR'] })],
+      () => noFacts,
+      new Map([['us', [...lowest, 500]]]),
+    )
+    const ids = collections[0]?.filmIds ?? []
+    expect(ids).toHaveLength(COLLECTION_MAX_FILMS)
+    expect(ids).toEqual(expect.arrayContaining([...lowest, 500]))
+    expect(ids).not.toContain(98)
+    expect(ids).toEqual(
+      [...ids]
+        .sort((a, b) => a - b)
+        .filter((id) => id !== 500)
+        .concat(500),
+    )
+    expect(sizes.get('us')).toBe(COLLECTION_MAX_FILMS + 2)
+  })
+
+  it('ignores a hand id that is not a published film', () => {
+    const { collections } = buildCollections(
+      [us],
+      [makeFilm({ tmdbId: 1, countries: ['US'] })],
+      () => noFacts,
+      new Map([['us', [99]]]),
+    )
+    expect(collections[0]?.filmIds).toEqual([1])
+  })
+})

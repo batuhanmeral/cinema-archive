@@ -5,6 +5,7 @@ import { loadPipelineEnv } from './env'
 import { createHttpClient } from './lib/http'
 import {
   collectionContentFileSchema,
+  collectionListsFileSchema,
   matchFixesFileSchema,
   movementContentFileSchema,
   movementListsFileSchema,
@@ -52,6 +53,11 @@ async function main(): Promise<void> {
     'collections.json',
     collectionContentFileSchema,
   )
+  const collectionLists = await readContent(
+    CONTENT_DIR,
+    'collection-lists.json',
+    collectionListsFileSchema,
+  )
   const yesilcam = await readContent(CONTENT_DIR, 'yesilcam.json', yesilcamFileSchema)
   const prev = await readPreviousState(DATA_DIR)
   const clock = new Date()
@@ -71,6 +77,7 @@ async function main(): Promise<void> {
     movements,
     movementLists,
     collections,
+    collectionLists,
     yesilcam,
     prevLock: prev.lock,
     prevPeople: prev.people,

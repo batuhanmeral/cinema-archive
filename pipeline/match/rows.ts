@@ -1,5 +1,5 @@
 import { HttpError } from '../lib/http'
-import type { MatchFix, MovementList } from '../schemas'
+import type { CollectionList, MatchFix, MovementList } from '../schemas'
 import type { TmdbMovie, TmdbSearchHit } from '../sources/tmdb'
 import type { CultListEntry } from '../sources/wikipedia'
 import { movieDirectors, movieYear } from '../transform/film'
@@ -128,6 +128,37 @@ export function movementListRows(
     ),
     list,
   }))
+}
+
+export const COLLECTION_LISTS_PAGE = 'content/collection-lists.json'
+
+export type CollectionRow = { row: CultListEntry; list: CollectionList; tmdbId?: number }
+
+export function collectionListRows(list: CollectionList): CollectionRow[] {
+  return list.films.map((film) => ({
+    row: handRow(
+      film,
+      `${list.source}:${list.collection}:${film.title} (${film.year})`,
+      COLLECTION_LISTS_PAGE,
+    ),
+    list,
+    tmdbId: film.tmdbId,
+  }))
+}
+
+// tmdbId verilen satır aramaya ve düzeltme listesine girmez; film doğrudan yüklenir.
+export async function decideCollectionRow(
+  { row, tmdbId }: CollectionRow,
+  deps: RowDeps,
+  load: MovieLoader,
+): Promise<RowResult> {
+  if (tmdbId === undefined) return decideRow(row, deps, load, [])
+  const movie = await load(tmdbId)
+  if (!movie) throw new Error(`TMDB movie ${tmdbId} for "${row.wikiTitle}" does not exist`)
+  const decision: MatchDecision = movie.adult
+    ? { kind: 'adult', tmdbId }
+    : { kind: 'matched', tmdbId, via: 'fix' }
+  return { row, decision }
 }
 
 export const yesilcamListRow = (film: ListFilm): CultListEntry =>

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { HttpError } from './lib/http'
 import { type ImportDeps, runImport } from './run-import'
-import type { CollectionContent, MovementContent, MovementList } from './schemas'
+import type { CollectionContent, CollectionList, MovementContent, MovementList } from './schemas'
 import type { TmdbMovie } from './sources/tmdb'
 import type { CultListEntry } from './sources/wikipedia'
 
@@ -76,6 +76,7 @@ function fakeDeps(overrides: Partial<ImportDeps> = {}): ImportDeps {
     movements: [],
     movementLists: [],
     collections: [],
+    collectionLists: [],
     yesilcam: [],
     prevLock: null,
     prevPeople: null,
@@ -939,6 +940,94 @@ describe('runImport movements, yesilcam and collections', () => {
       ['zone', 2],
       ['empty', 0],
       ['genre', 1],
+    ])
+  })
+})
+
+describe('runImport collection hand lists', () => {
+  const giallo = collection('giallo', { countries: ['IT'] })
+  const redList = (films: CollectionList['films']): CollectionList[] => [
+    { collection: 'giallo', source: 'owner', films },
+  ]
+  const deepRed = movie(700, {
+    title: 'Deep Red',
+    original_title: 'Profondo Rosso',
+    release_date: '1975-03-07',
+    production_countries: [{ iso_3166_1: 'IT' }],
+  })
+
+  it('throws when a collection list names an unknown collection', async () => {
+    const deps = fakeDeps({
+      collections: [giallo],
+      collectionLists: [
+        { collection: 'x', source: 'owner', films: [{ title: 'A', year: 1970, directors: [] }] },
+      ],
+    })
+    await expect(runImport(deps)).rejects.toThrow('Collection list for unknown collection "x"')
+  })
+
+  it('locks a search-matched row under collection:<slug> and adds it to the collection', async () => {
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, deepRed),
+        collections: [giallo],
+        collectionLists: redList([{ title: 'Deep Red', year: 1975, directors: [] }]),
+        searchMovies: async (query) => searchHit({ 'Deep Red': { id: 700, year: 1975 } }, query),
+      }),
+    )
+    expect(out.lock.films.find((e) => e.tmdbId === 700)?.sources).toEqual(['collection:giallo'])
+    expect(out.collections.find((c) => c.slug === 'giallo')?.filmIds).toEqual([700])
+    expect(out.report.groups.collections).toMatchObject([
+      { slug: 'giallo', films: 1, candidates: 1, added: [700] },
+    ])
+    expect(out.report.counts.listRows).toBe(2)
+  })
+
+  it('loads a tmdbId row directly without searching', async () => {
+    let searches = 0
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, deepRed),
+        collections: [giallo],
+        collectionLists: redList([{ title: 'Whatever', year: 1900, directors: [], tmdbId: 700 }]),
+        searchMovies: async () => {
+          searches += 1
+          return []
+        },
+      }),
+    )
+    expect(searches).toBe(0)
+    expect(out.collections[0]?.filmIds).toEqual([700])
+  })
+
+  it('reports an adult tmdbId row as excluded and fails on a missing one', async () => {
+    const adult = movie(701, { adult: true, release_date: '1975-01-01' })
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, adult),
+        collections: [giallo],
+        collectionLists: redList([{ title: 'X', year: 1975, directors: [], tmdbId: 701 }]),
+      }),
+    )
+    expect(out.report.adultExcluded.map((a) => a.tmdbId)).toEqual([701])
+    expect(out.films.some((f) => f.tmdbId === 701)).toBe(false)
+    const missing = fakeDeps({
+      collections: [giallo],
+      collectionLists: redList([{ title: 'X', year: 1975, directors: [], tmdbId: 9999 }]),
+    })
+    await expect(runImport(missing)).rejects.toThrow(/9999/)
+  })
+
+  it('puts an unmatched row in review and still succeeds', async () => {
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, deepRed),
+        collections: [giallo, collection('it', { countries: ['IT'] })],
+        collectionLists: redList([{ title: 'Nowhere', year: 1977, directors: [] }]),
+      }),
+    )
+    expect(out.report.review).toMatchObject([
+      { wikiTitle: 'owner:giallo:Nowhere (1977)', reason: 'unmatched' },
     ])
   })
 })
