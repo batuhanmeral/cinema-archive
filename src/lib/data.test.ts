@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
-import { makeCollection, makeFilm, makeMovement, makePerson } from '@/data/fixtures'
+import { makeCollection, makeFilm, makeMovement, makePerson, makePersonPage } from '@/data/fixtures'
 import { createDataStore } from './data'
 
 let root: string
@@ -18,7 +18,11 @@ beforeEach(() => {
   mkdirSync(join(dirs.dataDir, 'films'), { recursive: true })
   mkdirSync(dirs.contentDir)
   writeJson(join(dirs.dataDir, 'films', 'stalker-1979.json'), makeFilm())
-  writeJson(join(dirs.dataDir, 'people.json'), [makePerson()])
+  writeJson(join(dirs.dataDir, 'people.json'), [
+    makePerson(),
+    makePerson({ tmdbId: 2, name: 'Two', slug: 'two' }),
+  ])
+  writeJson(join(dirs.dataDir, 'person-pages.json'), [makePersonPage()])
   writeJson(join(dirs.dataDir, 'genres.json'), [
     { id: 878, tr: 'Bilim-Kurgu', en: 'Science Fiction' },
   ])
@@ -102,5 +106,25 @@ describe('createDataStore', () => {
   it('throws naming the file when a file is not JSON', () => {
     writeFileSync(join(dirs.dataDir, 'people.json'), '{')
     expect(() => createDataStore(dirs).people()).toThrow(/people\.json/)
+  })
+
+  it('keeps a person slug only when the person has a page', () => {
+    const store = createDataStore(dirs)
+    expect(store.people().get(8452)?.slug).toBe('andrei-tarkovsky')
+    expect(store.people().get(2)?.slug).toBeNull()
+    expect(store.personBySlug('andrei-tarkovsky')?.tmdbId).toBe(8452)
+    expect(store.personBySlug('two')).toBeUndefined()
+    expect(store.personBySlug('../people')).toBeUndefined()
+  })
+
+  it('maps person pages by id', () => {
+    const store = createDataStore(dirs)
+    expect(store.personPages().get(8452)?.born).toBe('1932-04-04')
+    expect(store.personPages().has(2)).toBe(false)
+  })
+
+  it('throws naming the file when person-pages.json is invalid', () => {
+    writeJson(join(dirs.dataDir, 'person-pages.json'), [{ tmdbId: 1 }])
+    expect(() => createDataStore(dirs).personPages()).toThrow(/person-pages\.json/)
   })
 })

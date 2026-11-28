@@ -35,10 +35,8 @@ function PersonTile({ person }: { person: PersonCard }) {
       {/* Kırpma bağlantının kendisinde: kapsayıcıdaki overflow odak çizgisini keserdi. */}
       <p className="mt-2 text-xs font-semibold md:mt-3 md:text-[13px]">
         {person.href ? (
-          // Kişi sayfaları M5'e kadar yok; ön yükleme 404 gürültüsü üretmesin.
           <Link
             href={person.href}
-            prefetch={false}
             className="block truncate transition-colors duration-150 group-hover:text-accent after:absolute after:inset-0"
           >
             {person.name}

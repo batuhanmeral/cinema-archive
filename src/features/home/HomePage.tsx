@@ -63,7 +63,6 @@ export function HomePage({ view, locale }: { view: HomeView; locale: Locale }) {
             label={t.all.directors}
             shortLabel={t.allShort}
             sectionName={t.sections.directors}
-            prefetch={false}
           />
         }
       >

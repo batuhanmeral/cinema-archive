@@ -31,10 +31,8 @@ export function PortraitCard({
       {/* Kırpma bağlantının kendisinde: kapsayıcıdaki overflow odak çizgisini keserdi. */}
       <p className="mt-2 text-[13px] font-semibold md:mt-3 md:text-sm">
         {href ? (
-          // Kişi sayfaları M5'e kadar yok; ön yükleme 404 gürültüsü üretmesin.
           <Link
             href={href}
-            prefetch={false}
             className="block truncate transition-colors duration-150 group-hover:text-accent after:absolute after:inset-0"
           >
             {name}

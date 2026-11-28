@@ -10,6 +10,7 @@ import {
   genresFileSchema,
   movementsFileSchema,
   peopleFileSchema,
+  personPagesFileSchema,
   themesFileSchema,
   type AwardGroup,
   type Collection,
@@ -17,6 +18,7 @@ import {
   type Genre,
   type Movement,
   type Person,
+  type PersonPage,
   type Theme,
 } from '@/data/schemas'
 import { buildMembership, type Membership } from './membership'
@@ -25,7 +27,10 @@ export type DataStore = {
   films(): Film[]
   filmBySlug(slug: string): Film | undefined
   filmById(id: number): Film | undefined
+  // slug yalnızca sayfası olan kişide dolu; rezerve edilmiş slug sayfasızda null döner.
   people(): Map<number, Person>
+  personPages(): Map<number, PersonPage>
+  personBySlug(slug: string): Person | undefined
   genres(): Map<number, Genre>
   themes(): Map<number, Theme>
   awardGroups(): AwardGroup[]
@@ -81,6 +86,27 @@ export function createDataStore(dirs: { dataDir: string; contentDir: string }): 
       .map(readFilm),
   )
   const filmsById = once(() => indexBy(films(), (film) => film.tmdbId))
+  const personPages = once(() =>
+    indexBy(
+      readJsonFile(join(dirs.dataDir, 'person-pages.json'), personPagesFileSchema),
+      (page) => page.tmdbId,
+    ),
+  )
+  const people = once(() => {
+    const pages = personPages()
+    return indexBy(
+      readJsonFile(join(dirs.dataDir, 'people.json'), peopleFileSchema).map((record): Person =>
+        pages.has(record.tmdbId) ? record : { ...record, slug: null },
+      ),
+      (person) => person.tmdbId,
+    )
+  })
+  const peopleBySlug = once(
+    () =>
+      new Map(
+        [...people().values()].flatMap((person) => (person.slug ? [[person.slug, person]] : [])),
+      ),
+  )
   const movements = once(() =>
     readJsonFile(join(dirs.dataDir, 'movements.json'), movementsFileSchema),
   )
@@ -97,9 +123,9 @@ export function createDataStore(dirs: { dataDir: string; contentDir: string }): 
       return readFilm(slug)
     },
     filmById: (id) => filmsById().get(id),
-    people: once(() =>
-      indexBy(readJsonFile(join(dirs.dataDir, 'people.json'), peopleFileSchema), (p) => p.tmdbId),
-    ),
+    people,
+    personPages,
+    personBySlug: (slug) => peopleBySlug().get(slug),
     genres: once(() =>
       indexBy(readJsonFile(join(dirs.dataDir, 'genres.json'), genresFileSchema), (g) => g.id),
     ),

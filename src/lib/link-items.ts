@@ -2,8 +2,7 @@ import type { Genre, Person, Theme } from '@/data/schemas'
 import type { Locale } from '@/lib/i18n/locale'
 import { archiveHref, personHref, type ArchiveFilter } from '@/lib/i18n/routes'
 
-// prefetch: false, sayfası henüz olmayan hedefler içindir (kişi M5).
-export type LinkItem = { text: string; href?: string; prefetch?: false }
+export type LinkItem = { text: string; href?: string }
 
 // Tüm arşiv bağlantıları buradan geçer; arşiv sayfası var, varsayılan prefetch geçerli.
 export function archiveLink(locale: Locale, filter: ArchiveFilter, text: string): LinkItem {
@@ -12,7 +11,7 @@ export function archiveLink(locale: Locale, filter: ArchiveFilter, text: string)
 
 export function personLink(person: Person, locale: Locale): LinkItem {
   return person.slug
-    ? { text: person.name, href: personHref(locale, person.slug), prefetch: false }
+    ? { text: person.name, href: personHref(locale, person.slug) }
     : { text: person.name }
 }
 

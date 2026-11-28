@@ -179,7 +179,7 @@ describe('buildMovementView', () => {
 
   it('links pioneers only when they have a page', () => {
     expect(row(view, 'pioneers')?.items).toEqual([
-      { text: 'Jean-Luc Godard', href: '/person/jean-luc-godard', prefetch: false },
+      { text: 'Jean-Luc Godard', href: '/person/jean-luc-godard' },
       { text: 'François Truffaut' },
     ])
   })
@@ -194,7 +194,6 @@ describe('buildMovementView', () => {
     expect(row(view, 'faces')?.items[0]).toEqual({
       text: 'Anna Karina',
       href: '/person/anna-karina',
-      prefetch: false,
     })
   })
 
