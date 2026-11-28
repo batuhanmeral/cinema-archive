@@ -1,0 +1,196 @@
+{
+  "tmdbId": 20115,
+  "slug": "opera-1987",
+  "year": 1987,
+  "runtime": 107,
+  "originalTitle": "Opera",
+  "title": {
+    "en": "Opera",
+    "tr": "Opera"
+  },
+  "overview": {
+    "en": "A young opera singer is stalked by a deranged fan bent on killing the people associated with her to claim her for himself.",
+    "tr": "Sahnelerde fırtına gibi esen genç, alımlı bir opera sanatçısı... Ve ona delicesine bir tutkuyla hayran, saplantılı, sadist, manyak bir takıntılı hayran... Dario Argento, 1987 tarihli bu filminde, korku ve gerilim sineması tutkunlarını \"Terör Operası\"nın gösterimine davet ediyor. Sahnelenecek olan bu operada başrolde \"Kötülük\" var. \"Gore\" unsurların ve çığlıkların başa baş gittiği bu klasik film \"irkilmek isteyenler için\" biçilmiş kaftan."
+  },
+  "poster": {
+    "tr": "/v5VBvSVu2sWLAmyQhKQwBV5aPJA.jpg",
+    "en": "/fkapnheoyL65PlOwtjr5vpZRVJQ.jpg"
+  },
+  "backdrops": [
+    "/lzN8U1hlAXjkvTkLxqa9OJ5b8aP.jpg",
+    "/pOgpnY0gAZJszfUxbMnuYKsqQJB.jpg",
+    "/xC4aCWACt8qTUiAWbFMn5de92Vj.jpg",
+    "/vSxozHq5I60QEqFxPEZXSWDEPxk.jpg",
+    "/rVDVfENtKMstCXkaDCa8kP8QHL0.jpg",
+    "/q7eYnpoGBJtXs3m603JAR4GnOVq.jpg",
+    "/ra1EvNROISBw3sx3AFlPmiKYAHU.jpg",
+    "/jh1TMz3AUe40HbCigQ7weCDEW0d.jpg",
+    "/hC6NixrFHNLmw2IawiTs7mYvWht.jpg",
+    "/v0ESC0xG4PKQSOgld7Q2MPJGdQS.jpg"
+  ],
+  "trailerKey": "58UOa2b29tc",
+  "genreIds": [
+    27,
+    9648,
+    53
+  ],
+  "keywordIds": [
+    2199,
+    12570,
+    15127,
+    164920,
+    361094
+  ],
+  "countries": [
+    "IT"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "ADC Films",
+    "Cecchi Gori Group Tiger Cinematografica",
+    "C.G. Silver Film"
+  ],
+  "crew": [
+    {
+      "personId": 37317,
+      "job": "composer"
+    },
+    {
+      "personId": 1431,
+      "job": "composer"
+    },
+    {
+      "personId": 11847,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 4668,
+      "job": "writer"
+    },
+    {
+      "personId": 4955,
+      "job": "producer"
+    },
+    {
+      "personId": 15055,
+      "job": "composer"
+    },
+    {
+      "personId": 4955,
+      "job": "writer"
+    },
+    {
+      "personId": 4955,
+      "job": "director"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 122178,
+      "character": "Betty",
+      "order": 0
+    },
+    {
+      "personId": 11854,
+      "character": "Marco",
+      "order": 1
+    },
+    {
+      "personId": 27398,
+      "character": "Inspector Alan Santini",
+      "order": 2
+    },
+    {
+      "personId": 44959,
+      "character": "Mira",
+      "order": 3
+    },
+    {
+      "personId": 65750,
+      "character": "Giulia",
+      "order": 4
+    },
+    {
+      "personId": 228167,
+      "character": "Marion",
+      "order": 5
+    },
+    {
+      "personId": 18687,
+      "character": "Stefano",
+      "order": 6
+    },
+    {
+      "personId": 101130,
+      "character": "Signora Albertini",
+      "order": 7
+    },
+    {
+      "personId": 149954,
+      "character": "Baddini (as Antonio Juorio)",
+      "order": 8
+    },
+    {
+      "personId": 103122,
+      "character": "Alma's mother",
+      "order": 9
+    },
+    {
+      "personId": 1088138,
+      "character": "Alma",
+      "order": 10
+    },
+    {
+      "personId": 103052,
+      "character": "Maurizio, the raven trainer",
+      "order": 11
+    },
+    {
+      "personId": 1088140,
+      "character": "Maria, the assistant director",
+      "order": 12
+    },
+    {
+      "personId": 1088142,
+      "character": "Miro",
+      "order": 13
+    },
+    {
+      "personId": 1050339,
+      "character": "Cop #1",
+      "order": 14
+    },
+    {
+      "personId": 103184,
+      "character": "Mara Czekova's assistant",
+      "order": 15
+    },
+    {
+      "personId": 238041,
+      "character": "Cop #2",
+      "order": 16
+    },
+    {
+      "personId": 1573992,
+      "character": "Lady Macbeth (soprano) (singing voice)",
+      "order": 17
+    },
+    {
+      "personId": 1316134,
+      "character": "Macbeth (bass) (singing voice)",
+      "order": 18
+    },
+    {
+      "personId": 4955,
+      "character": "Narrator (Italian version) (voice) (uncredited)",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 559,
+  "sources": [
+    "collection:giallo"
+  ]
+}

@@ -12,7 +12,7 @@
   {
     "id": 9826,
     "name": "murder",
-    "films": 231
+    "films": 236
   },
   {
     "id": 187056,
@@ -22,7 +22,7 @@
   {
     "id": 242,
     "name": "new york city",
-    "films": 124
+    "films": 125
   },
   {
     "id": 9748,
@@ -110,6 +110,11 @@
     "films": 66
   },
   {
+    "id": 10714,
+    "name": "serial killer",
+    "films": 66
+  },
+  {
     "id": 1956,
     "name": "world war ii",
     "films": 65
@@ -130,6 +135,11 @@
     "films": 64
   },
   {
+    "id": 236,
+    "name": "suicide",
+    "films": 64
+  },
+  {
     "id": 9672,
     "name": "based on true story",
     "films": 64
@@ -138,11 +148,6 @@
     "id": 155493,
     "name": "campy",
     "films": 64
-  },
-  {
-    "id": 236,
-    "name": "suicide",
-    "films": 63
   },
   {
     "id": 6149,
@@ -175,11 +180,6 @@
     "films": 59
   },
   {
-    "id": 10714,
-    "name": "serial killer",
-    "films": 59
-  },
-  {
     "id": 10683,
     "name": "coming of age",
     "films": 58
@@ -200,13 +200,13 @@
     "films": 54
   },
   {
-    "id": 779,
-    "name": "martial arts",
-    "films": 53
-  },
-  {
     "id": 13006,
     "name": "torture",
+    "films": 54
+  },
+  {
+    "id": 779,
+    "name": "martial arts",
     "films": 53
   },
   {
@@ -275,14 +275,14 @@
     "films": 46
   },
   {
-    "id": 311315,
-    "name": "dramatic",
+    "id": 703,
+    "name": "detective",
     "films": 45
   },
   {
-    "id": 703,
-    "name": "detective",
-    "films": 44
+    "id": 311315,
+    "name": "dramatic",
+    "films": 45
   },
   {
     "id": 34079,
@@ -325,6 +325,11 @@
     "films": 42
   },
   {
+    "id": 6259,
+    "name": "psychopath",
+    "films": 41
+  },
+  {
     "id": 12377,
     "name": "zombie",
     "films": 41
@@ -333,6 +338,11 @@
     "id": 207883,
     "name": "1940s",
     "films": 41
+  },
+  {
+    "id": 1326,
+    "name": "infidelity",
+    "films": 40
   },
   {
     "id": 1706,
@@ -350,6 +360,11 @@
     "films": 40
   },
   {
+    "id": 12339,
+    "name": "slasher",
+    "films": 40
+  },
+  {
     "id": 14760,
     "name": "scientist",
     "films": 40
@@ -360,28 +375,18 @@
     "films": 40
   },
   {
-    "id": 1326,
-    "name": "infidelity",
-    "films": 39
-  },
-  {
-    "id": 6259,
-    "name": "psychopath",
-    "films": 39
-  },
-  {
     "id": 179430,
     "name": "aftercreditsstinger",
     "films": 39
   },
   {
-    "id": 12339,
-    "name": "slasher",
-    "films": 38
-  },
-  {
     "id": 9717,
     "name": "based on comic",
+    "films": 37
+  },
+  {
+    "id": 10292,
+    "name": "gore",
     "films": 37
   },
   {
@@ -405,8 +410,8 @@
     "films": 36
   },
   {
-    "id": 10292,
-    "name": "gore",
+    "id": 5340,
+    "name": "investigation",
     "films": 36
   },
   {
@@ -422,11 +427,6 @@
   {
     "id": 616,
     "name": "witch",
-    "films": 35
-  },
-  {
-    "id": 5340,
-    "name": "investigation",
     "films": 35
   },
   {
@@ -472,6 +472,11 @@
   {
     "id": 10125,
     "name": "mad scientist",
+    "films": 34
+  },
+  {
+    "id": 12570,
+    "name": "whodunit",
     "films": 34
   },
   {
@@ -595,6 +600,11 @@
     "films": 29
   },
   {
+    "id": 10776,
+    "name": "marijuana",
+    "films": 29
+  },
+  {
     "id": 11100,
     "name": "giant monster",
     "films": 29
@@ -607,6 +617,11 @@
   {
     "id": 179431,
     "name": "duringcreditsstinger",
+    "films": 29
+  },
+  {
+    "id": 189921,
+    "name": "video nasty",
     "films": 29
   },
   {
@@ -665,18 +680,13 @@
     "films": 28
   },
   {
-    "id": 10776,
-    "name": "marijuana",
-    "films": 28
-  },
-  {
     "id": 15001,
     "name": "demon",
     "films": 28
   },
   {
-    "id": 189921,
-    "name": "video nasty",
+    "id": 15106,
+    "name": "psychiatrist",
     "films": 28
   },
   {
@@ -710,11 +720,6 @@
     "films": 27
   },
   {
-    "id": 12570,
-    "name": "whodunit",
-    "films": 27
-  },
-  {
     "id": 13005,
     "name": "doctor",
     "films": 27
@@ -727,11 +732,6 @@
   {
     "id": 13065,
     "name": "soldier",
-    "films": 27
-  },
-  {
-    "id": 15106,
-    "name": "psychiatrist",
     "films": 27
   },
   {
@@ -805,6 +805,11 @@
     "films": 25
   },
   {
+    "id": 1936,
+    "name": "blackmail",
+    "films": 25
+  },
+  {
     "id": 4129,
     "name": "widow",
     "films": 25
@@ -835,6 +840,11 @@
     "films": 25
   },
   {
+    "id": 10180,
+    "name": "male homosexuality",
+    "films": 25
+  },
+  {
     "id": 11612,
     "name": "hospital",
     "films": 25
@@ -850,6 +860,11 @@
     "films": 25
   },
   {
+    "id": 41329,
+    "name": "mental illness",
+    "films": 25
+  },
+  {
     "id": 156866,
     "name": "based on short story",
     "films": 25
@@ -860,8 +875,18 @@
     "films": 25
   },
   {
+    "id": 178649,
+    "name": "voyeurism",
+    "films": 25
+  },
+  {
     "id": 207317,
     "name": "christmas",
+    "films": 25
+  },
+  {
+    "id": 309029,
+    "name": "psychological drama",
     "films": 25
   },
   {
@@ -880,11 +905,6 @@
     "films": 24
   },
   {
-    "id": 10180,
-    "name": "male homosexuality",
-    "films": 24
-  },
-  {
     "id": 10229,
     "name": "singer",
     "films": 24
@@ -900,11 +920,6 @@
     "films": 24
   },
   {
-    "id": 41329,
-    "name": "mental illness",
-    "films": 24
-  },
-  {
     "id": 162846,
     "name": "ghost",
     "films": 24
@@ -912,11 +927,6 @@
   {
     "id": 164246,
     "name": "nostalgic",
-    "films": 24
-  },
-  {
-    "id": 178649,
-    "name": "voyeurism",
     "films": 24
   },
   {
@@ -935,11 +945,6 @@
     "films": 24
   },
   {
-    "id": 309029,
-    "name": "psychological drama",
-    "films": 24
-  },
-  {
     "id": 325766,
     "name": "antagonistic",
     "films": 24
@@ -952,11 +957,6 @@
   {
     "id": 1612,
     "name": "spacecraft",
-    "films": 23
-  },
-  {
-    "id": 1936,
-    "name": "blackmail",
     "films": 23
   },
   {
@@ -1355,6 +1355,11 @@
     "films": 18
   },
   {
+    "id": 588,
+    "name": "rome, italy",
+    "films": 18
+  },
+  {
     "id": 726,
     "name": "drug abuse",
     "films": 18
@@ -1455,8 +1460,8 @@
     "films": 17
   },
   {
-    "id": 588,
-    "name": "rome, italy",
+    "id": 459,
+    "name": "sexual obsession",
     "films": 17
   },
   {
@@ -1487,6 +1492,11 @@
   {
     "id": 10873,
     "name": "school",
+    "films": 17
+  },
+  {
+    "id": 11181,
+    "name": "decapitation",
     "films": 17
   },
   {
@@ -1557,11 +1567,6 @@
   {
     "id": 428,
     "name": "nurse",
-    "films": 16
-  },
-  {
-    "id": 459,
-    "name": "sexual obsession",
     "films": 16
   },
   {
@@ -1642,11 +1647,6 @@
   {
     "id": 10909,
     "name": "lawyer",
-    "films": 16
-  },
-  {
-    "id": 11181,
-    "name": "decapitation",
     "films": 16
   },
   {
@@ -1740,6 +1740,11 @@
     "films": 15
   },
   {
+    "id": 131,
+    "name": "italy",
+    "films": 15
+  },
+  {
     "id": 388,
     "name": "scotland",
     "films": 15
@@ -1770,8 +1775,18 @@
     "films": 15
   },
   {
+    "id": 1003,
+    "name": "photographer",
+    "films": 15
+  },
+  {
     "id": 1533,
     "name": "isolation",
+    "films": 15
+  },
+  {
+    "id": 1583,
+    "name": "mass murder",
     "films": 15
   },
   {
@@ -1885,11 +1900,6 @@
     "films": 15
   },
   {
-    "id": 131,
-    "name": "italy",
-    "films": 14
-  },
-  {
     "id": 526,
     "name": "rebel",
     "films": 14
@@ -1897,11 +1907,6 @@
   {
     "id": 586,
     "name": "new jersey",
-    "films": 14
-  },
-  {
-    "id": 1003,
-    "name": "photographer",
     "films": 14
   },
   {
@@ -1927,11 +1932,6 @@
   {
     "id": 1501,
     "name": "allegory",
-    "films": 14
-  },
-  {
-    "id": 1583,
-    "name": "mass murder",
     "films": 14
   },
   {
@@ -2005,8 +2005,18 @@
     "films": 14
   },
   {
+    "id": 14805,
+    "name": "maniac",
+    "films": 14
+  },
+  {
     "id": 14857,
     "name": "juvenile delinquent",
+    "films": 14
+  },
+  {
+    "id": 15127,
+    "name": "killer",
     "films": 14
   },
   {
@@ -2415,8 +2425,18 @@
     "films": 12
   },
   {
+    "id": 10124,
+    "name": "laboratory",
+    "films": 12
+  },
+  {
     "id": 10541,
     "name": "curse",
+    "films": 12
+  },
+  {
+    "id": 10941,
+    "name": "disappearance",
     "films": 12
   },
   {
@@ -2457,16 +2477,6 @@
   {
     "id": 14794,
     "name": "lust",
-    "films": 12
-  },
-  {
-    "id": 14805,
-    "name": "maniac",
-    "films": 12
-  },
-  {
-    "id": 15127,
-    "name": "killer",
     "films": 12
   },
   {
@@ -2527,6 +2537,11 @@
   {
     "id": 325823,
     "name": "harsh",
+    "films": 12
+  },
+  {
+    "id": 361094,
+    "name": "giallo",
     "films": 12
   },
   {
@@ -2635,6 +2650,11 @@
     "films": 11
   },
   {
+    "id": 6844,
+    "name": "stalker",
+    "films": 11
+  },
+  {
     "id": 8181,
     "name": "swimming pool",
     "films": 11
@@ -2645,18 +2665,8 @@
     "films": 11
   },
   {
-    "id": 10124,
-    "name": "laboratory",
-    "films": 11
-  },
-  {
     "id": 10818,
     "name": "author",
-    "films": 11
-  },
-  {
-    "id": 10941,
-    "name": "disappearance",
     "films": 11
   },
   {
@@ -2687,6 +2697,11 @@
   {
     "id": 33424,
     "name": "cynical",
+    "films": 11
+  },
+  {
+    "id": 33699,
+    "name": "policeman",
     "films": 11
   },
   {
@@ -2950,11 +2965,6 @@
     "films": 10
   },
   {
-    "id": 6844,
-    "name": "stalker",
-    "films": 10
-  },
-  {
     "id": 7376,
     "name": "princess",
     "films": 10
@@ -3027,11 +3037,6 @@
   {
     "id": 15208,
     "name": "biting",
-    "films": 10
-  },
-  {
-    "id": 33699,
-    "name": "policeman",
     "films": 10
   },
   {
@@ -3270,6 +3275,11 @@
     "films": 9
   },
   {
+    "id": 2564,
+    "name": "wheelchair",
+    "films": 9
+  },
+  {
     "id": 2754,
     "name": "trauma",
     "films": 9
@@ -3445,6 +3455,11 @@
     "films": 9
   },
   {
+    "id": 15479,
+    "name": "fashion",
+    "films": 9
+  },
+  {
     "id": 33626,
     "name": "millionaire",
     "films": 9
@@ -3507,6 +3522,11 @@
   {
     "id": 209220,
     "name": "live action and animation",
+    "films": 9
+  },
+  {
+    "id": 233450,
+    "name": "proto-slasher",
     "films": 9
   },
   {
@@ -3705,8 +3725,8 @@
     "films": 8
   },
   {
-    "id": 2564,
-    "name": "wheelchair",
+    "id": 2393,
+    "name": "adoption",
     "films": 8
   },
   {
@@ -3782,6 +3802,11 @@
   {
     "id": 5086,
     "name": "telekinesis",
+    "films": 8
+  },
+  {
+    "id": 5159,
+    "name": "tourist",
     "films": 8
   },
   {
@@ -3912,11 +3937,6 @@
   {
     "id": 15354,
     "name": "struggle for survival",
-    "films": 8
-  },
-  {
-    "id": 15479,
-    "name": "fashion",
     "films": 8
   },
   {
@@ -4070,11 +4090,6 @@
     "films": 8
   },
   {
-    "id": 233450,
-    "name": "proto-slasher",
-    "films": 8
-  },
-  {
     "id": 240422,
     "name": "wonder",
     "films": 8
@@ -4175,11 +4190,6 @@
     "films": 8
   },
   {
-    "id": 361094,
-    "name": "giallo",
-    "films": 8
-  },
-  {
     "id": 384156,
     "name": "blood and gore",
     "films": 8
@@ -4257,6 +4267,11 @@
   {
     "id": 919,
     "name": "smoking",
+    "films": 7
+  },
+  {
+    "id": 924,
+    "name": "italian",
     "films": 7
   },
   {
@@ -4397,11 +4412,6 @@
   {
     "id": 2337,
     "name": "pedophilia",
-    "films": 7
-  },
-  {
-    "id": 2393,
-    "name": "adoption",
     "films": 7
   },
   {
@@ -4560,6 +4570,11 @@
     "films": 7
   },
   {
+    "id": 4320,
+    "name": "lover",
+    "films": 7
+  },
+  {
     "id": 4617,
     "name": "insurance fraud",
     "films": 7
@@ -4592,11 +4607,6 @@
   {
     "id": 5144,
     "name": "matter of life and death",
-    "films": 7
-  },
-  {
-    "id": 5159,
-    "name": "tourist",
     "films": 7
   },
   {
@@ -4817,6 +4827,11 @@
   {
     "id": 13043,
     "name": "dating",
+    "films": 7
+  },
+  {
+    "id": 13112,
+    "name": "murderer",
     "films": 7
   },
   {
@@ -5165,11 +5180,6 @@
     "films": 6
   },
   {
-    "id": 924,
-    "name": "italian",
-    "films": 6
-  },
-  {
     "id": 974,
     "name": "bank",
     "films": 6
@@ -5470,11 +5480,6 @@
     "films": 6
   },
   {
-    "id": 4320,
-    "name": "lover",
-    "films": 6
-  },
-  {
     "id": 4378,
     "name": "striptease",
     "films": 6
@@ -5710,11 +5715,6 @@
     "films": 6
   },
   {
-    "id": 13112,
-    "name": "murderer",
-    "films": 6
-  },
-  {
     "id": 13125,
     "name": "sadist",
     "films": 6
@@ -5842,6 +5842,11 @@
   {
     "id": 156205,
     "name": "concert film",
+    "films": 6
+  },
+  {
+    "id": 157758,
+    "name": "axe murder",
     "films": 6
   },
   {
@@ -6425,6 +6430,11 @@
     "films": 5
   },
   {
+    "id": 2199,
+    "name": "opera",
+    "films": 5
+  },
+  {
     "id": 2217,
     "name": "rain",
     "films": 5
@@ -6472,6 +6482,11 @@
   {
     "id": 2752,
     "name": "ranch",
+    "films": 5
+  },
+  {
+    "id": 2771,
+    "name": "octopus",
     "films": 5
   },
   {
@@ -6985,6 +7000,11 @@
     "films": 5
   },
   {
+    "id": 14818,
+    "name": "model",
+    "films": 5
+  },
+  {
     "id": 14852,
     "name": "poker game",
     "films": 5
@@ -7170,11 +7190,6 @@
     "films": 5
   },
   {
-    "id": 157758,
-    "name": "axe murder",
-    "films": 5
-  },
-  {
     "id": 158455,
     "name": "oppression",
     "films": 5
@@ -7240,6 +7255,11 @@
     "films": 5
   },
   {
+    "id": 165288,
+    "name": "misogynist",
+    "films": 5
+  },
+  {
     "id": 165369,
     "name": "sailing ship",
     "films": 5
@@ -7272,6 +7292,11 @@
   {
     "id": 170356,
     "name": "outsider",
+    "films": 5
+  },
+  {
+    "id": 170865,
+    "name": "child kidnapping",
     "films": 5
   },
   {
@@ -7880,13 +7905,13 @@
     "films": 4
   },
   {
-    "id": 2158,
-    "name": "maze",
+    "id": 2147,
+    "name": "claustrophobia",
     "films": 4
   },
   {
-    "id": 2199,
-    "name": "opera",
+    "id": 2158,
+    "name": "maze",
     "films": 4
   },
   {
@@ -8025,11 +8050,6 @@
     "films": 4
   },
   {
-    "id": 2771,
-    "name": "octopus",
-    "films": 4
-  },
-  {
     "id": 2853,
     "name": "mediterranean",
     "films": 4
@@ -8137,6 +8157,11 @@
   {
     "id": 3508,
     "name": "underwear",
+    "films": 4
+  },
+  {
+    "id": 3530,
+    "name": "prague, czech republic",
     "films": 4
   },
   {
@@ -8720,11 +8745,6 @@
     "films": 4
   },
   {
-    "id": 14818,
-    "name": "model",
-    "films": 4
-  },
-  {
     "id": 14831,
     "name": "stabbing",
     "films": 4
@@ -8980,6 +9000,11 @@
     "films": 4
   },
   {
+    "id": 157714,
+    "name": "sadistic torture",
+    "films": 4
+  },
+  {
     "id": 157791,
     "name": "self mutilation",
     "films": 4
@@ -9100,6 +9125,11 @@
     "films": 4
   },
   {
+    "id": 164920,
+    "name": "opera singer",
+    "films": 4
+  },
+  {
     "id": 165086,
     "name": "star crossed lovers",
     "films": 4
@@ -9107,11 +9137,6 @@
   {
     "id": 165100,
     "name": "young love",
-    "films": 4
-  },
-  {
-    "id": 165288,
-    "name": "misogynist",
     "films": 4
   },
   {
@@ -9137,11 +9162,6 @@
   {
     "id": 170418,
     "name": "public humiliation",
-    "films": 4
-  },
-  {
-    "id": 170865,
-    "name": "child kidnapping",
     "films": 4
   },
   {
@@ -9227,6 +9247,11 @@
   {
     "id": 182677,
     "name": "sea battle",
+    "films": 4
+  },
+  {
+    "id": 183953,
+    "name": "madman",
     "films": 4
   },
   {
@@ -9607,6 +9632,11 @@
   {
     "id": 257783,
     "name": "2010s",
+    "films": 4
+  },
+  {
+    "id": 259982,
+    "name": "psychotronic film",
     "films": 4
   },
   {
@@ -10120,11 +10150,6 @@
     "films": 3
   },
   {
-    "id": 2147,
-    "name": "claustrophobia",
-    "films": 3
-  },
-  {
     "id": 2187,
     "name": "riot",
     "films": 3
@@ -10295,6 +10320,11 @@
     "films": 3
   },
   {
+    "id": 3125,
+    "name": "razor",
+    "films": 3
+  },
+  {
     "id": 3126,
     "name": "ant",
     "films": 3
@@ -10402,11 +10432,6 @@
   {
     "id": 3497,
     "name": "hot air balloon",
-    "films": 3
-  },
-  {
-    "id": 3530,
-    "name": "prague, czech republic",
     "films": 3
   },
   {
@@ -11355,6 +11380,11 @@
     "films": 3
   },
   {
+    "id": 13078,
+    "name": "skinny dipping",
+    "films": 3
+  },
+  {
     "id": 13083,
     "name": "rape and murder",
     "films": 3
@@ -11825,11 +11855,6 @@
     "films": 3
   },
   {
-    "id": 157714,
-    "name": "sadistic torture",
-    "films": 3
-  },
-  {
     "id": 158012,
     "name": "ape man",
     "films": 3
@@ -12030,6 +12055,11 @@
     "films": 3
   },
   {
+    "id": 161814,
+    "name": "psycho killer",
+    "films": 3
+  },
+  {
     "id": 161893,
     "name": "cyclops",
     "films": 3
@@ -12115,11 +12145,6 @@
     "films": 3
   },
   {
-    "id": 164920,
-    "name": "opera singer",
-    "films": 3
-  },
-  {
     "id": 165137,
     "name": "school dance",
     "films": 3
@@ -12167,6 +12192,11 @@
   {
     "id": 166726,
     "name": "female villain",
+    "films": 3
+  },
+  {
+    "id": 167198,
+    "name": "fashion show",
     "films": 3
   },
   {
@@ -12422,11 +12452,6 @@
   {
     "id": 183787,
     "name": "alien monster",
-    "films": 3
-  },
-  {
-    "id": 183953,
-    "name": "madman",
     "films": 3
   },
   {
@@ -12820,6 +12845,11 @@
     "films": 3
   },
   {
+    "id": 207556,
+    "name": "blind man",
+    "films": 3
+  },
+  {
     "id": 207697,
     "name": "accountant",
     "films": 3
@@ -12957,6 +12987,11 @@
   {
     "id": 223089,
     "name": "giant crab",
+    "films": 3
+  },
+  {
+    "id": 223521,
+    "name": "dark romance",
     "films": 3
   },
   {
@@ -13225,11 +13260,6 @@
     "films": 3
   },
   {
-    "id": 259982,
-    "name": "psychotronic film",
-    "films": 3
-  },
-  {
     "id": 260426,
     "name": "self destructiveness",
     "films": 3
@@ -13242,6 +13272,11 @@
   {
     "id": 262778,
     "name": "southwest desert",
+    "films": 3
+  },
+  {
+    "id": 262826,
+    "name": "ax",
     "films": 3
   },
   {
@@ -14522,11 +14557,6 @@
   {
     "id": 3124,
     "name": "cloud",
-    "films": 2
-  },
-  {
-    "id": 3125,
-    "name": "razor",
     "films": 2
   },
   {
@@ -16485,11 +16515,6 @@
     "films": 2
   },
   {
-    "id": 13078,
-    "name": "skinny dipping",
-    "films": 2
-  },
-  {
     "id": 13159,
     "name": "chinese",
     "films": 2
@@ -17850,11 +17875,6 @@
     "films": 2
   },
   {
-    "id": 161814,
-    "name": "psycho killer",
-    "films": 2
-  },
-  {
     "id": 161849,
     "name": "projectionist",
     "films": 2
@@ -18212,11 +18232,6 @@
   {
     "id": 167193,
     "name": "male model",
-    "films": 2
-  },
-  {
-    "id": 167198,
-    "name": "fashion show",
     "films": 2
   },
   {
@@ -19785,11 +19800,6 @@
     "films": 2
   },
   {
-    "id": 207556,
-    "name": "blind man",
-    "films": 2
-  },
-  {
     "id": 207567,
     "name": "satyr",
     "films": 2
@@ -20317,11 +20327,6 @@
   {
     "id": 222802,
     "name": "amnesiac",
-    "films": 2
-  },
-  {
-    "id": 223521,
-    "name": "dark romance",
     "films": 2
   },
   {
@@ -21147,11 +21152,6 @@
   {
     "id": 262272,
     "name": "czech resistance",
-    "films": 2
-  },
-  {
-    "id": 262826,
-    "name": "ax",
     "films": 2
   },
   {
@@ -23937,6 +23937,11 @@
   {
     "id": 4056,
     "name": "custody battle",
+    "films": 1
+  },
+  {
+    "id": 4058,
+    "name": "eye ball",
     "films": 1
   },
   {
@@ -26730,6 +26735,11 @@
     "films": 1
   },
   {
+    "id": 10376,
+    "name": "homicidal",
+    "films": 1
+  },
+  {
     "id": 10395,
     "name": "piracy",
     "films": 1
@@ -27757,6 +27767,11 @@
   {
     "id": 14882,
     "name": "ontario, canada",
+    "films": 1
+  },
+  {
+    "id": 14901,
+    "name": "body mutilation",
     "films": 1
   },
   {
@@ -32425,6 +32440,11 @@
     "films": 1
   },
   {
+    "id": 173224,
+    "name": "multiple murder",
+    "films": 1
+  },
+  {
     "id": 173251,
     "name": "forced prostitution",
     "films": 1
@@ -36217,6 +36237,11 @@
   {
     "id": 200808,
     "name": "negotiation",
+    "films": 1
+  },
+  {
+    "id": 200957,
+    "name": "degenerate",
     "films": 1
   },
   {
@@ -42485,6 +42510,11 @@
     "films": 1
   },
   {
+    "id": 251762,
+    "name": "genetic disorder",
+    "films": 1
+  },
+  {
     "id": 251773,
     "name": "dante alighieri",
     "films": 1
@@ -44160,6 +44190,11 @@
     "films": 1
   },
   {
+    "id": 273865,
+    "name": "research scientist",
+    "films": 1
+  },
+  {
     "id": 274297,
     "name": "defense lawyer",
     "films": 1
@@ -45642,6 +45677,11 @@
   {
     "id": 301117,
     "name": "kink",
+    "films": 1
+  },
+  {
+    "id": 301129,
+    "name": "behavioral genetics",
     "films": 1
   },
   {

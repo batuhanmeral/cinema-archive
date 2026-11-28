@@ -1,15 +1,20 @@
 {
-  "generatedAt": "2026-11-27T02:20:33.935Z",
+  "generatedAt": "2026-11-27T09:33:51.314Z",
   "counts": {
-    "listRows": 2982,
-    "films": 3135,
-    "added": 0,
+    "listRows": 2994,
+    "films": 3147,
+    "added": 1,
     "missingFromSources": 0,
     "review": 0,
     "adultExcluded": 11,
     "skipped": 8
   },
-  "added": [],
+  "added": [
+    {
+      "tmdbId": 30874,
+      "slug": "the-new-york-ripper-1982"
+    }
+  ],
   "missingFromSources": [],
   "review": [],
   "adultExcluded": [
@@ -237,18 +242,8 @@
         "slug": "silent-cinema-masterpieces",
         "films": 100,
         "candidates": 111,
-        "added": [
-          175323,
-          151342,
-          189671,
-          189699
-        ],
-        "removed": [
-          250676,
-          47590,
-          189684,
-          128090
-        ]
+        "added": [],
+        "removed": []
       },
       {
         "slug": "classic-hollywood",
@@ -269,15 +264,7 @@
         "films": 54,
         "candidates": 54,
         "added": [],
-        "removed": [
-          188344,
-          184508,
-          189486,
-          250676,
-          47590,
-          189684,
-          128090
-        ]
+        "removed": []
       },
       {
         "slug": "film-noir",
@@ -291,9 +278,7 @@
         "films": 87,
         "candidates": 87,
         "added": [],
-        "removed": [
-          396461
-        ]
+        "removed": []
       },
       {
         "slug": "spaghetti-western",
@@ -314,25 +299,15 @@
         "films": 43,
         "candidates": 43,
         "added": [],
-        "removed": [
-          2644,
-          16269,
-          40346,
-          57663,
-          47423,
-          13345,
-          11647,
-          14310,
-          12289,
-          48492,
-          44865
-        ]
+        "removed": []
       },
       {
         "slug": "giallo",
-        "films": 9,
-        "candidates": 9,
-        "added": [],
+        "films": 21,
+        "candidates": 21,
+        "added": [
+          30874
+        ],
         "removed": []
       },
       {
@@ -382,9 +357,7 @@
         "films": 72,
         "candidates": 72,
         "added": [],
-        "removed": [
-          47423
-        ]
+        "removed": []
       },
       {
         "slug": "cyberpunk-and-dystopia",
@@ -412,14 +385,12 @@
         "films": 78,
         "candidates": 78,
         "added": [],
-        "removed": [
-          291270
-        ]
+        "removed": []
       },
       {
         "slug": "1980s-slasher",
-        "films": 21,
-        "candidates": 21,
+        "films": 22,
+        "candidates": 22,
         "added": [],
         "removed": []
       },

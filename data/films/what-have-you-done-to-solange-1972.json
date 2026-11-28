@@ -1,0 +1,203 @@
+{
+  "tmdbId": 6591,
+  "slug": "what-have-you-done-to-solange-1972",
+  "year": 1972,
+  "runtime": 107,
+  "originalTitle": "Cosa avete fatto a Solange?",
+  "title": {
+    "en": "What Have You Done to Solange?",
+    "tr": "Cosa avete fatto a Solange?"
+  },
+  "overview": {
+    "en": "After several Catholic school pupils are murdered, a teacher who is having an affair with one of his students becomes a suspect. When other gruesome murders start occurring shortly thereafter, the teacher suspects that he may be the cause of them.",
+    "tr": null
+  },
+  "poster": {
+    "tr": "/eMwcPwaqPckzR0c312v0eCyfQ5U.jpg",
+    "en": "/eMwcPwaqPckzR0c312v0eCyfQ5U.jpg"
+  },
+  "backdrops": [
+    "/ggBsBaVMXU5i6ouc64GIyPudlHb.jpg",
+    "/5J2ijG7v68e1BfoXG5JOQ9dQPgi.jpg",
+    "/f1NU1VSBmTHgb1McyEzAT3Djwix.jpg",
+    "/hTBkzbXnVQV5U7gR5r3r29pkQIE.jpg",
+    "/uObNyQTExliHKfVtGo5NXvRivlB.jpg",
+    "/2MS2Do1gYcBujTg4IKC11o3HybH.jpg",
+    "/6vTcuMzDNt3dTZ5uoHLdeNKws5A.jpg",
+    "/eyFTz0Ef3lTx7J5zqUDSvbG6AlS.jpg",
+    "/aEG49yEhQew3UZb0rZNRQipcKvU.jpg",
+    "/mouhhroQNzOkwwSmb0nqs7tsC8r.jpg"
+  ],
+  "trailerKey": "Yw7xtSuXkYk",
+  "genreIds": [
+    9648,
+    53,
+    27
+  ],
+  "keywordIds": [
+    1326,
+    459,
+    10714,
+    165288,
+    223521,
+    309029,
+    361094
+  ],
+  "countries": [
+    "DE",
+    "IT"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "Italian International Film",
+    "Clodio Cinematografica",
+    "Rialto Film"
+  ],
+  "crew": [
+    {
+      "personId": 14268,
+      "job": "director"
+    },
+    {
+      "personId": 50623,
+      "job": "writer"
+    },
+    {
+      "personId": 14268,
+      "job": "writer"
+    },
+    {
+      "personId": 1241428,
+      "job": "writer"
+    },
+    {
+      "personId": 50629,
+      "job": "producer"
+    },
+    {
+      "personId": 50630,
+      "job": "producer"
+    },
+    {
+      "personId": 18504,
+      "job": "producer"
+    },
+    {
+      "personId": 1259,
+      "job": "composer"
+    },
+    {
+      "personId": 31775,
+      "job": "cinematographer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 21181,
+      "character": "Enrico Rosseni",
+      "order": 0
+    },
+    {
+      "personId": 18545,
+      "character": "Herta Rosseni",
+      "order": 1
+    },
+    {
+      "personId": 50625,
+      "character": "Elizabeth Seccles",
+      "order": 2
+    },
+    {
+      "personId": 16818,
+      "character": "Inspector Barth",
+      "order": 3
+    },
+    {
+      "personId": 26598,
+      "character": "Professor Bascombe",
+      "order": 4
+    },
+    {
+      "personId": 50626,
+      "character": "Brenda Pilchard",
+      "order": 5
+    },
+    {
+      "personId": 45471,
+      "character": "Solange Beauregard",
+      "order": 6
+    },
+    {
+      "personId": 5564,
+      "character": "Mrs. Erickson",
+      "order": 7
+    },
+    {
+      "personId": 1071993,
+      "character": "Mr. Erickson",
+      "order": 8
+    },
+    {
+      "personId": 50627,
+      "character": "Janet Bryant",
+      "order": 9
+    },
+    {
+      "personId": 50628,
+      "character": "Helen Edmonds",
+      "order": 10
+    },
+    {
+      "personId": 142271,
+      "character": "Enrico's Landlord",
+      "order": 11
+    },
+    {
+      "personId": 43242,
+      "character": "Father Webber",
+      "order": 12
+    },
+    {
+      "personId": 5818,
+      "character": "Mr. Newton",
+      "order": 13
+    },
+    {
+      "personId": 101118,
+      "character": "Ruth Holden",
+      "order": 14
+    },
+    {
+      "personId": 2615021,
+      "character": "Mr. Bryant",
+      "order": 15
+    },
+    {
+      "personId": 1461015,
+      "character": "Father Herbert",
+      "order": 16
+    },
+    {
+      "personId": 44435,
+      "character": "Mr. Leach, the Headmaster",
+      "order": 17
+    },
+    {
+      "personId": 27390,
+      "character": "Susan, a Student",
+      "order": 18
+    },
+    {
+      "personId": 31775,
+      "character": "CID Officer w / The Daily Telegraph (uncredited)",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 163,
+  "sources": [
+    "collection:giallo"
+  ]
+}
