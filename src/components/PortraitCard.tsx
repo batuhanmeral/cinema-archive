@@ -11,11 +11,14 @@ export function PortraitCard({
   href,
   profilePath,
   note,
+  reason,
 }: {
   name: string
   href?: string
   profilePath: string | null
   note: string
+  // Varsa notun altında vurgu renginde tek satır (ör. benzer kişi gerekçesi).
+  reason?: string
 }) {
   return (
     <div className="group relative">
@@ -42,6 +45,7 @@ export function PortraitCard({
         )}
       </p>
       <p className="truncate text-xs text-muted">{note}</p>
+      {reason ? <p className="mt-0.5 truncate text-xs text-accent">{reason}</p> : null}
     </div>
   )
 }

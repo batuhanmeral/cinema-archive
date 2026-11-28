@@ -74,6 +74,19 @@ export type Messages = {
     columns: { number: string; film: string; role: string; genre: string; theme: string }
     filmCount: (n: number) => string
     born: (year: string) => string
+    similar: {
+      directors: string
+      actors: string
+      filmCount: (n: number) => string
+      reasons: {
+        movement: string
+        actor: (name: string) => string
+        composer: (name: string) => string
+        cinematographer: (name: string) => string
+        film: (title: string) => string
+        director: (name: string) => string
+      }
+    }
   }
   home: {
     sections: { movements: string; collections: string; archive: string; directors: string }
@@ -207,6 +220,19 @@ export const messages: Record<Locale, Messages> = {
       columns: { number: 'Sıra', film: 'Film', role: 'Görevi', genre: 'Tür', theme: 'Tema' },
       filmCount: (n) => `Arşivde ${count('tr', n)} film`,
       born: (year) => `${year} doğumlu`,
+      similar: {
+        directors: 'Benzer yönetmenler',
+        actors: 'Benzer oyuncular',
+        filmCount: (n) => `${n} film`,
+        reasons: {
+          movement: 'Aynı akım',
+          actor: (name) => `Ortak oyuncu: ${name}`,
+          composer: (name) => `Ortak müzisyen: ${name}`,
+          cinematographer: (name) => `Ortak görüntü yönetmeni: ${name}`,
+          film: (title) => `Aynı film: ${title}`,
+          director: (name) => `Ortak yönetmen: ${name}`,
+        },
+      },
     },
     home: {
       sections: {
@@ -355,6 +381,19 @@ export const messages: Record<Locale, Messages> = {
       columns: { number: 'No.', film: 'Film', role: 'Role', genre: 'Genre', theme: 'Theme' },
       filmCount: (n) => `${count('en', n)} ${n === 1 ? 'film' : 'films'} in the archive`,
       born: (year) => `born ${year}`,
+      similar: {
+        directors: 'Similar directors',
+        actors: 'Similar actors',
+        filmCount: (n) => (n === 1 ? '1 film' : `${n} films`),
+        reasons: {
+          movement: 'Same movement',
+          actor: (name) => `Shared actor: ${name}`,
+          composer: (name) => `Shared composer: ${name}`,
+          cinematographer: (name) => `Shared cinematographer: ${name}`,
+          film: (title) => `Same film: ${title}`,
+          director: (name) => `Shared director: ${name}`,
+        },
+      },
     },
     home: {
       sections: {

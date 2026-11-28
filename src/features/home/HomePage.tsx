@@ -2,7 +2,7 @@ import { FilmSection } from '@/components/FilmSection'
 import { TmdbCredit } from '@/components/TmdbCredit'
 import type { Locale } from '@/lib/i18n/locale'
 import { messages } from '@/lib/i18n/messages'
-import { archiveHref, collectionsHref, movementsHref } from '@/lib/i18n/routes'
+import { archiveHref, collectionsHref, directorsHref, movementsHref } from '@/lib/i18n/routes'
 import { ArchiveRail } from './components/ArchiveRail'
 import { CollectionPicks } from './components/CollectionPicks'
 import { DirectorRail } from './components/DirectorRail'
@@ -59,7 +59,7 @@ export function HomePage({ view, locale }: { view: HomeView; locale: Locale }) {
         title={t.sections.directors}
         action={
           <SectionLink
-            href={`${locale === 'en' ? '/en' : ''}/directors`}
+            href={directorsHref(locale)}
             label={t.all.directors}
             shortLabel={t.allShort}
             sectionName={t.sections.directors}

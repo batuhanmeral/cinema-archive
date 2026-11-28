@@ -42,6 +42,10 @@ export function movementsHref(locale: Locale): string {
   return localePath(locale, ['movements'])
 }
 
+export function directorsHref(locale: Locale): string {
+  return localePath(locale, ['directors'])
+}
+
 export function collectionHref(locale: Locale, slug: string): string {
   return localePath(locale, ['collection', slug])
 }

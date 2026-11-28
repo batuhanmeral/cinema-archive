@@ -3,7 +3,8 @@ import type { Film, Person } from '@/data/schemas'
 import { store } from '@/lib/data'
 import type { Locale } from '@/lib/i18n/locale'
 import { texts } from '@/lib/texts/store'
-import { buildPersonView, type PersonView } from './view-model'
+import { similarPeople, type SimilarPerson } from './similar'
+import { buildPersonView, type PersonView, type PersonViewContext } from './view-model'
 
 // Kişi başına bütün filmleri taramamak için dizin bir kez kurulur (binlerce sayfa).
 let filmsByPerson: Map<number, Film[]> | undefined
@@ -33,9 +34,9 @@ export function personBySlug(slug: string): Person | undefined {
   return store.personBySlug(slug)
 }
 
-export function personView(person: Person, locale: Locale): PersonView {
-  return buildPersonView(person, locale, {
-    films: personFilms(person.tmdbId),
+function context(person: Person, locale: Locale, films: Film[]): PersonViewContext {
+  return {
+    films,
     people: store.people(),
     pages: store.personPages(),
     genres: store.genres(),
@@ -43,5 +44,14 @@ export function personView(person: Person, locale: Locale): PersonView {
     movements: store.movements(),
     countriesInArchive: countriesInArchive(),
     bio: person.slug ? texts.personBio(person.slug, locale) : null,
-  })
+  }
+}
+
+export function personView(person: Person, locale: Locale): PersonView {
+  return buildPersonView(person, locale, context(person, locale, personFilms(person.tmdbId)))
+}
+
+// Benzer kişiler bütün arşivi görür; dizin `similar.ts` içinde bir kez kurulur.
+export function personSimilar(person: Person, locale: Locale): SimilarPerson[] {
+  return similarPeople(person, context(person, locale, store.films()), locale)
 }
