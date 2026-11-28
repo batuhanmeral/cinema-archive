@@ -16,6 +16,11 @@ type FilmIndexKey =
   | 'cinematographer'
   | 'composer'
 
+export type PersonRoleKey =
+  'director' | 'writer' | 'producer' | 'cinematographer' | 'composer' | 'actor'
+
+type PersonIndexKey = 'born' | 'died' | 'country' | 'roles' | 'movements'
+
 type MovementIndexKey = 'years' | 'country' | 'pioneers' | 'faces' | 'cinematography'
 
 export type SimilarReasonKey =
@@ -60,6 +65,15 @@ export type Messages = {
     others: string
     all: string
     filmCount: (n: number) => string
+  }
+  person: {
+    roles: Record<PersonRoleKey, string>
+    index: Record<PersonIndexKey, string>
+    about: string
+    films: string
+    columns: { number: string; film: string; role: string; genre: string; theme: string }
+    filmCount: (n: number) => string
+    born: (year: string) => string
   }
   home: {
     sections: { movements: string; collections: string; archive: string; directors: string }
@@ -171,6 +185,28 @@ export const messages: Record<Locale, Messages> = {
       others: 'Diğer koleksiyonlar',
       all: 'Tüm koleksiyonlar',
       filmCount: (n) => `${n} film`,
+    },
+    person: {
+      roles: {
+        director: 'Yönetmen',
+        writer: 'Senaryo',
+        producer: 'Yapımcı',
+        cinematographer: 'Görüntü',
+        composer: 'Müzik',
+        actor: 'Oyuncu',
+      },
+      index: {
+        born: 'Doğum',
+        died: 'Ölüm',
+        country: 'Ülke',
+        roles: 'Görevleri',
+        movements: 'Akımlar',
+      },
+      about: 'Hakkında',
+      films: 'Filmleri',
+      columns: { number: 'Sıra', film: 'Film', role: 'Görevi', genre: 'Tür', theme: 'Tema' },
+      filmCount: (n) => `Arşivde ${count('tr', n)} film`,
+      born: (year) => `${year} doğumlu`,
     },
     home: {
       sections: {
@@ -297,6 +333,28 @@ export const messages: Record<Locale, Messages> = {
       others: 'Other collections',
       all: 'All collections',
       filmCount: (n) => (n === 1 ? '1 film' : `${n} films`),
+    },
+    person: {
+      roles: {
+        director: 'Director',
+        writer: 'Writer',
+        producer: 'Producer',
+        cinematographer: 'Cinematography',
+        composer: 'Music',
+        actor: 'Actor',
+      },
+      index: {
+        born: 'Born',
+        died: 'Died',
+        country: 'Country',
+        roles: 'Roles',
+        movements: 'Movements',
+      },
+      about: 'About',
+      films: 'Films',
+      columns: { number: 'No.', film: 'Film', role: 'Role', genre: 'Genre', theme: 'Theme' },
+      filmCount: (n) => `${count('en', n)} ${n === 1 ? 'film' : 'films'} in the archive`,
+      born: (year) => `born ${year}`,
     },
     home: {
       sections: {

@@ -23,6 +23,7 @@ beforeEach(() => {
     makePerson({ tmdbId: 2, name: 'Two', slug: 'two' }),
   ])
   writeJson(join(dirs.dataDir, 'person-pages.json'), [makePersonPage()])
+  writeJson(join(dirs.contentDir, 'person-fact-fixes.json'), [])
   writeJson(join(dirs.dataDir, 'genres.json'), [
     { id: 878, tr: 'Bilim-Kurgu', en: 'Science Fiction' },
   ])
@@ -126,5 +127,26 @@ describe('createDataStore', () => {
   it('throws naming the file when person-pages.json is invalid', () => {
     writeJson(join(dirs.dataDir, 'person-pages.json'), [{ tmdbId: 1 }])
     expect(() => createDataStore(dirs).personPages()).toThrow(/person-pages\.json/)
+  })
+
+  it('applies a fact fix over only the given fields', () => {
+    writeJson(join(dirs.contentDir, 'person-fact-fixes.json'), [
+      { tmdbId: 8452, reason: 'test', deathPlace: { tr: 'Rolle', en: 'Rolle' } },
+    ])
+    expect(createDataStore(dirs).personPages().get(8452)).toEqual(
+      makePersonPage({ deathPlace: { tr: 'Rolle', en: 'Rolle' } }),
+    )
+  })
+
+  it('throws when a fact fix names a person without a page', () => {
+    writeJson(join(dirs.contentDir, 'person-fact-fixes.json'), [
+      { tmdbId: 2, reason: 'test', died: '2000' },
+    ])
+    expect(() => createDataStore(dirs).personPages()).toThrow(/person-fact-fixes\.json.*2/)
+  })
+
+  it('throws when a fact fix has no reason', () => {
+    writeJson(join(dirs.contentDir, 'person-fact-fixes.json'), [{ tmdbId: 8452, reason: '' }])
+    expect(() => createDataStore(dirs).personPages()).toThrow(/person-fact-fixes\.json/)
   })
 })

@@ -70,6 +70,15 @@ export const personPageSchema = z.object({
 })
 export type PersonPage = z.infer<typeof personPageSchema>
 
+// Wikidata'daki yanlış bir bilgiyi elle düzeltir; yalnızca verilen alanlar değişir.
+export const personFactFixSchema = personPageSchema
+  .omit({ tmdbId: true })
+  .partial()
+  .extend({ tmdbId: idSchema, reason: nonEmptySchema })
+  .strict()
+export type PersonFactFix = z.infer<typeof personFactFixSchema>
+export const personFactFixesFileSchema = z.array(personFactFixSchema)
+
 export const genreSchema = z.object({ id: z.number().int(), tr: nonEmptySchema, en: nonEmptySchema })
 export type Genre = z.infer<typeof genreSchema>
 

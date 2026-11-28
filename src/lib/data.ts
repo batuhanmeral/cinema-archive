@@ -10,6 +10,8 @@ import {
   genresFileSchema,
   movementsFileSchema,
   peopleFileSchema,
+  personFactFixesFileSchema,
+  personPageSchema,
   personPagesFileSchema,
   themesFileSchema,
   type AwardGroup,
@@ -86,12 +88,21 @@ export function createDataStore(dirs: { dataDir: string; contentDir: string }): 
       .map(readFilm),
   )
   const filmsById = once(() => indexBy(films(), (film) => film.tmdbId))
-  const personPages = once(() =>
-    indexBy(
+  // Elle düzeltmeler Wikidata bilgisinin üstüne yazılır; sayfası olmayan kişiye düzeltme hata verir.
+  const personPages = once(() => {
+    const pages = indexBy(
       readJsonFile(join(dirs.dataDir, 'person-pages.json'), personPagesFileSchema),
       (page) => page.tmdbId,
-    ),
-  )
+    )
+    const fixesPath = join(dirs.contentDir, 'person-fact-fixes.json')
+    for (const fix of readJsonFile(fixesPath, personFactFixesFileSchema)) {
+      const page = pages.get(fix.tmdbId)
+      if (!page) throw new Error(`${fixesPath}: no person page for tmdbId ${fix.tmdbId}`)
+      // Şema "reason" alanını atar; sonuç yine geçerli bir sayfa kaydıdır.
+      pages.set(fix.tmdbId, personPageSchema.parse({ ...page, ...fix }))
+    }
+    return pages
+  })
   const people = once(() => {
     const pages = personPages()
     return indexBy(
