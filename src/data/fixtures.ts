@@ -1,4 +1,4 @@
-import type { Collection, Film, Movement, Person } from './schemas'
+import type { Collection, Film, Movement, Person, PersonPage } from './schemas'
 
 export function makeFilm(overrides: Partial<Film> = {}): Film {
   return {
@@ -35,6 +35,18 @@ export function makePerson(overrides: Partial<Person> = {}): Person {
     name: 'Andrei Tarkovsky',
     profilePath: '/tarkovsky.jpg',
     slug: 'andrei-tarkovsky',
+    ...overrides,
+  }
+}
+
+export function makePersonPage(overrides: Partial<PersonPage> = {}): PersonPage {
+  return {
+    tmdbId: 8452,
+    born: '1932-04-04',
+    died: '1986-12-29',
+    birthPlace: { tr: 'Zavrajye', en: 'Zavrazhye' },
+    deathPlace: { tr: 'Paris', en: 'Paris' },
+    countries: ['SU'],
     ...overrides,
   }
 }

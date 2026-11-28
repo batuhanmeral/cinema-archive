@@ -45,14 +45,30 @@ export const filmSchema = z.object({
 })
 export type Film = z.infer<typeof filmSchema>
 
-export const personSchema = z.object({
+const personFields = {
   tmdbId: idSchema,
   name: nonEmptySchema,
   profilePath: tmdbPathSchema.nullable(),
   // null değilse kişinin kendi sayfası var.
   slug: slugSchema.nullable(),
-})
+}
+// people.json satırı: slug rezerve edilmiş olabilir (sayfa olmasa da kalıcıdır).
+export const personRecordSchema = z.object(personFields)
+export const personSchema = z.object(personFields)
 export type Person = z.infer<typeof personSchema>
+
+// "1930-12-03", "1930-12" ya da "1930"; daha kaba duyarlık saklanmaz.
+export const partialDateSchema = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/)
+
+export const personPageSchema = z.object({
+  tmdbId: idSchema,
+  born: partialDateSchema.nullable(),
+  died: partialDateSchema.nullable(),
+  birthPlace: localizedSchema.nullable(),
+  deathPlace: localizedSchema.nullable(),
+  countries: z.array(z.string().regex(/^[A-Z]{2}$/)),
+})
+export type PersonPage = z.infer<typeof personPageSchema>
 
 export const genreSchema = z.object({ id: z.number().int(), tr: nonEmptySchema, en: nonEmptySchema })
 export type Genre = z.infer<typeof genreSchema>
@@ -73,7 +89,14 @@ export const awardGroupSchema = z.object({
 })
 export type AwardGroup = z.infer<typeof awardGroupSchema>
 
-export const peopleFileSchema = z.array(personSchema)
+export const peopleFileSchema = z.array(personRecordSchema)
+// Dosyada yer almak sayfası olmak demektir; kimlikler tekil ve artan sıradadır.
+export const personPagesFileSchema = z
+  .array(personPageSchema)
+  .refine(
+    (pages) => pages.every((page, i) => i === 0 || (pages[i - 1] as PersonPage).tmdbId < page.tmdbId),
+    'person pages must be unique and sorted by tmdbId',
+  )
 export const genresFileSchema = z.array(genreSchema)
 export const themesFileSchema = z.array(themeSchema)
 export const awardGroupsFileSchema = z.array(awardGroupSchema)

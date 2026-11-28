@@ -12,7 +12,12 @@ import {
 } from './schemas'
 import { runImport } from './run-import'
 import { fetchGenres, fetchMovie, searchMovies } from './sources/tmdb'
-import { fetchAwardCounts, fetchGenreQids, fetchTmdbIdsForQids } from './sources/wikidata'
+import {
+  fetchAwardCounts,
+  fetchGenreQids,
+  fetchPersonFacts,
+  fetchTmdbIdsForQids,
+} from './sources/wikidata'
 import { fetchCultList, resolveWikidataIds } from './sources/wikipedia'
 import { fetchArticleFilmLinks, fetchCategoryMembers } from './sources/wikipedia-pages'
 import { readPreviousState, writeImportOutput } from './write-output'
@@ -62,6 +67,7 @@ async function main(): Promise<void> {
     categoryMembers: (category) => fetchCategoryMembers(wikipedia, category),
     articleFilmLinks: (article) => fetchArticleFilmLinks(wikipedia, article),
     genreQids: (ids) => fetchGenreQids(wikidata, ids),
+    personFacts: (ids) => fetchPersonFacts(wikidata, ids),
     movements,
     movementLists,
     collections,

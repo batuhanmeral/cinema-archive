@@ -1,4 +1,4 @@
-import type { Collection, Film, Genre, Movement, Person } from '../src/data/schemas'
+import type { Collection, Film, Genre, Movement, Person, PersonPage } from '../src/data/schemas'
 import { gatherCollectionFacts } from './collections/facts'
 import { buildCollections } from './collections/rules'
 import { type MatchedFilm, updateLock } from './lock'
@@ -20,7 +20,7 @@ import {
   type MovementGathering,
   toMovement,
 } from './movements/gather'
-import { buildPeople } from './people'
+import { buildPeople, pageWorthyIds } from './people'
 import type {
   CollectionContent,
   GroupReport,
@@ -35,6 +35,7 @@ import type {
   YesilcamRow,
 } from './schemas'
 import type { TmdbMovie, TmdbSearchHit } from './sources/tmdb'
+import type { PersonFacts } from './sources/wikidata'
 import type { CultListEntry } from './sources/wikipedia'
 import { collectPeople, toFilm } from './transform/film'
 
@@ -49,6 +50,7 @@ export type ImportDeps = {
   categoryMembers(category: string): Promise<string[]>
   articleFilmLinks(article: string): Promise<string[]>
   genreQids(ids: number[]): Promise<Map<number, string[]>>
+  personFacts(ids: number[]): Promise<Map<number, PersonFacts>>
   movements: MovementContent[]
   movementLists: MovementList[]
   collections: CollectionContent[]
@@ -65,6 +67,7 @@ export type ImportDeps = {
 export type ImportOutput = {
   films: Film[]
   people: Person[]
+  personPages: PersonPage[]
   genres: Genre[]
   lock: LockFile
   report: ImportReport
@@ -276,6 +279,15 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
     for (const [id, ref] of collectPeople(movie)) if (!refs.has(id)) refs.set(id, ref)
   }
   const people = buildPeople(films, refs, deps.prevPeople)
+  // Sayfa hak eden her kişi dosyada yer alır; Wikidata'da olgusu yoksa boş kayıtla.
+  const pageIds = [...pageWorthyIds(films)].sort((a, b) => a - b)
+  const facts = await deps.personFacts(pageIds)
+  const personPages = pageIds.map((tmdbId): PersonPage => {
+    const found = facts.get(tmdbId)
+    return found
+      ? { tmdbId, ...found }
+      : { tmdbId, born: null, died: null, birthPlace: null, deathPlace: null, countries: [] }
+  })
   const reportParts = await buildReport(results, load)
   const movementAdults = movementGroups.flatMap(({ gathering }) => gathering.adultExcluded)
   for (const entry of movementAdults) {
@@ -332,6 +344,7 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
   return {
     films,
     people,
+    personPages,
     genres: await deps.fetchGenres(),
     lock,
     report,

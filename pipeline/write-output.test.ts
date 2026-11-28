@@ -2,7 +2,7 @@ import { mkdtemp, readdir, readFile, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { makeFilm, makePerson } from '../src/data/fixtures'
+import { makeFilm, makePerson, makePersonPage } from '../src/data/fixtures'
 import type { ImportOutput } from './run-import'
 import { readPreviousState, writeImportOutput } from './write-output'
 
@@ -10,6 +10,7 @@ function validOutput(overrides: Partial<ImportOutput> = {}): ImportOutput {
   return {
     films: [makeFilm()],
     people: [makePerson()],
+    personPages: [makePersonPage()],
     genres: [{ id: 878, tr: 'Bilim Kurgu', en: 'Science Fiction' }],
     lock: {
       version: 1,
@@ -116,6 +117,21 @@ describe('writeImportOutput', () => {
     expect(await readFile(join(dir, 'people.json'), 'utf8')).toBe(peopleBefore)
   })
 
+  it('writes person-pages.json', async () => {
+    const dir = await tempDir()
+    await writeImportOutput(dir, validOutput())
+    expect(JSON.parse(await readFile(join(dir, 'person-pages.json'), 'utf8'))).toEqual([
+      makePersonPage(),
+    ])
+  })
+
+  it('writes nothing when person pages repeat an id', async () => {
+    const dir = await tempDir()
+    const output = validOutput({ personPages: [makePersonPage(), makePersonPage()] })
+    await expect(writeImportOutput(dir, output)).rejects.toThrow(/person-pages\.json/)
+    expect(await readdir(dir)).toEqual([])
+  })
+
   it('writes nothing when a movement has no films', async () => {
     const dir = await tempDir()
     const [soviet] = validOutput().movements
@@ -135,6 +151,7 @@ describe('writeImportOutput', () => {
       'lock.json',
       'movements.json',
       'people.json',
+      'person-pages.json',
       'reports',
     ])
     expect(await readPreviousState(dir)).toEqual({

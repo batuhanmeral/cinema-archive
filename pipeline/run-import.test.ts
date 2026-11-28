@@ -72,6 +72,7 @@ function fakeDeps(overrides: Partial<ImportDeps> = {}): ImportDeps {
     categoryMembers: async () => [],
     articleFilmLinks: async () => [],
     genreQids: async () => new Map(),
+    personFacts: async () => new Map(),
     movements: [],
     movementLists: [],
     collections: [],
@@ -95,6 +96,72 @@ describe('runImport', () => {
     expect(out.lock.films.map((e) => e.tmdbId)).toEqual([1398])
     expect(out.keywords).toEqual([{ id: 100, name: 'zone', films: 1 }])
     expect(out.report.counts).toMatchObject({ listRows: 1, films: 1, added: 1, review: 0 })
+  })
+
+  it('writes a person page for the director and the 3-film actor only', async () => {
+    const actor = (id: number) => ({
+      id,
+      name: `Actor ${id}`,
+      character: 'X',
+      order: 1,
+      profile_path: null,
+    })
+    const film = (id: number, extra: number[]) =>
+      movie(id, {
+        title: `F${id}`,
+        original_title: `F${id}`,
+        credits: {
+          cast: [actor(900), ...extra.map(actor)],
+          crew: [{ id: 800 + id, name: `Dir ${id}`, job: 'Director', profile_path: null }],
+        },
+      } as Partial<TmdbMovie>)
+    const movies = new Map([
+      [1, film(1, [901])],
+      [2, film(2, [901])],
+      [3, film(3, [])],
+    ])
+    const asked: number[][] = []
+    const out = await runImport(
+      fakeDeps({
+        loadCultList: async () =>
+          [1, 2, 3].map((n) =>
+            entry({ wikiTitle: `F${n}`, title: `F${n}`, directors: [`Dir ${n}`] }),
+          ),
+        resolveWikidataIds: async (titles) => new Map(titles.map((t) => [t, t])),
+        tmdbIdsForQids: async (qids) => new Map(qids.map((q) => [q, [Number(q.slice(1))]])),
+        fetchMovie: async (id) => movies.get(id) as TmdbMovie,
+        personFacts: async (ids) => {
+          asked.push(ids)
+          return new Map([
+            [
+              900,
+              {
+                born: '1930',
+                died: null,
+                birthPlace: null,
+                deathPlace: null,
+                countries: ['FR'],
+              },
+            ],
+          ])
+        },
+      }),
+    )
+    expect(out.personPages.map((p) => p.tmdbId)).toEqual([801, 802, 803, 900])
+    expect(asked).toEqual([[801, 802, 803, 900]])
+    expect(out.personPages.find((p) => p.tmdbId === 900)).toMatchObject({
+      born: '1930',
+      countries: ['FR'],
+    })
+    // Olgusu bulunamayan sayfa hak eden kişi boş kayıtla yer alır.
+    expect(out.personPages.find((p) => p.tmdbId === 801)).toEqual({
+      tmdbId: 801,
+      born: null,
+      died: null,
+      birthPlace: null,
+      deathPlace: null,
+      countries: [],
+    })
   })
 
   it('merges two list rows that resolve to the same TMDB id into one film', async () => {

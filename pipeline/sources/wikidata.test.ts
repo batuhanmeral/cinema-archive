@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
 import type { HttpClient } from '../lib/http'
-import { fetchAwardCounts, fetchGenreQids, fetchTmdbIdsForQids } from './wikidata'
+import { fetchAwardCounts, fetchGenreQids, fetchPersonFacts, fetchTmdbIdsForQids } from './wikidata'
 
 const uri = (qid: string) => ({ type: 'uri', value: `http://www.wikidata.org/entity/${qid}` })
 const lit = (value: string) => ({ type: 'literal', value })
@@ -139,5 +139,121 @@ describe('fetchGenreQids', () => {
     const http = fakeSparql([])
     await expect(fetchGenreQids(http, [0])).rejects.toThrow(/Invalid TMDB id/)
     expect(http.postFormJson).not.toHaveBeenCalled()
+  })
+})
+
+const time = (date: string) => lit(`${date}T00:00:00Z`)
+
+describe('fetchPersonFacts', () => {
+  const facts = async (bindings: unknown[], id = 1) =>
+    (await fetchPersonFacts(fakeSparql(bindings), [id])).get(id)
+
+  it('derives the date string from the precision', async () => {
+    for (const [precision, expected] of [
+      ['11', '1930-12-03'],
+      ['10', '1930-12'],
+      ['9', '1930'],
+    ] as const) {
+      const row = { tmdb: lit('1'), born: time('1930-12-03'), bornPrecision: lit(precision) }
+      expect((await facts([row]))?.born, precision).toBe(expected)
+    }
+  })
+
+  it('drops dates coarser than a year and BCE years', async () => {
+    const decade = { tmdb: lit('1'), born: time('1930-01-01'), bornPrecision: lit('8') }
+    const bce = { tmdb: lit('1'), died: time('-0300-01-01'), diedPrecision: lit('9') }
+    expect(await facts([decade, bce])).toMatchObject({ born: null, died: null })
+  })
+
+  it('prefers the finer precision, then the earliest date', async () => {
+    const year = { tmdb: lit('1'), born: time('1930-01-01'), bornPrecision: lit('9') }
+    const day = { tmdb: lit('1'), born: time('1931-05-06'), bornPrecision: lit('11') }
+    const earlierDay = { tmdb: lit('1'), born: time('1931-02-03'), bornPrecision: lit('11') }
+    expect((await facts([year, day]))?.born).toBe('1931-05-06')
+    expect((await facts([day, year, earlierDay]))?.born).toBe('1931-02-03')
+  })
+
+  it('keeps the place with the lowest QID and falls back to the EN label for tr', async () => {
+    const high = {
+      tmdb: lit('1'),
+      birthPlace: uri('Q90'),
+      birthPlaceTr: lit('Yüksek'),
+      birthPlaceEn: lit('High'),
+    }
+    const low = { tmdb: lit('1'), birthPlace: uri('Q7'), birthPlaceEn: lit('Lowtown') }
+    expect((await facts([high, low]))?.birthPlace).toEqual({ tr: 'Lowtown', en: 'Lowtown' })
+  })
+
+  it('gives null for a place without any label', async () => {
+    const row = { tmdb: lit('1'), deathPlace: uri('Q7') }
+    expect((await facts([row]))?.deathPlace).toBeNull()
+  })
+
+  it('puts the birth country first, then orders by code', async () => {
+    const rows = [
+      { tmdb: lit('1'), country: uri('Q39'), countryCode: lit('CH'), birthCountryCode: lit('FR') },
+      { tmdb: lit('1'), country: uri('Q142'), countryCode: lit('FR'), birthCountryCode: lit('FR') },
+    ]
+    expect((await facts(rows))?.countries).toEqual(['FR', 'CH'])
+  })
+
+  it('orders by code when the birth country is unknown', async () => {
+    const rows = [
+      { tmdb: lit('1'), country: uri('Q142'), countryCode: lit('FR') },
+      { tmdb: lit('1'), country: uri('Q39'), countryCode: lit('CH') },
+    ]
+    expect((await facts(rows))?.countries).toEqual(['CH', 'FR'])
+  })
+
+  it('maps historical states without a code and skips unknown ones', async () => {
+    const rows = [
+      { tmdb: lit('1'), country: uri('Q15180') },
+      { tmdb: lit('1'), country: uri('Q123456789') },
+    ]
+    expect((await facts(rows))?.countries).toEqual(['SU'])
+  })
+
+  it('merges two items of one TMDB id under the same rules', async () => {
+    const rows = [
+      { tmdb: lit('1'), born: time('1930-01-01'), bornPrecision: lit('9') },
+      {
+        tmdb: lit('1'),
+        born: time('1930-04-05'),
+        bornPrecision: lit('11'),
+        country: uri('Q142'),
+        countryCode: lit('FR'),
+      },
+    ]
+    expect(await facts(rows)).toMatchObject({ born: '1930-04-05', countries: ['FR'] })
+  })
+
+  it('skips a binding with a non-numeric tmdb value', async () => {
+    const row = { tmdb: lit('abc'), born: time('1930-01-01'), bornPrecision: lit('9') }
+    expect((await fetchPersonFacts(fakeSparql([row]), [1])).size).toBe(0)
+  })
+
+  it('rejects an invalid TMDB id before any request', async () => {
+    const http = fakeSparql([])
+    await expect(fetchPersonFacts(http, [1, 0])).rejects.toThrow(/Invalid TMDB id/)
+    expect(http.postFormJson).not.toHaveBeenCalled()
+  })
+
+  it('sends two requests per batch of 200', async () => {
+    const http = fakeSparql([])
+    await fetchPersonFacts(
+      http,
+      Array.from({ length: 201 }, (_, i) => i + 1),
+    )
+    expect(http.postFormJson).toHaveBeenCalledTimes(4)
+  })
+
+  it('returns people in TMDB id order', async () => {
+    const row = (id: string) => ({
+      tmdb: lit(id),
+      born: time('1930-01-01'),
+      bornPrecision: lit('9'),
+    })
+    const result = await fetchPersonFacts(fakeSparql([row('9'), row('2')]), [2, 9])
+    expect([...result.keys()]).toEqual([2, 9])
   })
 })
