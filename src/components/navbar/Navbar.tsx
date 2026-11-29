@@ -9,7 +9,7 @@ import { SearchPanel } from '@/features/search/components/SearchPanel'
 import { useSlashFocus } from '@/features/search/components/use-slash-focus'
 import type { Locale } from '@/lib/i18n/locale'
 import { messages } from '@/lib/i18n/messages'
-import { collectionsHref, homeHref, movementsHref } from '@/lib/i18n/routes'
+import { collectionsHref, directorsHref, homeHref, movementsHref } from '@/lib/i18n/routes'
 import { LanguageToggle, LanguageToggleFallback } from './LanguageToggle'
 import { MobileMenu } from './MobileMenu'
 import { NavLinks, withoutTrailingSlash } from './NavLinks'
@@ -24,7 +24,11 @@ import {
 // Hero'su olmayan liste sayfalarında navbar baştan dolu olur.
 function hasHero(pathname: string, locale: Locale): boolean {
   const path = withoutTrailingSlash(pathname)
-  return path !== movementsHref(locale) && path !== collectionsHref(locale)
+  return (
+    path !== movementsHref(locale) &&
+    path !== collectionsHref(locale) &&
+    path !== directorsHref(locale)
+  )
 }
 
 export function Navbar({ locale }: { locale: Locale }) {

@@ -98,6 +98,12 @@ export type Messages = {
     nextFilm: string
   }
   rail: { previous: string; next: string }
+  directors: {
+    title: string
+    description: string
+    count: (n: number) => string
+    showMore: string
+  }
   archive: {
     title: string
     description: string
@@ -254,6 +260,12 @@ export const messages: Record<Locale, Messages> = {
       nextFilm: 'Sonraki film',
     },
     rail: { previous: 'Önceki', next: 'Sonraki' },
+    directors: {
+      title: 'Yönetmenler',
+      description: 'Sitedeki filmlerin bütün yönetmenleri, en çok filmi olandan başlayarak.',
+      count: (n) => `${count('tr', n)} yönetmen`,
+      showMore: 'Daha fazla göster',
+    },
     archive: {
       title: 'Arşiv',
       description: 'Sitedeki bütün filmler. Türe, temaya, ülkeye, yıla ve dile göre süzebilirsin.',
@@ -415,6 +427,12 @@ export const messages: Record<Locale, Messages> = {
       nextFilm: 'Next film',
     },
     rail: { previous: 'Previous', next: 'Next' },
+    directors: {
+      title: 'Directors',
+      description: 'Every director of the films on the site, starting with the most films.',
+      count: (n) => `${count('en', n)} ${n === 1 ? 'director' : 'directors'}`,
+      showMore: 'Show more',
+    },
     archive: {
       title: 'Archive',
       description: 'Every film on the site. Filter by genre, theme, country, year and language.',
