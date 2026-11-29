@@ -185,13 +185,14 @@ function textRows(
   labels: Messages['movement']['index'],
 ): MovementIndexRow[] {
   if (!text) return []
-  const rows: [MovementIndexKey, Inline[]][] = [
+  // Etkilendikleri ve Etkiledikleri isteğe bağlıdır; yazılmamış satır künyede çıkmaz.
+  const rows: [MovementIndexKey, Inline[] | null][] = [
     ['signature', text.signature],
     ['influencedBy', text.influencedBy],
     ['influenced', text.influenced],
   ]
   return rows
-    .filter(([, inlines]) => inlines.length > 0)
+    .filter((row): row is [MovementIndexKey, Inline[]] => (row[1]?.length ?? 0) > 0)
     .map(([key, inlines]) => ({ key, label: labels[key], items: [], inlines }))
 }
 

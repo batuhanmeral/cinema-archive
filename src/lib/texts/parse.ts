@@ -9,13 +9,15 @@ export type Block =
 export type MovementText = {
   lead: Inline[]
   signature: Inline[]
-  influencedBy: Inline[]
-  influenced: Inline[]
+  // İsteğe bağlı başlık satırları; kaynak yoksa satır yazılmaz ve değer null olur.
+  influencedBy: Inline[] | null
+  influenced: Inline[] | null
   body: Block[]
 }
 
 const LINK_TYPES: readonly string[] = ['film', 'person', 'movement', 'collection']
 const HEADER_KEYS = ['lead', 'signature', 'influencedBy', 'influenced'] as const
+const REQUIRED_HEADER_KEYS = ['lead', 'signature'] as const
 const HEADER_SEPARATOR = '---'
 const HEADING_PREFIX = '## '
 
@@ -167,15 +169,15 @@ export function parseMovementText(source: string): MovementText {
     if (!value.trim()) throw new TextSyntaxError(`header key "${key}" is empty`, line)
     values.set(key, parseLine(value, line))
   })
-  for (const key of HEADER_KEYS) {
+  for (const key of REQUIRED_HEADER_KEYS) {
     if (!values.has(key)) throw new TextSyntaxError(`missing header key "${key}"`, separator + 1)
   }
-  const get = (key: (typeof HEADER_KEYS)[number]) => values.get(key) as Inline[]
+  const get = (key: (typeof REQUIRED_HEADER_KEYS)[number]) => values.get(key) as Inline[]
   return {
     lead: get('lead'),
     signature: get('signature'),
-    influencedBy: get('influencedBy'),
-    influenced: get('influenced'),
+    influencedBy: values.get('influencedBy') ?? null,
+    influenced: values.get('influenced') ?? null,
     body: parseBodyLines(lines.slice(separator + 1), separator + 2, true),
   }
 }

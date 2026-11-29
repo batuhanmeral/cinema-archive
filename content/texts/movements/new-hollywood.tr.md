@@ -1,0 +1,21 @@
+lead: Yeni Hollywood, 1965 ile 1982 arasında stüdyo sisteminin çözüldüğü yıllarda genç yönetmenlerin filmlerinde stüdyodan daha fazla söz sahibi olduğu Amerikan sinemasına verilen ad.
+signature: Gerçek mekânda çekim, anti-kahramanlar, açık şiddet ve cinsellik, rock müzik, karamsar ya da çözümsüz sonlar
+influencedBy: [Fransız Yeni Dalgası](movement:french-new-wave), Avrupa sanat filmleri, [Spaghetti Western](collection:spaghetti-western), Japon sineması, Amerikan belgesel ve deneysel sineması
+influenced: [Quentin Tarantino](person:quentin-tarantino), [Edgar Wright](person:edgar-wright), [Paul Thomas Anderson](person:paul-thomas-anderson), Noah Baumbach, İtalyan poliziotteschi filmleri, Fransız cinéma du look
+---
+
+## Eski düzenin sonu
+
+1960'ların ortasında Hollywood seyircisini kaybediyordu. Paramount davasıyla stüdyolar sinema salonlarını elden çıkarmış, filmleri toplu satma hakkını yitirmişti. Televizyon da stüdyoları zayıflatmıştı. Büyük bütçeli müzikaller ve tarihî destanlar parasını çıkaramadı; Doctor Dolittle bunlardan biriydi. Bu sırada seyircinin yaşı düşüyordu. 1970'lerin ortasında salonlara gidenlerin dörtte üçünden fazlası 30 yaşın altındaydı ve çoğu üniversite görmüştü. Bu filmlerden zarar eden stüdyolar risk almaya razı oldu. Yeni ve genç yönetmenlere iş verdiler, işlerine de pek karışmadılar. [Jack Nicholson](person:jack-nicholson), [Dennis Hopper](person:dennis-hopper) ve [Peter Bogdanovich](person:peter-bogdanovich) mesleği B filmleri yapımcısı [Roger Corman](person:roger-corman)'ın yanında öğrenmişti. Uzun yıllar filmlerin içeriğini sınırlayan Hays Kuralları, 1965'teki Freedman v. Maryland kararından sonra dağıldı. 1968'de yeni bir derecelendirme sistemi geldi.
+
+## Bonnie ve Clyde
+
+[Warren Beatty](person:warren-beatty) filmin hem yapımcısı hem başrol oyuncusuydu; yönetmen koltuğunda [Arthur Penn](person:arthur-penn) oturuyordu. [Bonnie ve Clyde](film:bonnie-and-clyde-1967) 1967 yazında Warner Bros.'ta pek sevilmedi ve az sayıda salonda sessizce gösterime girdi. New York Times eleştirmeni Bosley Crowther filme ağır bir yazı ayırdı. Ekim ayında The New Yorker'dan Pauline Kael filmi savundu. Aralıkta Time dergisinin kapak konusu oldu. Film yeniden vizyona çıkınca büyük gişe yaptı. Aynı yıl [Mike Nichols](person:mike-nichols) The Graduate'i çekti. [Geceyarısı Kovboyu](film:midnight-cowboy-1969), X derecesine rağmen gişede iyi iş yaptı. Gazeteci Peter Biskind dalganın gerçek başlangıcını [Özgürlüğün Bedeli](film:easy-rider-1969) olarak görür.
+
+## Sokağa çıkan kamera
+
+Bu filmlerin çoğu gerçek sokaklarda çekildi ve dekor kurulmadığı için masraf azaldı; New York da sevilen çekim yerlerinden biriydi. Yeni ekipman da geldi: 1972'de Panaflex kamera, 1976'da Steadicam. [Francis Ford Coppola](person:francis-ford-coppola), [Martin Scorsese](person:martin-scorsese), [George Lucas](person:george-lucas) ve [Steven Spielberg](person:steven-spielberg) gibi film okulu mezunlarına basın "Movie Brats" lakabını taktı. Tarihçi Thomas Schatz'a göre bu sinema en yüksek noktasına 1974 ve 1975'te, [Çin Mahallesi](film:chinatown-1974) ve [Nashville](film:nashville-1975) ile ulaştı.
+
+## Kapanış
+
+[Jaws](film:jaws-1975) ve [Yıldız Savaşları: Yeni Umut](film:star-wars-1977) çok büyük para kazandı. Biskind'e göre stüdyolar bundan sonra yapım üzerindeki denetimi geri aldı ve büyük bütçeli filmlere, reklam kampanyalarına yöneldi. Coppola'nın [Kıyamet](film:apocalypse-now-1979) filminin sancılı çekimlerini Eleanor Coppola kameraya aldı; bu kayıtlar 1991'de Hearts of Darkness adlı belgesele dönüştü. Dönemin sonunda birkaç pahalı film gişede battı: [Dehşetin Bedeli](film:sorcerer-1977), [New York, New York](film:new-york-new-york-1977), [Yürekten Biri](film:one-from-the-heart-1982). [Michael Cimino](person:michael-cimino)'nun [Cennetin Kapısı](film:heaven-s-gate-1980) filmi 1980'de United Artists'i batmanın eşiğine getirdi. [Quentin Tarantino](person:quentin-tarantino), [Edgar Wright](person:edgar-wright) ve [Paul Thomas Anderson](person:paul-thomas-anderson) sonraki kuşaktan bu filmlerden etkilenen yönetmenlerdir. [Todd Phillips](person:todd-phillips) da 2019'da Joker'i çekerken Scorsese'nin [Taksi Şoförü](film:taxi-driver-1976) ve [Kahkahalar Kralı](film:the-king-of-comedy-1982) filmlerinden yararlandı.

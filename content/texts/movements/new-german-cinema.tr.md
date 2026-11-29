@@ -1,0 +1,20 @@
+lead: Yeni Alman Sineması, 1962'den 1982'ye kadar Batı Almanya'da düşük bütçeyle çalışan yeni bir yönetmen kuşağının devlet ve televizyon desteğiyle çektiği filmlerin adı.
+signature: Düşük bütçe, devlet ve televizyon parası, savaş sonrası romanlardan uyarlamalar, Hollywood türlerine göndermeler, toplumu eleştiren konular
+influencedBy: [Fransız Yeni Dalgası](movement:french-new-wave), [İtalyan Yeni Gerçekçiliği](movement:italian-neorealism), İngiliz Yeni Dalgası, Hollywood tür filmleri
+---
+
+## Oberhausen
+
+Manifesto 28 Şubat 1962 tarihini taşıyor. İmzacılardan biri [Alexander Kluge](person:alexander-kluge), bir diğeri [Edgar Reitz](person:edgar-reitz)'ti; [Herbert Vesely](person:herbert-vesely) de listedeydi. Bu genç sinemacılara göre Batı Alman sineması tıkanmıştı, ne sanatsal ne ticari bir canlılığı kalmıştı. Metin eski sinemayı ölü ilan ediyor ve yeni bir sinema istiyordu. Vesely aynı yıl Heinrich Böll'ün bir romanını [Das Brot der frühen Jahre](film:the-bread-of-those-early-years-1962) adıyla çekti. Kısa süre içinde [Rainer Werner Fassbinder](person:rainer-werner-fassbinder), [Werner Herzog](person:werner-herzog), [Wim Wenders](person:wim-wenders), [Volker Schlöndorff](person:volker-schlondorff), [Jean-Marie Straub](person:jean-marie-straub) ve [Hans-Jürgen Syberberg](person:hans-jurgen-syberberg) de aynı safta yer aldı. 1960'ların daha deneysel filmleri için bazen Genç Alman Sineması adı da kullanılır.
+
+## Para meselesi
+
+Bu kuşak eski film sanayisiyle iş birliği yapmayı reddetti; parasını başka yerlerde aradı. 1971'de yönetmenler Filmverlag der Autoren'i kurdu. Şirketin sahibi kendileriydi ve filmlerin çoğu onun parasıyla çekilip onun aracılığıyla dağıtıldı. Devletin genç sinemaya ayırdığı fon ise 1965'te İçişleri Bakanlığı'na bağlı bir kurulla başlamıştı. 1977'de sıradan bir Batı Alman filminin bütçesinin beşte dördünü destek karşılıyordu. Televizyon da önemli bir kaynaktı, ama bir bedeli vardı. Bir kanalın ortak olduğu filmler çoğu zaman salonlardan önce ekrana çıktığı için az bilet sattı. ARD, ZDF ve Federal Film Kurulu arasında 1974'te yapılan anlaşma, ortak fondan yararlanan filmlere televizyondan önce sinemalarda iki yıllık bir süre tanıdı.
+
+## Yurt dışında
+
+Fassbinder'in [Maria Braun'un Evliliği](film:the-marriage-of-maria-braun-1979) ve [Ali: Korku Ruhu Kemirir](film:ali-fear-eats-the-soul-1974) filmleri, Herzog'un 1972 tarihli [Aguirre, Tanrı'nın Gazabı](film:aguirre-the-wrath-of-god-1972) ve Kluge'nin [Abschied von gestern](film:yesterday-girl-1967) filmi uluslararası ilgi gördü; bu yönetmenlere dışarıdan gelen ilgi çoğu zaman ülke içindekinden önce geldi. Fassbinder, eski Alman sinemasının yıldızlarını kadrosuna alarak iki kuşağı buluşturdu. Ali'nin hikâyesinde [Douglas Sirk](person:douglas-sirk)'ün All That Heaven Allows filminin izi vardır. Edebiyat da önemli bir kaynaktı. Schlöndorff, [Margarethe von Trotta](person:margarethe-von-trotta) ile birlikte Böll'ün [Die verlorene Ehre der Katharina Blum](film:the-lost-honor-of-katharina-blum-1975) romanını çekti. Günter Grass'tan uyarladığı [Teneke Trampet](film:the-tin-drum-1979) ise yabancı dilde en iyi film Oscar'ını alan ilk Alman filmi oldu.
+
+## Kadınlar ve sonrası
+
+Von Trotta, [Danièle Huillet](person:daniele-huillet) ve [Helma Sanders-Brahms](person:helma-sanders-brahms) da bu sinemanın içindeydi; akım üzerine yazılan ilk incelemeler kadın yönetmenlere pek yer vermedi. [Rosa von Praunheim](person:rosa-von-praunheim) 1971'de çektiği [Nicht der Homosexuelle ist pervers, sondern die Situation, in der er lebt](film:it-is-not-the-homosexual-who-is-perverse-but-the-society-in-which-he-lives-1971) ile Almanya'daki lezbiyen ve gey hareketinin doğuşunda yer aldı. Kazandıkları ilgi bazı yönetmenlere Amerikan stüdyolarının kapısını açtı. Wenders, Schlöndorff ve [Wolfgang Petersen](person:wolfgang-petersen) büyük bütçeli filmler çekti; bu filmlerin çoğu zarar etti. Wenders'in 1984 tarihli [Paris, Texas](film:paris-texas-1984) filmi uluslararası övgü topladı. Belgeselci [Errol Morris](person:errol-morris), Herzog'un ilk filmlerinden etkilendi.

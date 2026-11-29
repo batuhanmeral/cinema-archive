@@ -313,6 +313,24 @@ describe('buildMovementView with a history text', () => {
     expect(influencedBy?.inlines).toEqual(text.influencedBy)
   })
 
+  it('omits influencedBy and influenced rows when the text has none', () => {
+    const bare = buildMovementView(
+      FNW,
+      'en',
+      makeContext({ text: { ...text, influencedBy: null, influenced: null } }),
+    )
+    const keys = bare.index.map((r) => r.key)
+    expect(keys.at(-1)).toBe('signature')
+    expect(keys).not.toContain('influencedBy')
+    expect(keys).not.toContain('influenced')
+    const onlyOne = buildMovementView(
+      FNW,
+      'en',
+      makeContext({ text: { ...text, influencedBy: null } }),
+    )
+    expect(onlyOne.index.map((r) => r.key).slice(-2)).toEqual(['signature', 'influenced'])
+  })
+
   it('has no story and no text rows without a text', () => {
     const plain = buildMovementView(FNW, 'en', makeContext())
     expect(plain.story).toBeNull()

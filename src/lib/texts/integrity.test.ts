@@ -25,8 +25,8 @@ function linksOfFile(file: (typeof files)[number]): Link[] {
   return [
     ...linksIn(text.lead),
     ...linksIn(text.signature),
-    ...linksIn(text.influencedBy),
-    ...linksIn(text.influenced),
+    ...linksIn(text.influencedBy ?? []),
+    ...linksIn(text.influenced ?? []),
     ...linksInBlocks(text.body),
   ]
 }

@@ -157,6 +157,30 @@ describe('parseMovementText', () => {
     ])
   })
 
+  it('treats influencedBy and influenced as optional', () => {
+    const minimal = header.split('\n').slice(0, 2).join('\n')
+    const parsed = parseMovementText(`${minimal}\n---\nMetin.`)
+    expect(parsed.influencedBy).toBeNull()
+    expect(parsed.influenced).toBeNull()
+    expect(parseMovementText(`${minimal}\ninfluenced: X\n---\n`).influenced).toEqual([text('X')])
+  })
+
+  it.each(['lead', 'signature'])('still requires %s', (key) => {
+    const without = header
+      .split('\n')
+      .filter((line) => !line.startsWith(`${key}:`))
+      .join('\n')
+    expect(() => parseMovementText(`${without}\n---\nx`)).toThrow(/missing header key/)
+  })
+
+  it.each(['influencedBy', 'influenced'])('rejects an empty or repeated %s', (key) => {
+    const line = header.split('\n').find((l) => l.startsWith(`${key}:`)) ?? ''
+    expect(() => parseMovementText(`${header.replace(line, `${key}: `)}\n---\nx`)).toThrow(
+      TextSyntaxError,
+    )
+    expect(() => parseMovementText(`${header}\n${line}\n---\nx`)).toThrow(TextSyntaxError)
+  })
+
   it('accepts an empty body', () => {
     expect(parseMovementText(`${header}\n---\n`).body).toEqual([])
   })
