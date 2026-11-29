@@ -55,7 +55,7 @@ const labels = Object.fromEntries(
   ]),
 ) as FacetLabels
 const index = { films, groups: [] }
-const data: SearchData = { index, matcher: createMatcher(index) }
+const data: SearchData = { index, people: [], matcher: createMatcher(index) }
 const initialFilms = selectFilms(films, EMPTY_QUERY, { locale: 'tr', scores: null }).slice(0, 48)
 const dramTitles = new Set(films.filter((f) => f.genres.includes(18)).map((f) => f.title))
 

@@ -10,7 +10,7 @@ import { buildPersonView, type PersonView, type PersonViewContext } from './view
 let filmsByPerson: Map<number, Film[]> | undefined
 let archiveCountries: Set<string> | undefined
 
-function personFilms(tmdbId: number): Film[] {
+export function personFilms(tmdbId: number): Film[] {
   if (!filmsByPerson) {
     const index = new Map<number, Film[]>()
     for (const film of store.films()) {

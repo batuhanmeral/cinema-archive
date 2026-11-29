@@ -2,9 +2,19 @@ import { gzipSync } from 'node:zlib'
 import { describe, expect, it } from 'vitest'
 import { makeCollection, makeFilm, makeMovement, makePerson } from '@/data/fixtures'
 import { store } from '@/lib/data'
-import { archiveDataBody, archiveDataFiles, buildArchiveIndex } from './archive-data'
-import { archiveIndexSchema, filmSlugsSchema, type ArchiveIndex } from './schemas'
-import { FILM_SLUGS_URL, archiveIndexUrl } from './urls'
+import {
+  archiveDataBody,
+  archiveDataFiles,
+  buildArchiveIndex,
+  buildPeopleRows,
+} from './archive-data'
+import {
+  archiveIndexSchema,
+  filmSlugsSchema,
+  searchPeopleSchema,
+  type ArchiveIndex,
+} from './schemas'
+import { FILM_SLUGS_URL, PEOPLE_URL, archiveIndexUrl } from './urls'
 
 const film = makeFilm({
   keywordIds: [7, 999],
@@ -62,8 +72,14 @@ describe('buildArchiveIndex', () => {
 })
 
 describe('archive data files', () => {
-  it('enumerates the three files and rejects unknown ones', () => {
-    expect(archiveDataFiles()).toEqual(['index-tr.json', 'index-en.json', 'film-slugs.json'])
+  it('enumerates the files and rejects unknown ones', () => {
+    expect(archiveDataFiles()).toEqual([
+      'index-tr.json',
+      'index-en.json',
+      'film-slugs.json',
+      'people.json',
+    ])
+    expect(PEOPLE_URL).toBe('/archive-data/people.json')
     expect(() => archiveDataBody('nope.json')).toThrow()
     expect(archiveIndexUrl('en')).toBe('/archive-data/index-en.json')
     expect(FILM_SLUGS_URL).toBe('/archive-data/film-slugs.json')
@@ -78,5 +94,37 @@ describe('archive data files', () => {
     expect(filmSlugsSchema.parse(archiveDataBody('film-slugs.json'))).toHaveLength(
       store.films().length,
     )
+  })
+})
+
+describe('buildPeopleRows', () => {
+  const director = makePerson()
+  const actor = makePerson({ tmdbId: 5, name: 'An Actor', slug: 'an-actor' })
+  const noPage = makePerson({ tmdbId: 6, name: 'No Page', slug: null })
+  const films = [
+    makeFilm({
+      crew: [{ personId: 8452, job: 'director' }],
+      cast: [{ personId: 5, character: 'x', order: 0 }],
+    }),
+  ]
+
+  it('lists only people with a page, with role and film count', () => {
+    const rows = buildPeopleRows({
+      people: [director, actor, noPage],
+      films,
+      filmCount: (id) => (id === 8452 ? 4 : 2),
+    })
+    expect(rows.map((r) => [r.slug, r.role, r.films])).toEqual([
+      [director.slug, 'director', 4],
+      ['an-actor', 'actor', 2],
+    ])
+    expect(searchPeopleSchema.safeParse(rows).success).toBe(true)
+  })
+
+  it('serves the real people within the size guard', () => {
+    const rows = searchPeopleSchema.parse(archiveDataBody('people.json'))
+    expect(rows.length).toBeGreaterThan(100)
+    expect(rows.some((r) => r.name === 'Jean-Luc Godard' && r.role === 'director')).toBe(true)
+    expect(gzipSync(JSON.stringify(rows)).length).toBeLessThanOrEqual(300_000)
   })
 })

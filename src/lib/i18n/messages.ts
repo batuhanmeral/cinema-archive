@@ -120,6 +120,8 @@ export type Messages = {
     close: string
   }
   search: {
+    directorLine: (films: number) => string
+    actorLine: (films: number) => string
     movementLine: (films: number) => string
     collectionLine: (films: number) => string
     filmLine: (year: number) => string
@@ -288,6 +290,8 @@ export const messages: Record<Locale, Messages> = {
       close: 'Kapat',
     },
     search: {
+      directorLine: (n) => `Yönetmen · ${count('tr', n)} film`,
+      actorLine: (n) => `Oyuncu · ${count('tr', n)} film`,
       movementLine: (n) => `Akım · ${count('tr', n)} film`,
       collectionLine: (n) => `Koleksiyon · ${count('tr', n)} film`,
       filmLine: (year) => `Film · ${year}`,
@@ -462,6 +466,8 @@ export const messages: Record<Locale, Messages> = {
       close: 'Close',
     },
     search: {
+      directorLine: (n) => `Director · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
+      actorLine: (n) => `Actor · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
       movementLine: (n) => `Movement · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
       collectionLine: (n) => `Collection · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
       filmLine: (year) => `Film · ${year}`,

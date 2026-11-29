@@ -1,7 +1,13 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 const index = { films: [], groups: [] }
-const ok = () => Promise.resolve(new Response(JSON.stringify(index), { status: 200 }))
+const people = [
+  { slug: 'jean-luc-godard', name: 'Jean-Luc Godard', role: 'director', films: 9, image: null },
+]
+const ok = (url: string) =>
+  Promise.resolve(
+    new Response(JSON.stringify(url.endsWith('people.json') ? people : index), { status: 200 }),
+  )
 
 describe('loadSearchData', () => {
   beforeEach(() => {
@@ -20,6 +26,30 @@ describe('loadSearchData', () => {
     expect(fetchMock).toHaveBeenCalledTimes(1)
     expect(fetchMock.mock.calls[0]?.[0]).toBe('/archive-data/index-tr.json')
     expect(a.matcher.films('stalker')).toEqual([])
+  })
+
+  it('does not request people.json unless asked', async () => {
+    const fetchMock = vi.fn<(url: string) => Promise<Response>>(ok)
+    vi.stubGlobal('fetch', fetchMock)
+    const { loadSearchData: load } = await import('./load')
+    const data = await load('tr')
+    expect(data.people).toEqual([])
+    expect(data.matcher.people('godard')).toEqual([])
+    expect(fetchMock.mock.calls.map((call) => call[0])).toEqual(['/archive-data/index-tr.json'])
+  })
+
+  it('fetches people.json with the index when asked and shares the index fetch', async () => {
+    const fetchMock = vi.fn<(url: string) => Promise<Response>>(ok)
+    vi.stubGlobal('fetch', fetchMock)
+    const { loadSearchData: load } = await import('./load')
+    await load('tr')
+    const data = await load('tr', { people: true })
+    expect(data.people).toEqual(people)
+    expect(data.matcher.people('godard')).toHaveLength(1)
+    expect(fetchMock.mock.calls.map((call) => call[0]).sort()).toEqual([
+      '/archive-data/index-tr.json',
+      '/archive-data/people.json',
+    ])
   })
 
   it('rejects on 404 and retries on the next call', async () => {

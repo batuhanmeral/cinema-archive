@@ -1,4 +1,4 @@
-import { ArrowRight, Film, Search } from 'lucide-react'
+import { ArrowRight, Film, Search, User } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
@@ -62,7 +62,7 @@ export function SearchBox({
   const ensureData = () => {
     if (data || loading.current) return
     loading.current = true
-    loadSearchData(locale)
+    loadSearchData(locale, { people: true })
       .then(setData)
       .catch(() => {})
       .finally(() => {
@@ -214,7 +214,11 @@ function RowContent({ row }: { row: DropdownRow }) {
         </span>
       ) : (
         <span className="grid h-10 w-7 place-items-center border border-line text-muted">
-          <Film size={14} strokeWidth={1.5} aria-hidden />
+          {row.kind === 'person' ? (
+            <User size={14} strokeWidth={1.5} aria-hidden />
+          ) : (
+            <Film size={14} strokeWidth={1.5} aria-hidden />
+          )}
         </span>
       )}
       <span className="min-w-0">

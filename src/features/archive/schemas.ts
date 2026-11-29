@@ -28,9 +28,18 @@ export const archiveIndexSchema = z.object({
   films: z.array(archiveFilmSchema),
   groups: z.array(archiveGroupSchema),
 })
+export const searchPersonSchema = z.object({
+  slug: slugSchema,
+  name: z.string().min(1),
+  role: z.enum(['director', 'actor']),
+  films: z.number().int().min(1),
+  image: tmdbPathSchema.nullable(),
+})
+export const searchPeopleSchema = z.array(searchPersonSchema)
 export const filmSlugsSchema = z.array(slugSchema)
 export type ArchiveFilm = z.infer<typeof archiveFilmSchema>
 export type ArchiveGroup = z.infer<typeof archiveGroupSchema>
+export type SearchPerson = z.infer<typeof searchPersonSchema>
 export type ArchiveIndex = z.infer<typeof archiveIndexSchema>
 // Süzgeç değeri → görünen ad; sunucuda kurulur, istemciye prop olarak geçer.
 export type FacetLabels = Record<FilterKey, Record<string, string>>
