@@ -21,7 +21,15 @@ export type PersonRoleKey =
 
 type PersonIndexKey = 'born' | 'died' | 'country' | 'roles' | 'movements'
 
-type MovementIndexKey = 'years' | 'country' | 'pioneers' | 'faces' | 'cinematography'
+type MovementIndexKey =
+  | 'years'
+  | 'country'
+  | 'pioneers'
+  | 'faces'
+  | 'cinematography'
+  | 'signature'
+  | 'influencedBy'
+  | 'influenced'
 
 export type SimilarReasonKey =
   'same-director' | 'same-movement' | 'same-collection' | 'shared-tag' | 'genre-decade'
@@ -53,7 +61,7 @@ export type Messages = {
   movement: {
     listTitle: string
     index: Record<MovementIndexKey, string>
-    sections: { directors: string; films: string }
+    sections: { story: string; directors: string; films: string }
     previous: string
     next: string
     filmCount: (n: number) => string
@@ -193,8 +201,11 @@ export const messages: Record<Locale, Messages> = {
         pioneers: 'Öncüler',
         faces: 'Yüzleri',
         cinematography: 'Görüntü',
+        signature: 'İmzası',
+        influencedBy: 'Etkilendikleri',
+        influenced: 'Etkiledikleri',
       },
-      sections: { directors: 'Yönetmenler', films: 'Filmler' },
+      sections: { story: 'Akımın hikâyesi', directors: 'Yönetmenler', films: 'Filmler' },
       previous: 'Önceki salon',
       next: 'Sonraki salon',
       filmCount: (n) => `${n} film`,
@@ -356,8 +367,11 @@ export const messages: Record<Locale, Messages> = {
         pioneers: 'Pioneers',
         faces: 'Faces',
         cinematography: 'Cinematography',
+        signature: 'Signature',
+        influencedBy: 'Influenced by',
+        influenced: 'Influenced',
       },
-      sections: { directors: 'Directors', films: 'Films' },
+      sections: { story: 'The story', directors: 'Directors', films: 'Films' },
       previous: 'Previous hall',
       next: 'Next hall',
       filmCount: (n) => (n === 1 ? '1 film' : `${n} films`),

@@ -28,12 +28,21 @@ export function RichInlines({ inlines, locale }: { inlines: Inline[]; locale: Lo
   )
 }
 
-export function RichBlocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) {
+// Başlık düzeyi sayfaya göre seçilir: bölüm başlığı h2 olan sayfada alt başlıklar h3 olur.
+export function RichBlocks({
+  blocks,
+  locale,
+  headingLevel: Heading = 'h2',
+}: {
+  blocks: Block[]
+  locale: Locale
+  headingLevel?: 'h2' | 'h3'
+}) {
   return blocks.map((block, index) =>
     block.kind === 'heading' ? (
-      <h2 key={index}>
+      <Heading key={index}>
         <RichInlines inlines={block.inlines} locale={locale} />
-      </h2>
+      </Heading>
     ) : (
       <p key={index}>
         <RichInlines inlines={block.inlines} locale={locale} />

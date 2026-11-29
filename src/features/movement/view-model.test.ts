@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { makeFilm, makeMovement, makePerson } from '@/data/fixtures'
 import type { Film, Person } from '@/data/schemas'
+import type { MovementText } from '@/lib/texts/parse'
 import {
   buildMovementView,
   movementMeta,
@@ -275,5 +276,46 @@ describe('buildMovementView', () => {
     expect(first.previous.href).toBe('/en/movement/romanian-new-wave')
     const last = buildMovementView(ROMANIAN, 'en', makeContext())
     expect(last.next.href).toBe('/en/movement/italian-neorealism')
+  })
+})
+
+describe('buildMovementView with a history text', () => {
+  const text: MovementText = {
+    lead: [{ kind: 'text', text: 'Lead sentence.' }],
+    signature: [{ kind: 'text', text: 'Hand-held camera' }],
+    influencedBy: [
+      { kind: 'link', text: 'Film noir', target: { type: 'collection', slug: 'film-noir' } },
+    ],
+    influenced: [{ kind: 'text', text: 'New Hollywood' }],
+    body: [
+      { kind: 'heading', inlines: [{ kind: 'text', text: 'Origins' }] },
+      { kind: 'paragraph', inlines: [{ kind: 'text', text: 'Body.' }] },
+    ],
+  }
+  const view = buildMovementView(FNW, 'en', makeContext({ text }))
+
+  it('exposes the lead and the body blocks as the story', () => {
+    expect(view.story).toEqual({ lead: text.lead, blocks: text.body })
+  })
+
+  it('appends signature, influencedBy and influenced rows after the computed rows', () => {
+    expect(view.index.map((r) => r.key).slice(-3)).toEqual([
+      'signature',
+      'influencedBy',
+      'influenced',
+    ])
+    expect(view.index.slice(-3).map((r) => r.label)).toEqual([
+      'Signature',
+      'Influenced by',
+      'Influenced',
+    ])
+    const influencedBy = view.index.find((r) => r.key === 'influencedBy')
+    expect(influencedBy?.inlines).toEqual(text.influencedBy)
+  })
+
+  it('has no story and no text rows without a text', () => {
+    const plain = buildMovementView(FNW, 'en', makeContext())
+    expect(plain.story).toBeNull()
+    expect(plain.index.map((r) => r.key)).not.toContain('signature')
   })
 })

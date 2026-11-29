@@ -183,3 +183,14 @@ describe('buildCollectionView', () => {
     expect(buildCollectionView(GIALLO, 'tr', context(two)).others).toHaveLength(1)
   })
 })
+
+describe('buildCollectionView description', () => {
+  it('passes the description text through', () => {
+    const view = buildCollectionView(GIALLO, 'tr', { ...context(), description: 'Kısa açıklama.' })
+    expect(view.description).toBe('Kısa açıklama.')
+  })
+
+  it('is null without a description', () => {
+    expect(buildCollectionView(GIALLO, 'tr', context()).description).toBeNull()
+  })
+})
