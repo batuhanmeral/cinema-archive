@@ -1,0 +1,5 @@
+Jean Renoir was born in Montmartre, Paris, on 15 September 1894, a son of the painter Pierre-Auguste Renoir; the actor Pierre Renoir was his brother. In World War I he was wounded in the leg as a cavalryman and then flew reconnaissance. After the war he turned to film to make a star of his wife, Catherine Hessling. Most of his nine silent films, the first in 1924, starred her.
+
+In the mid-1930s he was close to the Popular Front. [The Crime of Monsieur Lange](film:the-crime-of-monsieur-lange-1936) belongs to these years. [Jean Gabin](person:jean-gabin) acted in [The Lower Depths](film:the-lower-depths-1936) (1936), [Grand Illusion](film:grand-illusion-1937) (1937) and the Zola adaptation [La Bête Humaine](film:la-bete-humaine-1938) (1938). Renoir put some of his own money into [The Rules of the Game](film:the-rules-of-the-game-1939) (1939) and played Octave in it; its premiere in July 1939 was a failure.
+
+After the German invasion in 1940 he fled to the US with Dido Freire, later his second wife. The River (1951), shot in India, was his first colour film. He received an Honorary Academy Award in 1975 and died in Beverly Hills on 12 February 1979.

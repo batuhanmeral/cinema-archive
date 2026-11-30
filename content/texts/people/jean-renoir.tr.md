@@ -1,0 +1,5 @@
+Jean Renoir 15 Eylül 1894'te Paris'in Montmartre semtinde doğdu. Babası ressam Pierre-Auguste Renoir'dı, oyuncu Pierre Renoir de kardeşiydi. Birinci Dünya Savaşı'nda süvari olarak bacağından yaralandı, sonra keşif pilotu oldu. Savaştan sonra eşi Catherine Hessling'i yıldız yapmak için film çekmeye başladı. İlk filmi 1924 tarihlidir. Sessiz dönemde dokuz film yaptı, çoğunda Hessling oynadı.
+
+1930'ların ortasında Halk Cephesi'ne yakındı. [Le Crime de Monsieur Lange](film:the-crime-of-monsieur-lange-1936) bu yıllarda çekildi. [Jean Gabin](person:jean-gabin), [Ayak Takımı](film:the-lower-depths-1936) (1936), [Harp Esirleri](film:grand-illusion-1937) (1937) ve Zola uyarlaması [La Bête humaine](film:la-bete-humaine-1938) (1938) filmlerinde oynadı. Parasının bir kısmını kendisinin bulduğu [Oyunun Kuralı](film:the-rules-of-the-game-1939) (1939), Temmuz 1939'daki ilk gösteriminde başarısız oldu. Renoir filmde Octave'ı kendisi oynar.
+
+1940'ta Alman işgalinden sonra, sonradan ikinci eşi olacak Dido Freire'le ABD'ye kaçtı. Hindistan'da çektiği The River (1951) ilk renkli filmiydi. 1975'te Onur Oscar'ı aldı. 12 Şubat 1979'da Beverly Hills'te öldü.
