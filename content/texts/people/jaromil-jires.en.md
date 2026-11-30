@@ -1,0 +1,5 @@
+Jaromil Jireš was born in Bratislava on 10 December 1935. His name is tied to the [Czechoslovak New Wave](movement:czechoslovak-new-wave), and he co-wrote all four of his films in the archive. [The Cry](film:the-cry-1964), shot in 1963 with music by [Jan Klusák](person:jan-klusak), competed at Cannes in 1964 and is often named as the first film of the movement.
+
+[Pearls of the Deep](film:pearls-of-the-deep-1966) (1966) is an anthology by several directors, and Jireš made one of its segments; [Evald Schorm](person:evald-schorm) directed another. He adapted Milan Kundera's novel as [The Joke](film:the-joke-1969) (1969), filmed during the Prague Spring. It opened after the Warsaw Pact invasion, did well at first and was then banned for twenty years. [Valerie and Her Week of Wonders](film:valerie-and-her-week-of-wonders-1970) (1970), from a novel by Vítězslav Nezval, tells of a thirteen-year-old girl's sexual awakening in a Gothic style.
+
+After the Soviet takeover he stayed in Czechoslovakia and kept working on less contested subjects, such as My Love to the Swallows (1971). Incomplete Eclipse (1982) was entered at Berlin. He died in Prague on 24 October 2001.
