@@ -1,0 +1,3 @@
+Norbiton doğumlu Peter Watkins, 29 Ekim 1935 tarihinde dünyaya geldi. Watkins, Culloden'da 1745 Jakobit ayaklanmasını sanki olay yerinde bir belgesel ekibi varmış gibi filme aldı. Başka filmlerde aynı yöntemi yakın gelecekte geçebilecek olaylar için kullandı. Yazılarında da filmlerinde de belgeseli izleyenin görüntülerle nasıl ilişki kurduğu üzerinde durdu.
+
+Watkins, [Savaş Oyunu](film:the-war-game-1966) (1966), [Namlunun Ucunda: Ceza Parkı](film:punishment-park-1971) (1971), [Edvard Munch](film:edvard-munch-1974) (1974) ve [Komün (Paris, 1871)](film:la-commune-paris-1871-2003) (2003) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi.

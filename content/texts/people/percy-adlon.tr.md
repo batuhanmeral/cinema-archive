@@ -1,0 +1,3 @@
+Münih doğumlu Percy Adlon, 1 Haziran 1935 tarihinde dünyaya geldi. Adlon yönetmenliğin yanı sıra senaryo yazdı ve yapımcılık yaptı. [Bagdad Cafe](film:bagdad-cafe-1987)'de Marianne Sägebrecht, CCH Pounder ve [Jack Palance](person:jack-palance)'ı bir araya getirdi. İzleyen altı yılda Rosalie Goes Shopping, Salmonberries ve Younger and Younger'ı çekti. Filmlerinde lezbiyen ilişkilere de yer verdi.
+
+Adlon, [Céleste](film:celeste-1981) (1981), [Fünf letzte Tage](film:last-five-days-1982) (1982), [Die Schaukel](film:the-swing-1983) (1983) ve Bağdat Cafe (1987) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Adlon ile [Irm Hermann](person:irm-hermann) adları birlikte geçer.

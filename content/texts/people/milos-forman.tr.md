@@ -1,0 +1,3 @@
+Čáslav doğumlu Miloš Forman, 18 Şubat 1932 tarihinde dünyaya geldi. Forman ülkesinde bir itfaiye balosunu konu alan bir komedi çekti. Prag Baharı sırasında sinemalarda gösterilen film, Varşova Paktı kuvvetlerinin 1968'de Çekoslovakya'ya girmesinden sonra yasaklandı. Forman o yıl ABD'ye göç etti ve yönetmenliği orada sürdürdü.
+
+Forman, [Černý Petr](film:black-peter-1964) (1964), [Bir Sarışının Aşkları](film:loves-of-a-blonde-1965) (1965) ve [Koşun İtfaiyeciler](film:the-firemen-s-ball-1967) (1967) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Forman, [Guguk Kuşu](film:one-flew-over-the-cuckoo-s-nest-1975) (1975) filminde yönetmen koltuğuna oturdu. Arşivdeki 3 filmin jeneriğinde Forman ile [Jan Vostrčil](person:jan-vostrcil) adları birlikte geçer.

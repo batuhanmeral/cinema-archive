@@ -1,0 +1,3 @@
+Stanley Donen was born on 13 April 1924 in Columbia. Donen danced in the chorus of a Broadway production for [George Abbott](person:george-abbott) before working as a choreographer in Hollywood in 1943. At MGM he shared directing duties with [Gene Kelly](person:gene-kelly). Their collaborations began with On the Town in 1949 and continued into the following decade.
+
+Donen directed [Singin' in the Rain](film:singin-in-the-rain-1952) (1952) and [Damn Yankees](film:damn-yankees-1958) (1958). Donen also produced and directed [Bedazzled](film:bedazzled-1967) (1967) and [Two for the Road](film:two-for-the-road-1967) (1967). Donen and [Eleanor Bron](person:eleanor-bron) have credits together on 2 films in the archive.

@@ -1,0 +1,3 @@
+Peter Greenaway was born on 5 April 1942 in Newport. Greenaway draws on painting to compose his frames, particularly on the Mannerists. His work extends beyond feature films to video installations. The Tulse Luper Suitcases project used several media. In 2014 BAFTA honoured his contribution to British cinema.
+
+Greenaway wrote and directed [The Draughtsman's Contract](film:the-draughtsman-s-contract-1982) (1982), [Drowning by Numbers](film:drowning-by-numbers-1988) (1988), [The Cook, the Thief, His Wife & Her Lover](film:the-cook-the-thief-his-wife-her-lover-1989) (1989) and [Prospero's Books](film:prospero-s-books-1991) (1991).

@@ -1,0 +1,3 @@
+Sergio Martino was born on 19 July 1938 in Rome. Martino combined work for television with directing films for cinemas. He also wrote screenplays and worked as a producer. In the 1970s he made a succession of Italian thrillers in the giallo tradition, sometimes releasing more than one in a year.
+
+Martino directed [The Strange Vice of Mrs. Wardh](film:the-strange-vice-of-mrs-wardh-1971) (1971), [All the Colours of the Dark](film:all-the-colours-of-the-dark-1972) (1972) and [Your Vice Is a Locked Room and Only I Have the Key](film:your-vice-is-a-locked-room-and-only-i-have-the-key-1972) (1972). Martino also wrote and directed [Torso](film:torso-1973) (1973). Martino and [Edwige Fenech](person:edwige-fenech) have credits together on 3 films in the archive.

@@ -1,0 +1,3 @@
+Newark doğumlu Todd Solondz, 15 Ekim 1959 tarihinde dünyaya geldi. Solondz, Amerikan banliyölerini konu alan kara mizah filmlerinde New Jersey'de orta sınıf bir çevrede yetişirken edindiği deneyimlerden yararlandı. Tiyatro için de yazdı ve New York Üniversitesi'nde ders verdi. 1990'larda çektiği filmlerin ardından Dark Horse ve Wiener-Dog gibi yapımlarla banliyölere döndü.
+
+Solondz, [Bebek Evine Hoşgeldiniz](film:welcome-to-the-dollhouse-1996) (1996), [Mutluluk](film:happiness-1998) (1998), [Palindromes](film:palindromes-2005) (2005) ve [Savaş Sırasında Yaşam](film:life-during-wartime-2010) (2010) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi.

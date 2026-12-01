@@ -1,0 +1,3 @@
+Richard Lester was born on 19 January 1932 in Philadelphia. Lester began directing for television in Philadelphia. He moved to Britain in the mid-1950s and worked with [Peter Sellers](person:peter-sellers) and Spike Milligan. Most of his subsequent career took place there. For two successive years in the 1960s he directed the Beatles in feature-length comedies.
+
+Lester directed [A Hard Day's Night](film:a-hard-day-s-night-1964) (1964), [Help!](film:help-1965) (1965) and [Petulia](film:petulia-1968) (1968). Lester also produced and directed [The Bed Sitting Room](film:the-bed-sitting-room-1969) (1969). Lester and [George Harrison](person:george-harrison) have credits together on 2 films in the archive.

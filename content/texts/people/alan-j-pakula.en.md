@@ -1,0 +1,3 @@
+Alan J. Pakula was born on 7 April 1928 in The Bronx. Pakula's three thrillers of the 1970s became known as his paranoia trilogy. The last of them followed the Watergate scandal and brought him an Academy Award nomination for directing. His adaptation of Sophie's Choice later earned him a nomination in a different category, adapted screenplay.
+
+Pakula produced and directed [Klute](film:klute-1971) (1971) and [The Parallax View](film:the-parallax-view-1974) (1974). Other directing credits include [All the President's Men](film:all-the-president-s-men-1976) (1976). Pakula and [Robert Mulligan](person:robert-mulligan) have credits together on 2 films in the archive.

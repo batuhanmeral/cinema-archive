@@ -1,0 +1,3 @@
+Atlanta doğumlu Spike Lee, 20 Mart 1957 tarihinde dünyaya geldi. Lee, Morehouse College'da ve New York Üniversitesi'nin Tisch Sanat Okulu'nda sinema eğitimi aldı. 1983'te öğrenciyken Joe's Bed-Stuy Barbershop: We Cut Heads'i çekti. Sonraki filmlerinde kent yoksulluğunu, medyayı ve siyah toplulukların kendi içindeki ilişkileri işledi. Oyuncu olarak kamera önüne de geçti.
+
+Lee, [Doğruyu Seç](film:do-the-right-thing-1989) (1989), [Malcolm X](film:malcolm-x-1992) (1992) ve [Torbacı](film:clockers-1995) (1995) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Lee, [Get on the Bus](film:get-on-the-bus-1996) (1996) filminde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Lee ile [Albert Hall](person:albert-hall) adları birlikte geçer.

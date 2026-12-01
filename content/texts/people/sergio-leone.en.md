@@ -1,0 +1,3 @@
+Sergio Leone was born on 3 January 1929 in Rome. Leone's Westerns with [Clint Eastwood](person:clint-eastwood) became known as the Dollars trilogy. Across the series the camera moves between faces seen in extreme close-up and long-held distant views. After the trilogy he continued making Westerns, before turning to a crime story in [Once Upon a Time in America](film:once-upon-a-time-in-america-1984).
+
+Leone wrote and directed [A Fistful of Dollars](film:a-fistful-of-dollars-1964) (1964), [The Good, the Bad and the Ugly](film:the-good-the-bad-and-the-ugly-1966) (1966), [Once Upon a Time in the West](film:once-upon-a-time-in-the-west-1968) (1968) and Once Upon a Time in America (1984). Leone and Clint Eastwood have credits together on 2 films in the archive.

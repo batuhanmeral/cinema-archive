@@ -1,0 +1,3 @@
+Alexander Kluge was born on 14 February 1932 in Halberstadt. Kluge studied with Theodor W. Adorno in Frankfurt and worked as an assistant to [Fritz Lang](person:fritz-lang). His first film was a 1960 montage short about the Nazi era. He helped establish a film institute in Ulm and founded the television production company DCTP in 1987.
+
+Kluge wrote and directed [Yesterday Girl](film:yesterday-girl-1967) (1967), [Artists Under the Big Top: Perplexed](film:artists-under-the-big-top-perplexed-1968) (1968) and [Germany in Autumn](film:germany-in-autumn-1978) (1978). Kluge and [Edgar Reitz](person:edgar-reitz) have credits together on 2 films in the archive.

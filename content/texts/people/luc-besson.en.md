@@ -1,0 +1,3 @@
+Luc Besson spent part of his childhood travelling in Europe with his parents. He wanted to dive, but an accident turned his attention to filmmaking. Working odd jobs in Paris, he started writing stories that would eventually reach the screen. One of them became [The Fifth Element](film:the-fifth-element-1997), which he directed in 1997.
+
+In 1985 Besson wrote, directed and produced [Subway](film:subway-1985). He wrote the screenplays for two more of his action films, [Nikita](film:nikita-1990) in 1990 and [Léon: The Professional](film:leon-the-professional-1994) in 1994. Alongside his work as a director he set up Les Films du Loup and later founded EuropaCorp with Pierre-Ange Le Pogam.

@@ -1,0 +1,3 @@
+Şikago doğumlu Preston Sturges, 29 Ağustos 1898 tarihinde dünyaya geldi. Sturges yönetmenliğe geçtiğinde senarist olarak adını duyurmuştu. Paramount'a kendi hikâyesini on dolara sattı. Karşılığında filmi kendisinin yönetmesini şart koştu. Bu anlaşmadan [The Great McGinty](film:the-great-mcginty-1940) çıktı. Sinema dışında tiyatro oyunları da yazan Sturges icatlarla uğraşıyordu.
+
+Sturges, The Great McGinty (1940), [Sullivan'ın Öyküsü](film:sullivan-s-travels-1941) (1941), [Bayan Eve](film:the-lady-eve-1941) (1941) ve [Hail the Conquering Hero](film:hail-the-conquering-hero-1944) (1944) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 4 filmin jeneriğinde Sturges ile [William Demarest](person:william-demarest) adları birlikte geçer.

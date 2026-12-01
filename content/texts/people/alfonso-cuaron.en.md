@@ -1,0 +1,3 @@
+Alfonso Cuarón was born on 28 November 1961 in Mexico City. Cuarón made his first feature in 1991, the romantic comedy Sólo con tu pareja. He subsequently directed adaptations of A Little Princess and Great Expectations. In 2001 a coming-of-age film brought him the screenplay prize at Venice and an Academy Award nomination for original screenplay.
+
+Cuarón wrote and directed [Y Tu Mamá También](film:y-tu-mama-tambien-2001) (2001) and [Children of Men](film:children-of-men-2006) (2006). Other directing credits include [Harry Potter and the Prisoner of Azkaban](film:harry-potter-and-the-prisoner-of-azkaban-2004) (2004).

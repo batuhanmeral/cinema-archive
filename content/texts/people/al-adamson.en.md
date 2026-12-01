@@ -1,0 +1,3 @@
+Al Adamson was born on 25 July 1929 in Hollywood. Adamson was the son of two silent-film performers. After assisting his father Victor Adamson on Halfway to Hell, he founded Independent-International Pictures with Sam Sherman. The company produced many of his films. He often cast his wife, singer and actress Regina Carrol, before leaving filmmaking for real estate.
+
+Adamson produced and directed [Horror of the Blood Monsters](film:horror-of-the-blood-monsters-1970) (1970), [Brain of Blood](film:brain-of-blood-1971) (1971) and [Dracula vs. Frankenstein](film:dracula-vs-frankenstein-1971) (1971).

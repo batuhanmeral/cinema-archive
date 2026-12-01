@@ -1,0 +1,3 @@
+Nuri Bilge Ceylan was born on 26 January 1959 in Istanbul. Ceylan's films follow life in Turkey, often holding a shot for a long time before cutting away. In 2014 his drama Winter Sleep won the Palme d'Or at the 67th Cannes Film Festival. Six of his first nine features were Turkey's submissions for the international feature Oscar.
+
+Ceylan wrote and directed [The Small Town](film:the-small-town-1997) (1997), [Clouds of May](film:clouds-of-may-1999) (1999), [Distant](film:distant-2002) (2002) and [Climates](film:climates-2006) (2006). Ceylan and [Fatma Ceylan](person:fatma-ceylan) have credits together on 4 films in the archive.

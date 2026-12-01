@@ -1,0 +1,3 @@
+Marcel Carné was born on 18 August 1906 in Paris. Carné was writing about films and helping to shoot them at the same time. He worked as a camera assistant to [Jacques Feyder](person:jacques-feyder) and edited the weekly Hebdo-Films. When Feyder went to England, he helped Carné take over Jenny in 1936. The film brought Carné together with the poet and screenwriter Jacques Prévert.
+
+Carné directed [Hôtel du Nord](film:hotel-du-nord-1938) (1938), [Port of Shadows](film:port-of-shadows-1938) (1938), [Daybreak](film:daybreak-1939) (1939) and [Children of Paradise](film:children-of-paradise-1945) (1945). Carné and [Arletty](person:arletty) have credits together on 3 films in the archive.

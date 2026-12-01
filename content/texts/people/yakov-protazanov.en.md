@@ -1,0 +1,3 @@
+Yakov Protazanov was born on 4 February 1881 in Moscow. Protazanov worked in Russian cinema before the Soviet period and continued directing and writing films during it. His archive films from the 1920s cover several consecutive years. The Russian SFSR named him an Honoured Artist in 1935 and the Uzbek SSR awarded him the same distinction in 1944.
+
+Protazanov directed [Aelita: Queen of Mars](film:aelita-queen-of-mars-1924) (1924) and [The Forty-First](film:the-forty-first-1927) (1927). Protazanov also wrote and directed [The Man from the Restaurant](film:the-man-from-the-restaurant-1927) (1927) and [The White Eagle](film:the-white-eagle-1928) (1928). Protazanov and [Mikhail Zharov](person:mikhail-zharov) have credits together on 3 films in the archive.

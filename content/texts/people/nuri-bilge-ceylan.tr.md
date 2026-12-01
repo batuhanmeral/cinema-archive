@@ -1,0 +1,3 @@
+İstanbul doğumlu Nuri Bilge Ceylan, 26 Ocak 1959 tarihinde dünyaya geldi. Ceylan'ın Türkiye'deki toplumsal ilişkileri konu alan filmlerinde kamera uzun süre aynı planda kalır. 2014'te Kış Uykusu ile 67. Cannes Film Festivali'nde Altın Palmiye'yi kazandı. Türkiye, uluslararası film dalında Oscar'a göndereceği film olarak Ceylan'ın dokuz uzun metrajından altısını seçti.
+
+Ceylan, [Kasaba](film:the-small-town-1997) (1997), [Mayıs Sıkıntısı](film:clouds-of-may-1999) (1999), [Uzak](film:distant-2002) (2002) ve [İklimler](film:climates-2006) (2006) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 4 filmin jeneriğinde Ceylan ile [Fatma Ceylan](person:fatma-ceylan) adları birlikte geçer.

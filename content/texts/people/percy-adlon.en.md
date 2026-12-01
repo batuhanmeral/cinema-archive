@@ -1,0 +1,3 @@
+Percy Adlon was born on 1 June 1935 in Munich. Adlon worked as a screenwriter and producer as well as a director. His [Bagdad Cafe](film:bagdad-cafe-1987) brought Marianne Sägebrecht together with CCH Pounder and [Jack Palance](person:jack-palance). In the six years after its release he made Rosalie Goes Shopping, Salmonberries and Younger and Younger. Lesbian relationships figured in his work.
+
+Adlon wrote and directed [Céleste](film:celeste-1981) (1981), [Last Five Days](film:last-five-days-1982) (1982), [The Swing](film:the-swing-1983) (1983) and Bagdad Cafe (1987). Adlon and [Irm Hermann](person:irm-hermann) have credits together on 2 films in the archive.

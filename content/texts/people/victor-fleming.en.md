@@ -1,0 +1,3 @@
+Victor Fleming was born on 23 February 1889 in Pasadena. Fleming was a cinematographer and producer as well as a director. Two of his films opened in 1939, a historical drama and a fantasy. It was the historical drama, [Gone with the Wind](film:gone-with-the-wind-1939), that brought him the Academy Award for directing.
+
+Fleming wrote and directed [When the Clouds Roll By](film:when-the-clouds-roll-by-1919) (1919). Fleming also produced and directed [Red Dust](film:red-dust-1932) (1932) and [The Wizard of Oz](film:the-wizard-of-oz-1939) (1939). Other directing credits include Gone with the Wind (1939). Fleming and [Clark Gable](person:clark-gable) have credits together on 2 films in the archive.

@@ -1,0 +1,3 @@
+Luc Besson çocukluğunun bir bölümünü ailesiyle Avrupa'yı dolaşarak geçirdi. Dalışa meraklıydı. Bir kazanın ardından sinemaya yöneldi ve Paris'te çeşitli işlerde çalışırken hikâyeler yazmaya başladı. Bunlardan biri yıllar sonra, 1997'de, yönettiği [Beşinci Güç](film:the-fifth-element-1997) filminin senaryosuna dönüştü.
+
+Besson 1985'te gösterime giren [Yeraltı](film:subway-1985) filminde yönetmenlik, senaryo ve yapım işlerini bir arada üstlendi. 1990'da [Nikita](film:nikita-1990), dört yıl sonra da [Leon: Sevginin Gücü](film:leon-the-professional-1994) geldi. İki aksiyon filminin de senaryosunu kendisi yazdı. Yapımcı olarak önce Les Films du Loup adlı şirketi kurdu. Daha sonra Pierre-Ange Le Pogam ile birlikte EuropaCorp'u kurdu.

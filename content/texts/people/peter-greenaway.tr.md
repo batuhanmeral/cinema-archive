@@ -1,0 +1,3 @@
+Newport doğumlu Peter Greenaway, 5 Nisan 1942 tarihinde dünyaya geldi. Greenaway kadrajlarını kurarken resimden, özellikle de Maniyerist ressamlardan yararlandı. Uzun metrajlı filmlerin yanı sıra video yerleştirmeleri yaptı. Tulse Luper Suitcases projesinde birden fazla mecrayı bir arada kullandı. BAFTA, 2014'te İngiliz sinemasına katkılarından dolayı kendisine ödül verdi.
+
+Greenaway, [Ressamın Kontratı](film:the-draughtsman-s-contract-1982) (1982), [Drowning by Numbers](film:drowning-by-numbers-1988) (1988), [Aşçı, Hırsız, Karısı ve Aşığı](film:the-cook-the-thief-his-wife-her-lover-1989) (1989) ve [Prospero's Books](film:prospero-s-books-1991) (1991) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi.

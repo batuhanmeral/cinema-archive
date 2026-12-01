@@ -1,0 +1,3 @@
+Monte Hellman was born on 12 July 1929 in Greenpoint. Hellman learned editing as an apprentice at ABC television before directing his first horror film in 1959. In 1966 he made two Westerns with [Jack Nicholson](person:jack-nicholson). Five years later, for a road movie, he put musicians James Taylor and Dennis Wilson in front of the camera.
+
+Hellman produced and directed [Ride in the Whirlwind](film:ride-in-the-whirlwind-1966) (1966) and [The Shooting](film:the-shooting-1966) (1966). Other directing credits include [Two-Lane Blacktop](film:two-lane-blacktop-1971) (1971) and [Cockfighter](film:cockfighter-1974) (1974). Hellman and [Harry Dean Stanton](person:harry-dean-stanton) have credits together on 3 films in the archive.

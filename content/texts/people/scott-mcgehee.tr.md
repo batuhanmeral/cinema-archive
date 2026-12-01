@@ -1,0 +1,3 @@
+Orange ilçesi doğumlu Scott McGehee, 20 Nisan 1962 tarihinde dünyaya geldi. Columbia Üniversitesi mezunu McGehee, [David Siegel](person:david-siegel) ile ilk uzun metrajını 1993'te çekti. İkili sonraki filmlerinin tamamında yönetmenliği paylaştı. Farklı türlerde çalışsalar da sık sık aile içindeki ilişkilere döndüler. McGehee, 2009'da Sundance Film Festivali'nin Amerikan kurmaca filmleri jürisinde yer aldı.
+
+McGehee, [Suture](film:suture-1993) (1993), [Dipsiz](film:the-deep-end-2001) (2001) ve [Uncertainty](film:uncertainty-2009) (2009) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. McGehee, [Umut Mevsimi](film:bee-season-2005) (2005) filminde yönetmen koltuğuna oturdu. Arşivdeki 4 filmin jeneriğinde McGehee ile David Siegel adları birlikte geçer.

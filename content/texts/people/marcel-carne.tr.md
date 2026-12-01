@@ -1,0 +1,3 @@
+Paris doğumlu Marcel Carné, 18 Ağustos 1906 tarihinde dünyaya geldi. Carné sinema eleştirileri yazarken [Jacques Feyder](person:jacques-feyder)'in yanında kamera asistanlığı yapıyordu. Bir süre haftalık Hebdo-Films dergisini yönetti. Feyder İngiltere'ye gidince 1936'da Jenny projesini ona devretti. Carné bu filmde tanıştığı şair ve senarist Jacques Prévert ile on yılı aşkın süre birlikte çalıştı.
+
+Carné, [Hôtel du Nord](film:hotel-du-nord-1938) (1938), [Le quai des brumes](film:port-of-shadows-1938) (1938), [Gün Ağarıyor](film:daybreak-1939) (1939) ve [Cennetin Çocukları](film:children-of-paradise-1945) (1945) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 3 filmin jeneriğinde Carné ile [Arletty](person:arletty) adları birlikte geçer.

@@ -1,0 +1,3 @@
+Louis Malle, Jacques Cousteau ile sualtında The Silent World belgeselini çekti. Film 1956'da Cannes'da Altın Palmiye'yi kazandı. Ertesi yıl belgesel dalındaki Oscar, film adına Cousteau'ya verildi. Malle 1958'de bir polisiye olan Elevator to the Gallows ile bir aşk hikâyesi olan The Lovers'ı yönetti.
+
+Fransa'da ve Hollywood'da çalışan Malle hem Fransızca hem İngilizce filmler çekti. 1975 tarihli [Black Moon](film:black-moon-1975) filminde senaryoyu da yazdı. 1978'de [Güzel Bebek](film:pretty-baby-1978) filminin yapımını ve yönetimini üstlendi. İki yıl sonra [Atlantic Şehri](film:atlantic-city-1980) gösterime girdi. 1987'de kendi hayatından yola çıkarak Au revoir les enfants'ı çekti.

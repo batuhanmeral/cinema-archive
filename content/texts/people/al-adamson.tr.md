@@ -1,0 +1,3 @@
+Hollywood doğumlu Al Adamson, 25 Temmuz 1929 tarihinde dünyaya geldi. Anne ve babası sessiz sinema oyuncusu olan Adamson, Halfway to Hell'de babası Victor Adamson'a yardım etti. Ardından Sam Sherman ile Independent-International Pictures adlı şirketi kurdu. Filmlerinin çoğu bu şirketten çıktı. Eşi, şarkıcı ve oyuncu Regina Carrol'a sık sık rol verdi. Sinemadan ayrılınca emlak işine geçti.
+
+Adamson, [Horror of the Blood Monsters](film:horror-of-the-blood-monsters-1970) (1970), [Brain of Blood](film:brain-of-blood-1971) (1971) ve [Dracula vs. Frankenstein](film:dracula-vs-frankenstein-1971) (1971) filmlerinde yapımcı ve yönetmen olarak çalıştı.

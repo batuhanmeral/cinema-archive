@@ -1,0 +1,3 @@
+Sidney doğumlu Peter Weir, 21 Ağustos 1944 tarihinde dünyaya geldi. Weir kırk yıla yayılan yönetmenlik hayatında farklı türlerde çalıştı. Avustralya'da çektiği filmlerden biri 1981 yapımı Gallipoli'ydi. Daha sonra Witness ve Master and Commander: The Far Side of the World gibi filmleri yönetti. Amerikan Sinema Akademisi 2022'de kendisine onur ödülü verdi.
+
+Weir, [The Cars That Ate Paris](film:the-cars-that-ate-paris-1974) (1974) ve [The Last Wave](film:the-last-wave-1977) (1977) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Weir, [Hanging Rock'ta Piknik](film:picnic-at-hanging-rock-1975) (1975) ve [Truman Show](film:the-truman-show-1998) (1998) filmlerinde yönetmen koltuğuna oturdu.

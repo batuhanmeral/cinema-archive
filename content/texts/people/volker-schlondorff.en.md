@@ -1,0 +1,3 @@
+Volker Schlöndorff was born on 31 March 1939 in Wiesbaden. Schlöndorff worked with [Margarethe von Trotta](person:margarethe-von-trotta), then his wife, in German cinema in the 1960s and 1970s. He often adapted novels. His version of Günter Grass's [The Tin Drum](film:the-tin-drum-1979) won the Palme d'Or at Cannes in 1979 and the Academy Award for foreign-language film.
+
+Schlöndorff wrote and directed [Young Törless](film:young-torless-1966) (1966), [The Lost Honor of Katharina Blum](film:the-lost-honor-of-katharina-blum-1975) (1975), [Germany in Autumn](film:germany-in-autumn-1978) (1978) and The Tin Drum (1979). Schlöndorff and [Angela Winkler](person:angela-winkler) have credits together on 3 films in the archive.

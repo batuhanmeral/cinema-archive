@@ -1,0 +1,3 @@
+Preston Sturges was born on 29 August 1898 in Chicago. Sturges had already made a living writing for the screen when he struck a bargain with Paramount. He sold the studio his story for [The Great McGinty](film:the-great-mcginty-1940) for ten dollars on condition that he could direct it himself. He also wrote plays and worked as an inventor.
+
+Sturges wrote and directed The Great McGinty (1940), [Sullivan's Travels](film:sullivan-s-travels-1941) (1941), [The Lady Eve](film:the-lady-eve-1941) (1941) and [Hail the Conquering Hero](film:hail-the-conquering-hero-1944) (1944). Sturges and [William Demarest](person:william-demarest) have credits together on 4 films in the archive.

@@ -1,0 +1,3 @@
+Ferrara doğumlu Michelangelo Antonioni, 29 Eylül 1912 tarihinde dünyaya geldi. Antonioni sinemanın yanı sıra öykü yazdı ve kurgucu olarak çalıştı. 1960 ile 1962 arasında yabancılaşma üzerine bir üçleme çekti. [L'Avventura](film:l-avventura-1960) ile açılan üçlemenin diğer iki filmi La Notte ve L'Eclisse oldu. [Blow-Up](film:blow-up-1966)'ı İngilizce çekti. [The Passenger](film:the-passenger-1975)'da ise birden fazla dil kullanıldı.
+
+Antonioni, [Po Vadisi'nin İnsanları](film:people-of-the-po-valley-1947) (1947), Serüven (1960), Cinayeti Gördüm (1966) ve Yolcu (1975) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi.

@@ -1,0 +1,3 @@
+Brooklyn doğumlu Richard Fleischer, 8 Aralık 1916 tarihinde dünyaya geldi. Animasyoncu Max Fleischer'in oğlu, yönetmenliğe RKO'nun düşük bütçeli yapımlar bölümünde başladı. Burada suç filmleri ve kara filmler çekti. Daha sonra 20,000 Leagues Under the Sea gibi büyük bütçeli yapımlar yönetti. 1940'larda başladığı sinema çalışmaları 1980'lerin sonlarına kadar sürdü. Fleischer Studios'un başkanlığını da üstlendi.
+
+Fleischer, [The Narrow Margin](film:the-narrow-margin-1952) (1952), [Fantastik Yolculuk](film:fantastic-voyage-1966) (1966), [Açlık](film:soylent-green-1973) (1973) ve [Amityville 3-D](film:amityville-3-d-1983) (1983) filmlerinde yönetmen koltuğuna oturdu.

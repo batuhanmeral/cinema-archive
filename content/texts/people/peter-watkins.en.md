@@ -1,0 +1,3 @@
+Peter Watkins was born on 29 October 1935 in Norbiton. For Culloden, Watkins treated the Jacobite uprising of 1745 as something a documentary crew could witness. In other films he turned the same method on an imagined near future. His writing and filmmaking both considered the position of viewers watching events presented to them as documentary evidence.
+
+Watkins wrote and directed [The War Game](film:the-war-game-1966) (1966), [Punishment Park](film:punishment-park-1971) (1971), [Edvard Munch](film:edvard-munch-1974) (1974) and [La Commune (Paris, 1871)](film:la-commune-paris-1871-2003) (2003).

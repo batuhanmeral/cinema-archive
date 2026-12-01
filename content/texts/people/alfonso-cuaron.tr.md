@@ -1,0 +1,3 @@
+Meksiko doğumlu Alfonso Cuarón, 28 Kasım 1961 tarihinde dünyaya geldi. Cuarón ilk uzun metrajı olan romantik komedi Sólo con tu pareja'yı 1991'de çekti. Ardından A Little Princess ve Great Expectations'ı sinemaya uyarladı. 2001'de çektiği büyüme hikâyesi Venedik Film Festivali'nde senaryo ödülünü kazandı ve özgün senaryo dalında Oscar'a aday gösterildi.
+
+Cuarón, [Ananı Da!](film:y-tu-mama-tambien-2001) (2001) ve [Son Umut](film:children-of-men-2006) (2006) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Cuarón, [Harry Potter ve Azkaban Tutsağı](film:harry-potter-and-the-prisoner-of-azkaban-2004) (2004) filminde yönetmen koltuğuna oturdu.

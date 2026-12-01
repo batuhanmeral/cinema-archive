@@ -1,0 +1,3 @@
+Halberstadt doğumlu Alexander Kluge, 14 Şubat 1932 tarihinde dünyaya geldi. Kluge Frankfurt'ta Theodor W. Adorno'nun öğrencisi oldu. Sinemada [Fritz Lang](person:fritz-lang)'ın yanında asistanlık yaptı. 1960'ta Nazi dönemini kurgu yoluyla ele alan ilk kısa filmini çekti. Ulm'da bir sinema enstitüsünün kuruluşunda çalıştı. 1987'de de televizyon için yapım yapan DCTP şirketini kurdu.
+
+Kluge, [Abschied von gestern](film:yesterday-girl-1967) (1967), [Die Artisten in der Zirkuskuppel: Ratlos](film:artists-under-the-big-top-perplexed-1968) (1968) ve [Deutschland im Herbst](film:germany-in-autumn-1978) (1978) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Kluge ile [Edgar Reitz](person:edgar-reitz) adları birlikte geçer.

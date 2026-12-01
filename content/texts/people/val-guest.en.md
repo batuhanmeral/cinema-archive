@@ -1,0 +1,3 @@
+Val Guest was born on 11 December 1911 in London. Guest entered cinema in the early 1930s as a writer of comedies before directing them himself. He went on to direct fourteen films for Hammer and to work in science fiction. Five decades separated his early writing work from the end of his film career in the early 1980s.
+
+Guest wrote and directed [The Quatermass Xperiment](film:the-quatermass-xperiment-1955) (1955) and [The Day the Earth Caught Fire](film:the-day-the-earth-caught-fire-1961) (1961). Guest also produced and directed [Expresso Bongo](film:expresso-bongo-1959) (1959). Other directing credits include [Casino Royale](film:casino-royale-1967) (1967). Guest and [Reginald Beckwith](person:reginald-beckwith) have credits together on 2 films in the archive.

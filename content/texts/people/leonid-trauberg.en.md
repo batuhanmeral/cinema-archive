@@ -1,0 +1,3 @@
+Leonid Trauberg was born in Odesa and moved with his family to Petrograd. In December 1921 he helped write the Manifesto of the Eccentric Theatre. The following year he and [Grigori Kozintsev](person:grigori-kozintsev) founded the Factory of the Eccentric Actor. It became a film school in 1924, the year the pair made their short The Adventures of Oktyabrina.
+
+Their first feature together was [The Devil's Wheel](film:the-devil-s-wheel-1926) in 1926. They also made [The Overcoat](film:the-overcoat-1926) that year. Trauberg taught in Leningrad while continuing to make films with Kozintsev. On [The New Babylon](film:the-new-babylon-1929), released in 1929, he took a writing credit as well.

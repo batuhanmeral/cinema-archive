@@ -1,0 +1,3 @@
+Andrew Kötting, 16 Aralık 1959 tarihinde doğdu. Kötting, büyükannesi Gladys ve kızı Eden ile birlikte Britanya kıyılarında dört ay süren bir yolculuğa çıktı. Deneysel kısa filmlerinin ardından çektiği ilk uzun metraj bu yolculuktan doğdu. Film Edinburgh Film Festivali'nde Channel 4 yönetmenlik ödülünü kazandı. Eden sonraki çalışmalarında da babasıyla birlikte çalıştı.
+
+Kötting, [Gallivant](film:gallivant-1996) (1996) filminde yönetmen koltuğuna oturdu. Kötting, [This Filthy Earth](film:this-filthy-earth-2001) (2001) ve [Ivul](film:ivul-2010) (2010) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi.

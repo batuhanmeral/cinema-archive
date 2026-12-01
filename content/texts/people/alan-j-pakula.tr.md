@@ -1,0 +1,3 @@
+Bronx doğumlu Alan J. Pakula, 7 Nisan 1928 tarihinde dünyaya geldi. Pakula'nın 1970'lerde yönettiği üç gerilim filmi paranoya üçlemesi adıyla anıldı. Watergate skandalını konu alan son film kendisine yönetmenlik dalında Oscar adaylığı getirdi. Daha sonra Sophie's Choice uyarlamasıyla bu kez senaryo dalında aynı ödüle aday gösterildi.
+
+Pakula, [Klute](film:klute-1971) (1971) ve [Parallax Esrarı](film:the-parallax-view-1974) (1974) filmlerinde yapımcı ve yönetmen olarak çalıştı. Pakula, [Başkanın Bütün Adamları](film:all-the-president-s-men-1976) (1976) filminde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Pakula ile [Robert Mulligan](person:robert-mulligan) adları birlikte geçer.

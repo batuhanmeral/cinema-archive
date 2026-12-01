@@ -1,0 +1,3 @@
+Krzysztof Kieślowski was born in Warsaw in 1941. The Polish director also wrote for the screen. His work in the late 1980s took two forms, the feature [A Short Film About Killing](film:a-short-film-about-killing-1988) in 1988 and the television series Dekalog in 1989. In 1991 he made The Double Life of Véronique.
+
+Kieślowski returned to a story told in several parts with his Three Colours trilogy. He had a screenwriting credit as well as a directing credit on each film. [Three Colors: Blue](film:three-colors-blue-1993) appeared in 1993, followed by [Three Colors: White](film:three-colors-white-1994) and [Three Colors: Red](film:three-colors-red-1994) in 1994. In 1995 he received Academy Award nominations for both directing and original screenplay.

@@ -1,0 +1,3 @@
+Miloš Forman was born on 18 February 1932 in Čáslav. In Czechoslovakia Forman made a comedy about a fire brigade's ball. Shown in cinemas during the Prague Spring, the film was subsequently banned after Warsaw Pact forces invaded the country in 1968. Forman left for the United States that year and continued to direct there.
+
+Forman wrote and directed [Black Peter](film:black-peter-1964) (1964), [Loves of a Blonde](film:loves-of-a-blonde-1965) (1965) and [The Firemen's Ball](film:the-firemen-s-ball-1967) (1967). Other directing credits include [One Flew Over the Cuckoo's Nest](film:one-flew-over-the-cuckoo-s-nest-1975) (1975). Forman and [Jan Vostrčil](person:jan-vostrcil) have credits together on 3 films in the archive.

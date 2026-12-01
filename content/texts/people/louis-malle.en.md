@@ -1,0 +1,3 @@
+Louis Malle went underwater with Jacques Cousteau to make The Silent World. Their documentary won the Palme d'Or in 1956. A year later it won the Academy Award for documentary, which was presented to Cousteau. In 1958 Malle directed two very different features, the crime film Elevator to the Gallows and the romantic drama The Lovers.
+
+Malle worked in French and English, moving between France and Hollywood. He wrote as well as directed [Black Moon](film:black-moon-1975) (1975), then produced and directed [Pretty Baby](film:pretty-baby-1978) (1978). He followed it with [Atlantic City](film:atlantic-city-1980) in 1980. In 1987 he drew on his own life for Au revoir les enfants.

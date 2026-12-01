@@ -1,0 +1,3 @@
+Spike Lee was born on 20 March 1957 in Atlanta. Lee studied at Morehouse College and at New York University's Tisch School of the Arts. As a student he directed Joe's Bed-Stuy Barbershop: We Cut Heads in 1983. His later films examined poverty in American cities, the media and relationships within Black communities. He also appeared in front of the camera.
+
+Lee wrote and directed [Do the Right Thing](film:do-the-right-thing-1989) (1989), [Malcolm X](film:malcolm-x-1992) (1992) and [Clockers](film:clockers-1995) (1995). Other directing credits include [Get on the Bus](film:get-on-the-bus-1996) (1996). Lee and [Albert Hall](person:albert-hall) have credits together on 2 films in the archive.

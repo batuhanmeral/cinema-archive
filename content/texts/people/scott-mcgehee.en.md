@@ -1,0 +1,3 @@
+Scott McGehee was born on 20 April 1962 in Orange County. McGehee graduated from Columbia University. He and [David Siegel](person:david-siegel) made their first feature together in 1993 and continued to share the directing credit on every film they made. Their films range across genres, often turning on relationships within a family. McGehee sat on the US dramatic jury at Sundance in 2009.
+
+McGehee wrote and directed [Suture](film:suture-1993) (1993), [The Deep End](film:the-deep-end-2001) (2001) and [Uncertainty](film:uncertainty-2009) (2009). Other directing credits include [Bee Season](film:bee-season-2005) (2005). McGehee and David Siegel have credits together on 4 films in the archive.

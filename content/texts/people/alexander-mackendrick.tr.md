@@ -1,0 +1,3 @@
+Boston doğumlu Alexander Mackendrick, 8 Eylül 1912 tarihinde dünyaya geldi. İskoç bir ailenin çocuğu olan Mackendrick altı yaşından itibaren Glasgow'da büyüdü. Reklam filmlerinde çalıştıktan sonra kurguya ve yönetmenliğe geçti. Ealing stüdyoları için komediler çekti. 1949 ile 1967 arasında dokuz uzun metraj yönetti. Ardından sinema eğitimi vermek üzere California Institute of the Arts'a geçti.
+
+Mackendrick, [Bol Bol Viski!](film:whisky-galore-1949) (1949), [Kadın Avcıları](film:the-ladykillers-1955) (1955) ve [Başarının Tatlı Kokusu](film:sweet-smell-of-success-1957) (1957) filmlerinde yönetmen koltuğuna oturdu.

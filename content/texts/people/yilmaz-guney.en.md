@@ -1,0 +1,3 @@
+Yılmaz Güney was born on 1 April 1937 in Adana. Born Yılmaz Pütün, Güney wrote novels and screenplays as well as acting and directing. In his films he often followed working people in Turkey. He shared the direction of Yol with [Şerif Gören](person:serif-goren). The film won the Palme d'Or at Cannes in 1982.
+
+Güney wrote and directed [An Ugly Man](film:an-ugly-man-1969) (1969), [Hope](film:hope-1970) (1970), [Anxiety](film:anxiety-1974) (1974) and [Friend](film:friend-1974) (1974). Güney also contributed to the screenplay of [The Herd](film:the-herd-1978) (1978). Güney and [Nizam Ergüden](person:nizam-erguden) have credits together on 3 films in the archive.

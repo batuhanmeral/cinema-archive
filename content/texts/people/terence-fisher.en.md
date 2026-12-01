@@ -1,0 +1,3 @@
+Terence Fisher was born on 23 February 1904 in London. Fisher made Gothic horror films in colour for Hammer. A Frankenstein film in 1957 put [Peter Cushing](person:peter-cushing) and [Christopher Lee](person:christopher-lee) before the camera and helped establish the studio's association with the genre. Fisher subsequently filmed [Dracula](film:dracula-1931) in 1958 and The Mummy the following year.
+
+Fisher directed [The Curse of Frankenstein](film:the-curse-of-frankenstein-1957) (1957), [The Revenge of Frankenstein](film:the-revenge-of-frankenstein-1958) (1958), [Island of Terror](film:island-of-terror-1966) (1966) and [The Devil Rides Out](film:the-devil-rides-out-1968) (1968). Fisher and Peter Cushing have credits together on 3 films in the archive.
