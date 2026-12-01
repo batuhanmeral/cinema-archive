@@ -1,0 +1,3 @@
+Marco Ferreri was born on 11 May 1928 in Milan. Ferreri began his filmmaking career in Spain, directing three films there in the 1950s. He subsequently made twenty-four Italian films. Eight of his films competed at Cannes. In 1991 he won the Golden Bear at the Berlin Film Festival.
+
+Ferreri wrote and directed [Dillinger Is Dead](film:dillinger-is-dead-1969) (1969), [La Grande Bouffe](film:la-grande-bouffe-1973) (1973) and [Tales of Ordinary Madness](film:tales-of-ordinary-madness-1981) (1981). Ferreri and [Michel Piccoli](person:michel-piccoli) have credits together on 2 films in the archive. Ferreri died in 1997.

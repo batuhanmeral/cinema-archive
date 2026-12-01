@@ -1,0 +1,3 @@
+Gifu doğumlu Masahiro Shinoda, 9 Mart 1931 tarihinde dünyaya geldi. Shinoda 1960 ile 1965 arasında Shochiku stüdyosu için filmler yönetti. 1966'dan itibaren bağımsız çalıştı. Geleneksel Japon tiyatrosundan ve edebiyatından yararlandı. Farklı türlerde çektiği filmlerde toplumun dışında kalan, kimi zaman suça yönelen karakterlere sık sık yer verdi.
+
+Shinoda, [Pale Flower](film:pale-flower-1964) (1964) ve [Double Suicide](film:double-suicide-1969) (1969) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Shinoda, [Assassination](film:assassination-1964) (1964) filminde yönetmen koltuğuna oturdu. Assassination, arşivin [Japon Yeni Dalgası](movement:japanese-new-wave) seçkisinde de yer alır. Shinoda 2025 yılında hayatını kaybetti.

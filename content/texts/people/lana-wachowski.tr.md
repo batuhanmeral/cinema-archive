@@ -1,0 +1,3 @@
+Şikago doğumlu Lana Wachowski, 21 Haziran 1965 tarihinde dünyaya geldi. Lana ilk uzun metrajını 1996'da kardeşi [Lilly Wachowski](person:lilly-wachowski) ile yönetti. İkili [The Matrix](film:the-matrix-1999) ile yönetmenlik dalında Saturn ödülünü kazandı. Dizinin devamında senaryo ve yönetmenliği paylaşmayı sürdürdüler. 2003'te çektikleri iki devam filmi de aynı yıl sinemalarda gösterildi.
+
+Wachowski, [Tuhaf İlişkiler](film:bound-1996) (1996), Matrix (1999) ve [Hızlı Yarışcı](film:speed-racer-2008) (2008) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. [Animatrix](film:the-animatrix-2003) (2003) filminin senaryosunda da imzası vardı. Arşivdeki 5 filmin jeneriğinde Wachowski ile Lilly Wachowski adları birlikte geçer.

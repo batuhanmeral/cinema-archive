@@ -1,0 +1,3 @@
+Jerry Zucker was born on 11 March 1950 in Milwaukee. Zucker wrote and directed film parodies with his brother David and [Jim Abrahams](person:jim-abrahams). The three also created the television comedy Police Squad!, later adapted into the Naked Gun films. In 1990 Zucker directed a different kind of story, the supernatural drama [Ghost](film:ghost-1990).
+
+Zucker wrote and directed [Airplane!](film:airplane-1980) (1980) and [Top Secret!](film:top-secret-1984) (1984). Other directing credits include Ghost (1990). Zucker and [David Zucker](person:david-zucker) have credits together on 2 films in the archive.

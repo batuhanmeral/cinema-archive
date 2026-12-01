@@ -1,0 +1,3 @@
+Kişinev doğumlu Lewis Milestone, 30 Eylül 1895 tarihinde dünyaya geldi. Milestone hem Two Arabian Knights hem de [All Quiet on the Western Front](film:all-quiet-on-the-western-front-1930) ile yönetmenlik dalında Oscar kazandı. [The Front](film:the-front-1976) Page ile 1931'de bir kez daha aynı ödüle aday gösterildi. 1950'ler boyunca film çekmeyi sürdürdü. Son filmi 1962 tarihli Mutiny on the Bounty oldu.
+
+Milestone, Batı Cephesinde Yeni Bir Şey Yok (1930) ve [Martha Ivers'in Aşkı](film:the-strange-love-of-martha-ivers-1946) (1946) filmlerinde yönetmen koltuğuna oturdu. Milestone, [Soyguncular](film:ocean-s-eleven-1960) (1960) filminde yapımcı ve yönetmen olarak çalıştı. Milestone 1980 yılında hayatını kaybetti.

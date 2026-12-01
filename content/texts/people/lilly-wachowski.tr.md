@@ -1,0 +1,3 @@
+Şikago doğumlu Lilly Wachowski, 29 Aralık 1967 tarihinde dünyaya geldi. Lilly ilk uzun metrajı [Bound](film:bound-1996)'da kardeşi [Lana Wachowski](person:lana-wachowski) ile birlikte senaryoyu yazdı ve yönetmenliği paylaştı. [The Matrix](film:the-matrix-1999)'in ardından The Matrix Reloaded ve The Matrix Revolutions adlı iki devam filmini yazıp çektiler. Ortak çalışmaları film yapımcılığına ve televizyona da uzandı.
+
+Wachowski, Tuhaf İlişkiler (1996), Matrix (1999) ve [Hızlı Yarışcı](film:speed-racer-2008) (2008) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. [Animatrix](film:the-animatrix-2003) (2003) filminin senaryosunda da imzası vardı. Arşivdeki 5 filmin jeneriğinde Wachowski ile Lana Wachowski adları birlikte geçer.

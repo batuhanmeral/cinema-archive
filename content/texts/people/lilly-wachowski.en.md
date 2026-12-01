@@ -1,0 +1,3 @@
+Lilly Wachowski was born on 29 December 1967 in Chicago. Lilly worked with her sister [Lana Wachowski](person:lana-wachowski) as a screenwriter and director on [Bound](film:bound-1996), their first feature. After [The Matrix](film:the-matrix-1999) they wrote and directed two sequels, The Matrix Reloaded and The Matrix Revolutions. The sisters' work as a team extended beyond directing to film production and television.
+
+Wachowski wrote and directed Bound (1996), The Matrix (1999) and [Speed Racer](film:speed-racer-2008) (2008). Wachowski also contributed to the screenplay of [The Animatrix](film:the-animatrix-2003) (2003). Wachowski and Lana Wachowski have credits together on 5 films in the archive.

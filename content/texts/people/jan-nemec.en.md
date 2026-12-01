@@ -1,0 +1,3 @@
+Jan Němec was born on 12 July 1936 in Prague. Němec attended the Prague film school FAMU in the late 1950s. His graduation project adapted a story by Arnošt Lustig drawn from the author's experience of the Holocaust. He returned to Lustig's writing for [Diamonds of the Night](film:diamonds-of-the-night-1964), released in 1964.
+
+Němec wrote and directed Diamonds of the Night (1964), [Pearls of the Deep](film:pearls-of-the-deep-1966) (1966) and [The Party and the Guests](film:the-party-and-the-guests-1966) (1966). Němec and [Evald Schorm](person:evald-schorm) have credits together on 2 films in the archive. The archive includes Diamonds of the Night in its selection for [Czechoslovak New Wave](movement:czechoslovak-new-wave). Němec died in 2016.

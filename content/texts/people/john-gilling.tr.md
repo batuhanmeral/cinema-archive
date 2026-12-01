@@ -1,0 +1,3 @@
+Londra doğumlu John Gilling, 29 Mayıs 1912 tarihinde dünyaya geldi. Gilling sinema yönetmenliğinin yanı sıra televizyonda senaryo ve yapım işlerinde çalıştı. Hammer'da 1961'de The Shadow of the Cat adlı korku filmini çekti. Beş yıl sonra hem The Plague of the Zombies hem [The Reptile](film:the-reptile-1966) gösterime girdi. Ertesi yıl The Mummy's Shroud'u yönetti.
+
+Gilling, [The Gamma People](film:the-gamma-people-1956) (1956) ve [The Flesh and the Fiends](film:the-flesh-and-the-fiends-1960) (1960) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Gilling, The Reptile (1966) filminde yönetmen koltuğuna oturdu. Gilling 1984 yılında hayatını kaybetti.

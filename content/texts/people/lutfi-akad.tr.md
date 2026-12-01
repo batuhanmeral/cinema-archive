@@ -1,0 +1,3 @@
+Konstantinopolis doğumlu Lütfi Akad, 2 Eylül 1916 tarihinde dünyaya geldi. Akad, 1949'da Halide Edib Adıvar'ın Vurun Kahpeye adlı romanını sinemaya uyarladı. 1970'lerde [Gelin](film:the-bride-1973), [Düğün](film:the-wedding-1973) ve Diyet filmlerinden oluşan üçlemeyi çekti. Daha sonra sinema için film çekmeyi bıraktı. Yönetmenlik çalışmalarını televizyonda, özellikle edebiyat uyarlamalarıyla sürdürdü.
+
+Akad, [Vesikalı Yarim](film:my-prostitute-love-1968) (1968) filminde yönetmen koltuğuna oturdu. Akad, Gelin (1973) ve Düğün (1973) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Akad ile [Hülya Koçyiğit](person:hulya-kocyigit) adları birlikte geçer. Akad 2011 yılında hayatını kaybetti.

@@ -1,0 +1,3 @@
+Joseph L. Mankiewicz was born on 11 February 1909 in Wilkes-Barre. Mankiewicz graduated from Columbia University in 1928 and went to Europe. There he reported for the Chicago Tribune and translated German intertitles into English. Later, as a film director, he often used voice-over narration and flashbacks. Actors he directed included [Bette Davis](person:bette-davis) and [Gene Tierney](person:gene-tierney).
+
+Mankiewicz directed [The Ghost and Mrs. Muir](film:the-ghost-and-mrs-muir-1947) (1947) and [Suddenly, Last Summer](film:suddenly-last-summer-1959) (1959). Mankiewicz also wrote and directed [All About Eve](film:all-about-eve-1950) (1950). Mankiewicz and [George Sanders](person:george-sanders) have credits together on 2 films in the archive. Mankiewicz died in 1993.

@@ -1,0 +1,3 @@
+Joel Schumacher was born on 29 August 1939 in New York City. Schumacher worked as a fashion designer before entering film. In 1981 he directed his first feature, the science-fiction comedy The Incredible Shrinking Woman. In the following decade his work ranged from science-fiction horror to large studio productions. Over four decades he directed more than twenty features.
+
+Schumacher directed [The Lost Boys](film:the-lost-boys-1987) (1987), [Falling Down](film:falling-down-1993) (1993) and [Batman & Robin](film:batman-robin-1997) (1997). Schumacher also contributed to the screenplay of [The Wiz](film:the-wiz-1978) (1978). Schumacher died in 2020.

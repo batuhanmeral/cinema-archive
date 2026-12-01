@@ -1,0 +1,3 @@
+Neuilly-sur-Seine doğumlu Jean Rollin, 3 Kasım 1938 tarihinde dünyaya geldi. Rollin kısa filmlerle işe başladı. 1968 ile 1971 arasında vampirler üzerine dört film çekti. 1970'lerin ilerleyen yıllarında bu konuya döndü. Yönetmenliğin yanında roman yazdı ve oyunculuk yaptı. Filmlerinde kamera çoğu kez sabit kalır, diyaloglar gündelik konuşmadan çok şiire yaklaşır.
+
+Rollin, [Le Viol du vampire](film:the-rape-of-the-vampire-1968) (1968), [Fascination](film:fascination-1979) (1979) ve [La morte vivante](film:the-living-dead-girl-1982) (1982) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Rollin 2010 yılında hayatını kaybetti.

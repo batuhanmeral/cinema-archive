@@ -1,0 +1,3 @@
+Jean-Jacques Beineix was born on 8 October 1946 in 17th arrondissement of Paris. Beineix spent three years assisting Jean Becker on the television series Les Saintes chéries. He also enrolled in medical school, leaving after May 1968, and sat the entrance examination for the Paris film school without gaining a place. He continued to work as an assistant before directing his own features.
+
+Beineix wrote and directed [Diva](film:diva-1981) (1981), [The Moon in the Gutter](film:the-moon-in-the-gutter-1983) (1983) and [Betty Blue](film:betty-blue-1986) (1986). Beineix and [Dominique Pinon](person:dominique-pinon) have credits together on 2 films in the archive. Beineix died in 2022.

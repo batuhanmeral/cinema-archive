@@ -1,0 +1,3 @@
+Le Coteau doğumlu Jean-Pierre Jeunet, 3 Eylül 1953 tarihinde dünyaya geldi. Jeunet ilk uzun metrajını 1991'de [Marc Caro](person:marc-caro) ile birlikte yönetti. İkili dört yıl sonra yeniden ortak bir film yaptı. Fransa'daki bu filmlerden sonra Jeunet ABD'de Alien dizisinin dördüncü filmi Alien Resurrection'ı çekti. 2001'de ise [Amélie](film:amelie-2001) gösterime girdi.
+
+Jeunet, [Şarküteri](film:delicatessen-1991) (1991), [Kayıp Çocuklar Şehri](film:the-city-of-lost-children-1995) (1995) ve Amelie (2001) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 3 filmin jeneriğinde Jeunet ile [Dominique Pinon](person:dominique-pinon) adları birlikte geçer.

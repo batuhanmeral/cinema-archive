@@ -1,0 +1,3 @@
+New York doğumlu Joel Schumacher, 29 Ağustos 1939 tarihinde dünyaya geldi. Schumacher sinemaya geçmeden önce moda tasarımcısı olarak çalıştı. İlk uzun metrajını 1981'de yönetti. The Incredible Shrinking Woman adlı bu film bir bilimkurgu komedisiydi. Daha sonra bilimkurgu ve korkunun yanı sıra büyük stüdyo yapımlarında çalıştı. Kırk yılda yirmiden fazla uzun metraj çekti.
+
+Schumacher, [Kayıp Gençler](film:the-lost-boys-1987) (1987), [Sonun Başlangıcı](film:falling-down-1993) (1993) ve [Batman ve Robin](film:batman-robin-1997) (1997) filmlerinde yönetmen koltuğuna oturdu. [The Wiz](film:the-wiz-1978) (1978) filminin senaryosunda da imzası vardı. Schumacher 2020 yılında hayatını kaybetti.

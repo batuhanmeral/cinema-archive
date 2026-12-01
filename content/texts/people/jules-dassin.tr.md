@@ -1,0 +1,3 @@
+Middletown doğumlu Jules Dassin, 18 Aralık 1911 tarihinde dünyaya geldi. Hollywood'da kara listeye alınan Dassin, yönetmenliği önce Fransa'da sonra Yunanistan'da sürdürdü. Soygun filmi [Rififi](film:rififi-1955) ile 1955'te Cannes'da yönetmenlik ödülünü kazandı. Daha sonra kendi filmi Never on Sunday'i Illya Darling adıyla bir sahne müzikaline uyarladı.
+
+Dassin, [Gece ve Şehir](film:night-and-the-city-1950) (1950) ve Rififi (1955) filmlerinde yönetmen koltuğuna oturdu. Dassin, [Topkapı](film:topkapi-1964) (1964) filminde yapımcı ve yönetmen olarak çalıştı. Dassin 2008 yılında hayatını kaybetti.

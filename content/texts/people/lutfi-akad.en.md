@@ -1,0 +1,3 @@
+Lütfi Akad was born on 2 September 1916 in Constantinople. Akad directed an adaptation of Halide Edib Adıvar's novel Vurun Kahpeye in 1949. In the 1970s he made a trilogy comprising [The Bride](film:the-bride-1973), [The Wedding](film:the-wedding-1973) and The Sacrifice. Later he moved away from feature filmmaking and directed adaptations for television.
+
+Akad directed [My Prostitute Love](film:my-prostitute-love-1968) (1968). Akad also wrote and directed The Bride (1973) and The Wedding (1973). Akad and [Hülya Koçyiğit](person:hulya-kocyigit) have credits together on 2 films in the archive. Akad died in 2011.

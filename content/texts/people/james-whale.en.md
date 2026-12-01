@@ -1,0 +1,3 @@
+James Whale was born on 22 July 1889 in Dudley. Whale studied art and served as a British Army officer during the First World War. He worked in the theatre as both actor and director before spending most of his film career in Hollywood. Alongside his horror films of the early 1930s, he directed the musical Show Boat in 1936.
+
+Whale directed [Frankenstein](film:frankenstein-1931) (1931), [The Old Dark House](film:the-old-dark-house-1932) (1932) and [Bride of Frankenstein](film:bride-of-frankenstein-1935) (1935). Whale and [Boris Karloff](person:boris-karloff) have credits together on 3 films in the archive. Whale died in 1957.

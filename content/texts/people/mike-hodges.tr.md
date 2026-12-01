@@ -1,0 +1,3 @@
+Bristol doğumlu Mike Hodges, 29 Temmuz 1932 tarihinde dünyaya geldi. Hodges televizyonda çeşitli işlerde çalıştıktan sonra 1971'de suç ve gerilim türündeki ilk uzun metrajını çekti. Bir yıl sonra gerilime mizah katan Pulp geldi. The Terminal Man ile bilimkurgu ve korkuya geçti. [Croupier](film:croupier-1998) ile yeniden suç sinemasına döndü.
+
+Hodges, [Alçaklar](film:get-carter-1971) (1971) filminde senaryo ve yönetmenlik görevlerini üstlendi. Hodges, [Fezada Çarpışanlar](film:flash-gordon-1980) (1980) ve Croupier (1998) filmlerinde yönetmen koltuğuna oturdu. Hodges 2022 yılında hayatını kaybetti.

@@ -1,0 +1,3 @@
+Keith Fulton, 17 Ekim 1965'te Boston'da doğdu. 1996'da [Louis Pepe](person:louis-pepe) ile birlikte yönettiği [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996) filminde anlatıcı olarak sesi de duyulur. Fulton aynı filmin senaryosunda, yapımında ve görüntü yönetiminde çalıştı.
+
+Fulton ile Pepe, 2002'de gösterime giren [Lost in La Mancha](film:lost-in-la-mancha-2002) filminin senaryosunu ve yönetmenliğini paylaştı. Dört yıl sonra [Brothers of the Head](film:brothers-of-the-head-2006) filmini birlikte yönettiler. Arşivde bu üç filmin üçü de yer alıyor. [Terry Gilliam](person:terry-gilliam)'ın adı Fulton'ın çalıştığı filmlerin ikisinin jeneriğinde geçiyor.

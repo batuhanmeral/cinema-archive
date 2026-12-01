@@ -1,0 +1,3 @@
+Jean-Pierre Jeunet was born on 3 September 1953 in Le Coteau. Jeunet directed his first feature with [Marc Caro](person:marc-caro) in 1991. The pair worked together again four years later. After these French films Jeunet went to the United States to direct Alien Resurrection, the fourth entry in the Alien series. In 2001 he made [Amélie](film:amelie-2001).
+
+Jeunet wrote and directed [Delicatessen](film:delicatessen-1991) (1991), [The City of Lost Children](film:the-city-of-lost-children-1995) (1995) and Amélie (2001). Jeunet and [Dominique Pinon](person:dominique-pinon) have credits together on 3 films in the archive.

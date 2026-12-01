@@ -1,0 +1,3 @@
+Milwaukee doğumlu Jerry Zucker, 11 Mart 1950 tarihinde dünyaya geldi. Zucker kardeşi David ve [Jim Abrahams](person:jim-abrahams) ile birlikte sinema parodileri yazıp yönetti. Üçü televizyonda Police Squad! adlı komedi dizisini hazırladı. Naked Gun filmleri bu diziden uyarlandı. Zucker 1990'da tür değiştirerek doğaüstü bir dram olan [Ghost](film:ghost-1990)'u yönetti.
+
+Zucker, [Uçak](film:airplane-1980) (1980) ve [Çok Gizli](film:top-secret-1984) (1984) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Zucker, Hayalet (1990) filminde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Zucker ile [David Zucker](person:david-zucker) adları birlikte geçer.

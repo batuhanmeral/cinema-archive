@@ -1,0 +1,3 @@
+Lindsay Anderson was born on 17 April 1923 in Bengaluru. Anderson worked as a critic and directed plays at the Royal Court Theatre and in London's West End. In the cinema he made three films featuring [Malcolm McDowell](person:malcolm-mcdowell) as Mick Travis. The first won the Palme d'Or at Cannes in 1969.
+
+Anderson directed [This Sporting Life](film:this-sporting-life-1963) (1963) and [Britannia Hospital](film:britannia-hospital-1982) (1982). Anderson also produced and directed [if....](film:if-1968) (1968). Anderson and Malcolm McDowell have credits together on 2 films in the archive. Anderson died in 1994.

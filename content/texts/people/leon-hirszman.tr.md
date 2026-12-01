@@ -1,0 +1,3 @@
+Lins de Vasconcelos doğumlu Leon Hirszman, 22 Kasım 1937 tarihinde dünyaya geldi. Hirszman Brezilya'da yönetmenliğin yanı sıra yapımcılık yaptı ve senaryo yazdı. Brezilya Komünist Partisi üyesiydi. Emekçilerin hayatlarını konu alan filmler çekti. Brezilya'da askerî diktatörlüğün sürdüğü yıllarda Latin Amerika'da yaşanan siyasal çatışmalar da sinemasında yer buldu.
+
+Hirszman, [Cinco Vezes Favela](film:five-times-favela-1962) (1962), [A Falecida](film:the-deceased-1965) (1965) ve [S. Bernardo](film:saint-bernard-1972) (1972) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Cinco Vezes Favela, arşivin [Cinema Novo](movement:cinema-novo) seçkisinde de yer alır. Hirszman 1987 yılında hayatını kaybetti.

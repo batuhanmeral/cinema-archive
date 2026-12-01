@@ -1,0 +1,3 @@
+John McTiernan was born on 8 January 1951 in Albany. McTiernan directed two action films in consecutive years in the 1980s, moving from [Predator](film:predator-1987) in 1987 to [Die Hard](film:die-hard-1988) in 1988. He went on to make The Hunt for Red October in 1990. In 1999 his releases included [The Thomas Crown Affair](film:the-thomas-crown-affair-1968) and The 13th Warrior.
+
+McTiernan directed Predator (1987) and Die Hard (1988). McTiernan also produced and directed [Last Action Hero](film:last-action-hero-1993) (1993). McTiernan and [Arnold Schwarzenegger](person:arnold-schwarzenegger) have credits together on 2 films in the archive.

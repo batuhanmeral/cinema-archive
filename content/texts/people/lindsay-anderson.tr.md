@@ -1,0 +1,3 @@
+Bangalore doğumlu Lindsay Anderson, 17 Nisan 1923 tarihinde dünyaya geldi. Anderson sinema eleştirileri yazdı, Londra'da Royal Court Theatre'da ve West End'de oyunlar yönetti. Sinemada Mick Travis karakterini konu alan üç film çekti. Bu filmlerde rolü [Malcolm McDowell](person:malcolm-mcdowell) oynadı. Üçlemenin ilk filmi 1969'da Cannes'da Altın Palmiye'yi kazandı.
+
+Anderson, [Sporcunun Hayatı](film:this-sporting-life-1963) (1963) ve [Britannia Hospital](film:britannia-hospital-1982) (1982) filmlerinde yönetmen koltuğuna oturdu. Anderson, [Eğer](film:if-1968) (1968) filminde yapımcı ve yönetmen olarak çalıştı. Arşivdeki 2 filmin jeneriğinde Anderson ile Malcolm McDowell adları birlikte geçer. Anderson 1994 yılında hayatını kaybetti.

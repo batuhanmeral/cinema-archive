@@ -1,0 +1,3 @@
+Masahiro Shinoda was born on 9 March 1931 in Gifu. Shinoda directed for the Shochiku studio between 1960 and 1965 and worked independently from 1966. He drew on traditional Japanese theatre and fiction. Characters who lived outside conventional society, sometimes turning to crime, recur across the different genres he explored.
+
+Shinoda wrote and directed [Pale Flower](film:pale-flower-1964) (1964) and [Double Suicide](film:double-suicide-1969) (1969). Other directing credits include [Assassination](film:assassination-1964) (1964). The archive includes Assassination in its selection for [Japanese New Wave](movement:japanese-new-wave). Shinoda died in 2025.

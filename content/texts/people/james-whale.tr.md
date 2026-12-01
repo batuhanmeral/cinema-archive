@@ -1,0 +1,3 @@
+Dudley doğumlu James Whale, 22 Temmuz 1889 tarihinde dünyaya geldi. Sanat eğitimi alan Whale, Birinci Dünya Savaşı sırasında İngiliz ordusunda subay olarak görev yaptı. Tiyatroda hem oyunculuk hem yönetmenlik yaptı. Sinema çalışmalarının çoğunu Hollywood'da gerçekleştirdi. 1930'ların başında çektiği korku filmlerinden sonra 1936'da Show Boat müzikalini yönetti.
+
+Whale, [Frankenstein](film:frankenstein-1931) (1931), [Eski Karanlık Ev](film:the-old-dark-house-1932) (1932) ve [Frankenstein'ın Gelini](film:bride-of-frankenstein-1935) (1935) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 3 filmin jeneriğinde Whale ile [Boris Karloff](person:boris-karloff) adları birlikte geçer. Whale 1957 yılında hayatını kaybetti.

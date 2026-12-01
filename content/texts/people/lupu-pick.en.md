@@ -1,0 +1,3 @@
+Lupu Pick was born on 2 January 1886 in Iași. Pick appeared on stage in Hamburg, Flensburg and Berlin before he began acting in films. Between 1910 and 1928 he appeared in fifty films. In 1917 he set up the production company Rex-Film AG. He later worked to organise film workers in Germany.
+
+Pick wrote and directed [Shattered](film:shattered-1921) (1921). Pick also produced and directed [Nights of Terror](film:nights-of-terror-1921) (1921) and [New Year's Eve](film:new-year-s-eve-1924) (1924). Pick and [Edith Posca](person:edith-posca) have credits together on 3 films in the archive. The archive includes Nights of Terror in its selection for [German Expressionism](movement:german-expressionism). Pick died in 1931.

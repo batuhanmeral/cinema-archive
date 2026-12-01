@@ -1,0 +1,3 @@
+Brooklyn doğumlu Joseph H. Lewis, 6 Nisan 1907 tarihinde dünyaya geldi. Lewis sinema ve televizyonda yönetmenliğin yanı sıra kurgu yaptı. Otuz yıl boyunca düşük bütçeli westernler ve aksiyon filmleri çekti. Gerilim ve müzikal türlerinde de çalıştı. 1946 yapımı The Jolson Story'de özellikle müzikal sahneleri yönetmekle görevliydi. 1966'da emekliye ayrıldı.
+
+Lewis, [My Name Is Julia Ross](film:my-name-is-julia-ross-1945) (1945), [Ölümcül Kadın](film:gun-crazy-1950) (1950) ve [The Big Combo](film:the-big-combo-1955) (1955) filmlerinde yönetmen koltuğuna oturdu. Lewis 2000 yılında hayatını kaybetti.

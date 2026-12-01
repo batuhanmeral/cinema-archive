@@ -1,0 +1,3 @@
+Louis Pepe was born on 7 August 1966. For [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996), released in 1996, he worked as cinematographer and producer as well as writer and director. He shared the directing credit with [Keith Fulton](person:keith-fulton), a partner on each of the three films he directed in the archive.
+
+In 2002 Pepe and Fulton wrote and directed [Lost in La Mancha](film:lost-in-la-mancha-2002). Their next archive film together was [Brothers of the Head](film:brothers-of-the-head-2006), released in 2006. [Terry Gilliam](person:terry-gilliam) has credits on two of the films on which Pepe worked.

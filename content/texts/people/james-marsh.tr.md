@@ -1,0 +1,3 @@
+Truro doğumlu James Marsh, 30 Nisan 1963 tarihinde dünyaya geldi. Marsh bursla gittiği Oxford'da İngiliz edebiyatı okudu. BBC için şarkıcı Marvin Gaye ve animasyoncu [Jan Švankmajer](person:jan-svankmajer) gibi sanatçılar hakkında belgeseller çekti. [Man on Wire](film:man-on-wire-2008) ile belgesel dalında Oscar kazandı. Daha sonra fizikçi Stephen Hawking'in hayatını konu alan The Theory of Everything'i yönetti.
+
+Marsh, [Wisconsin Death Trip](film:wisconsin-death-trip-1999) (1999) ve [Kral](film:the-king-2006) (2006) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Marsh, Teldeki Adam (2008) filminde yönetmen koltuğuna oturdu.

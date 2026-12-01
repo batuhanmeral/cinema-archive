@@ -1,0 +1,3 @@
+Leon Hirszman was born on 22 November 1937 in Lins de Vasconcelos. Hirszman worked as producer and screenwriter as well as directing in Brazil. He was a member of the Brazilian Communist Party. Working people's lives and the political conflicts of Latin America during the Brazilian military dictatorship became subjects for his films.
+
+Hirszman wrote and directed [Five Times Favela](film:five-times-favela-1962) (1962), [The Deceased](film:the-deceased-1965) (1965) and [Saint Bernard](film:saint-bernard-1972) (1972). The archive includes Five Times Favela in its selection for [Cinema Novo](movement:cinema-novo). Hirszman died in 1987.

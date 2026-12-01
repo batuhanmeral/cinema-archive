@@ -1,0 +1,3 @@
+Lewis Milestone was born on 30 September 1895 in Chișinău. Milestone won an Academy Award for directing Two Arabian Knights and another for [All Quiet on the Western Front](film:all-quiet-on-the-western-front-1930). His work on [The Front](film:the-front-1976) Page brought a further nomination in 1931. He continued to direct through the 1950s and finished with Mutiny on the Bounty in 1962.
+
+Milestone directed All Quiet on the Western Front (1930) and [The Strange Love of Martha Ivers](film:the-strange-love-of-martha-ivers-1946) (1946). Milestone also produced and directed [Ocean's Eleven](film:ocean-s-eleven-1960) (1960). Milestone died in 1980.

@@ -1,0 +1,3 @@
+Joseph Losey was born on 14 January 1909 in La Crosse. Losey studied with Bertolt Brecht in Germany and returned to the United States. When Hollywood blacklisted him in the 1950s he moved to Europe, making most of his subsequent films in Britain. Harold Pinter wrote the screenplays for three of them, including [The Servant](film:the-servant-1963).
+
+Losey produced and directed The Servant (1963). Other directing credits include [Modesty Blaise](film:modesty-blaise-1966) (1966) and [Secret Ceremony](film:secret-ceremony-1968) (1968). Losey and [Dirk Bogarde](person:dirk-bogarde) have credits together on 2 films in the archive. Losey died in 1984.

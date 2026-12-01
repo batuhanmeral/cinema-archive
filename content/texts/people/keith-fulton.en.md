@@ -1,0 +1,3 @@
+Keith Fulton was born in Boston on 17 October 1965. His voice appears as the narrator of [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996) (1996), a film he directed with [Louis Pepe](person:louis-pepe). Behind the camera, Fulton's credits also include writing, production and cinematography.
+
+Fulton and Pepe again shared directing and writing duties on [Lost in La Mancha](film:lost-in-la-mancha-2002), released in 2002. Four years later they co-directed [Brothers of the Head](film:brothers-of-the-head-2006). All three films are in the archive. [Terry Gilliam](person:terry-gilliam) appears in the credits of two films on which Fulton worked.

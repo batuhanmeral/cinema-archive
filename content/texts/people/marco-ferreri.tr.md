@@ -1,0 +1,3 @@
+Milano doğumlu Marco Ferreri, 11 Mayıs 1928 tarihinde dünyaya geldi. Ferreri yönetmenliğe İspanya'da başladı. 1950'lerde burada üç film çekti. Daha sonraki çalışmaları arasında yirmi dört İtalyan filmi vardı. Cannes Film Festivali'nin yarışmasına sekiz filmi katıldı. 1991'de Berlin Film Festivali'nde Altın Ayı'yı kazandı.
+
+Ferreri, [Dillinger è morto](film:dillinger-is-dead-1969) (1969), [La Grande Bouffe](film:la-grande-bouffe-1973) (1973) ve [Storie di ordinaria follia](film:tales-of-ordinary-madness-1981) (1981) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Ferreri ile [Michel Piccoli](person:michel-piccoli) adları birlikte geçer. Ferreri 1997 yılında hayatını kaybetti.

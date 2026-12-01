@@ -1,0 +1,3 @@
+La Crosse doğumlu Joseph Losey, 14 Ocak 1909 tarihinde dünyaya geldi. Losey Almanya'da Bertolt Brecht'in yanında eğitim aldıktan sonra ABD'ye döndü. 1950'lerde Hollywood'da kara listeye alınınca Avrupa'ya yerleşti. Bundan sonraki filmlerinin çoğunu Britanya'da çekti. Aralarında [The Servant](film:the-servant-1963)'ın da bulunduğu üç filminin senaryosunu Harold Pinter yazdı.
+
+Losey, Genç Hizmetçiler (1963) filminde yapımcı ve yönetmen olarak çalıştı. Losey, [Dişi James Bond](film:modesty-blaise-1966) (1966) ve [Secret Ceremony](film:secret-ceremony-1968) (1968) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Losey ile [Dirk Bogarde](person:dirk-bogarde) adları birlikte geçer. Losey 1984 yılında hayatını kaybetti.

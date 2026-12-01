@@ -1,0 +1,3 @@
+Jean-Jacques Beineix, 8 Ekim 1946 tarihinde Paris'te doğdu. Beineix, Les Saintes chéries adlı televizyon dizisinde üç yıl Jean Becker'in yardımcılığını yaptı. Tıp fakültesine de girdi ancak Mayıs 1968'den sonra okulu bıraktı. Paris'teki sinema okulunun giriş sınavını kazanamadı. Kendi uzun metrajlarını yönetmeden önce yardımcılık yapmayı sürdürdü.
+
+Beineix, [Diva](film:diva-1981) (1981), [La Lune dans le caniveau](film:the-moon-in-the-gutter-1983) (1983) ve [Sabah Ateşi 37°2](film:betty-blue-1986) (1986) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Beineix ile [Dominique Pinon](person:dominique-pinon) adları birlikte geçer. Beineix 2022 yılında hayatını kaybetti.

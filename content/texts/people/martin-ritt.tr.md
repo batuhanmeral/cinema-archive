@@ -1,0 +1,3 @@
+New York doğumlu Martin Ritt, 2 Mart 1914 tarihinde dünyaya geldi. Ritt tiyatroda Federal Theater Project ve Group Theatre ile çalıştı. Ardından Actors Studio'da [Elia Kazan](person:elia-kazan)'ın yardımcılığını yaptı. ABD'deki antikomünist kampanyalar televizyondaki yönetmenlik çalışmalarını kesintiye uğrattı. 1957'de Edge of the City adlı ilk uzun metrajını çekti.
+
+Ritt, [Paris Blues](film:paris-blues-1961) (1961) filminde yönetmen koltuğuna oturdu. Ritt, [Utanç Duvarında Casusluk](film:the-spy-who-came-in-from-the-cold-1965) (1965) ve [The Front](film:the-front-1976) (1976) filmlerinde yapımcı ve yönetmen olarak çalıştı. Ritt 1990 yılında hayatını kaybetti.

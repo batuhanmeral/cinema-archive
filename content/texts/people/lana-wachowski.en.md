@@ -1,0 +1,3 @@
+Lana Wachowski was born on 21 June 1965 in Chicago. Lana first directed a feature with her sister [Lilly Wachowski](person:lilly-wachowski) in 1996. They won the Saturn Award for directing [The Matrix](film:the-matrix-1999) and continued to write as well as direct the series. Both sequels they made in 2003 reached cinemas that same year.
+
+Wachowski wrote and directed [Bound](film:bound-1996) (1996), The Matrix (1999) and [Speed Racer](film:speed-racer-2008) (2008). Wachowski also contributed to the screenplay of [The Animatrix](film:the-animatrix-2003) (2003). Wachowski and Lilly Wachowski have credits together on 5 films in the archive.

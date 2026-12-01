@@ -1,0 +1,3 @@
+[San Francisco](film:san-francisco-1936) doğumlu Mervyn LeRoy, 15 Ekim 1900 tarihinde dünyaya geldi. LeRoy 1930'larda Warner Bros.'ta yönetmenlik yaptı. Suç filmlerinin yanı sıra müzikaller çekti. 1939'da hem yönetmen hem yapımcı olarak çalışmak üzere Metro-Goldwyn-Mayer'e geçti. Yeni stüdyosunda yapımcılığını üstlendiği ilk filmler arasında [The Wizard of Oz](film:the-wizard-of-oz-1939) yer alıyordu.
+
+LeRoy, [Ben Bir Pranga Kaçağıyım](film:i-am-a-fugitive-from-a-chain-gang-1932) (1932), [Gold Diggers of 1933](film:gold-diggers-of-1933-1933) (1933) ve [Waterloo Köprüsü](film:waterloo-bridge-1940) (1940) filmlerinde yönetmen koltuğuna oturdu. LeRoy 1987 yılında hayatını kaybetti.

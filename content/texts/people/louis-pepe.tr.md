@@ -1,0 +1,3 @@
+Louis Pepe, 7 Ağustos 1966'da doğdu. 1996 yapımı [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996) filminde görüntü yönetimi ve yapımla uğraştı. Senaryo ve yönetmenlikte de adı vardı. Filmi [Keith Fulton](person:keith-fulton) ile birlikte çekti. Pepe'nin arşivde yönetmen olarak yer aldığı üç filmde de yönetmenliği bu ikili paylaştı.
+
+Pepe ile Fulton 2002'de [Lost in La Mancha](film:lost-in-la-mancha-2002) filmini birlikte yazıp yönettiler. Arşivdeki bir sonraki ortak çalışmaları 2006'da gösterilen [Brothers of the Head](film:brothers-of-the-head-2006) oldu. Pepe'nin çalıştığı iki filmin jeneriğinde [Terry Gilliam](person:terry-gilliam)'ın da adı geçer.
