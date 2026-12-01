@@ -1,0 +1,3 @@
+North Shields doğumlu Tony Scott, 21 Haziran 1944 tarihinde dünyaya geldi. Scott ve ağabeyi [Ridley Scott](person:ridley-scott), Londra'daki Royal College of Art'tan mezun oldu. Tony ilk sinema filmini 1983'te yönetti. [Top Gun](film:top-gun-1986)'dan sonra Hollywood'da aksiyon ve gerilim filmleri çekti. 2010'da gösterilen Unstoppable'da da bu türde çalışmayı sürdürdü.
+
+Scott, [Açlık](film:the-hunger-1983) (1983), Top Gun (1986) ve [Çılgın Romantik](film:true-romance-1993) (1993) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Scott ile [Val Kilmer](person:val-kilmer) adları birlikte geçer. Scott 2012 yılında hayatını kaybetti.

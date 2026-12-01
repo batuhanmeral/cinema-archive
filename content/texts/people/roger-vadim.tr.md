@@ -1,0 +1,3 @@
+Paris doğumlu Roger Vadim, 26 Ocak 1928 tarihinde dünyaya geldi. Vadim yönetmenliğin yanı sıra senaryo yazdı, yapımcılık yaptı ve zaman zaman filmlerde oynadı. Uzun metrajlarında erotik görüntülere yer verdi. 1950'lerde çektiği And God Created Woman ile sonraki on yılda yaptığı [Barbarella](film:barbarella-1968) arasında Blood and Roses ve [The Game](film:the-game-1997) Is Over gösterime girdi.
+
+Vadim, [...Ve Tanrı Kadını Yarattı](film:and-god-created-woman-1956) (1956), Barbarella (1968) ve [Şeytanın Kurbanları](film:spirits-of-the-dead-1968) (1968) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Vadim ile [Brigitte Bardot](person:brigitte-bardot) adları birlikte geçer. Vadim 2000 yılında hayatını kaybetti.

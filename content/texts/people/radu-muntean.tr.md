@@ -1,0 +1,3 @@
+Bükreş doğumlu Radu Muntean, 8 Haziran 1971 tarihinde dünyaya geldi. Bükreş'in merkezinde büyüyen Muntean 1989'da liseyi bitirdi. Aynı yıl Romanya'daki devrimle birlikte askerliği yarıda kaldı. Tiyatro ve Sinema Akademisi'ne girdi ve 1994'te mezun olana kadar üç kısa film çekti. 1996'dan itibaren reklam filmleri de yönetti.
+
+Muntean, [Hîrtia va fi albastrã](film:the-paper-will-be-blue-2006) (2006), [Boogie](film:boogie-2008) (2008) ve [Noelden Sonraki Salı](film:tuesday-after-christmas-2010) (2010) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 3 filmin jeneriğinde Muntean ile [Adrian Văncică](person:adrian-vancica) adları birlikte geçer. Hîrtia va fi albastrã, arşivin [Romanya Yeni Dalgası](movement:romanian-new-wave) seçkisinde de yer alır.

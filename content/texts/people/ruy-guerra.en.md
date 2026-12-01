@@ -1,0 +1,3 @@
+Ruy Guerra was born on 22 August 1931 in Maputo. Guerra was born in Mozambique when it was a Portuguese colony. He studied at IDHEC in Paris and worked on French films as an assistant before moving to Brazil. His first feature competed in Berlin in 1962. Two years later [The Guns](film:the-guns-1964) received a Silver Bear there.
+
+Guerra wrote and directed [The Unscrupulous Ones](film:the-unscrupulous-ones-1962) (1962), The Guns (1964) and [Of Gods and the Undead](film:of-gods-and-the-undead-1970) (1970). Guerra and [Hugo Carvana](person:hugo-carvana) have credits together on 2 films in the archive. The archive includes The Unscrupulous Ones in its selection for [Cinema Novo](movement:cinema-novo).

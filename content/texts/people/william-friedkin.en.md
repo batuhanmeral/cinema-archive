@@ -1,0 +1,3 @@
+William Friedkin was born on 29 August 1935 in Chicago. Friedkin began making documentaries in the early 1960s. In 1971 his crime thriller The French Connection won five Oscars, including best picture and director. Two years later he returned to the directing category as a nominee for the horror film [The Exorcist](film:the-exorcist-1973).
+
+Friedkin directed [The Boys in the Band](film:the-boys-in-the-band-1970) (1970) and The Exorcist (1973). Friedkin also wrote and directed [Sorcerer](film:sorcerer-1977) (1977). The archive includes The Exorcist in its selection for [New Hollywood](movement:new-hollywood). Friedkin died in 2023.

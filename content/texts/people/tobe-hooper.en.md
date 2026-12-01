@@ -1,0 +1,3 @@
+Tobe Hooper was born on 25 January 1943 in Austin. Hooper and Kim Henkel wrote the independent film Eggshells, which Hooper directed in 1969. They worked together again on the screenplay of [The Texas Chain Saw Massacre](film:the-texas-chain-saw-massacre-1974). Alongside directing horror features Hooper worked for television, making the miniseries Salem's Lot in 1979.
+
+Hooper wrote and directed The Texas Chain Saw Massacre (1974). Other directing credits include [Poltergeist](film:poltergeist-1982) (1982) and [Lifeforce](film:lifeforce-1985) (1985). The archive includes The Texas Chain Saw Massacre in its selection for [New Hollywood](movement:new-hollywood). Hooper died in 2017.

@@ -1,0 +1,3 @@
+Conifer doğumlu Trey Parker, 19 Ekim 1969 tarihinde dünyaya geldi. Parker, Colorado Üniversitesi'nin Boulder kampüsünde sinema ve Japonca okurken [Matt Stone](person:matt-stone) ile tanıştı. Öğrenciyken birlikte bir müzikal çektiler. Daha sonra South Park adlı animasyon dizisini hazırladılar. [Team America: World Police](film:team-america-world-police-2004)'de ise aksiyon hikâyesini ipli kuklalarla anlattılar.
+
+Parker, [Cannibal! The Musical](film:cannibal-the-musical-1996) (1996), [South Park: Bigger, Longer & Uncut](film:south-park-bigger-longer-uncut-1999) (1999) ve Amerikan Gücü: Dünya Polisi (2004) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 3 filmin jeneriğinde Parker ile Matt Stone adları birlikte geçer.

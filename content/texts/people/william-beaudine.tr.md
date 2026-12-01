@@ -1,0 +1,3 @@
+Bronx doğumlu William Beaudine, 15 Ocak 1892 tarihinde dünyaya geldi. Beaudine sessiz dönemde Little Annie Rooney ve Sparrows filmlerinde Mary Pickford'ı yönetti. Daha sonra W. C. Fields ile komedi, [Bela Lugosi](person:bela-lugosi) ile gerilim filmleri yaptı. Yüz yetmiş dokuz uzun metraja ulaşan yönetmenlik hayatında Bowery Boys komedilerinin de aralarında olduğu dizilerde çalıştı.
+
+Beaudine, [Bela Lugosi Meets a Brooklyn Gorilla](film:bela-lugosi-meets-a-brooklyn-gorilla-1952) (1952), [Billy the Kid Versus Dracula](film:billy-the-kid-versus-dracula-1966) (1966) ve [Jesse James Meets Frankenstein's Daughter](film:jesse-james-meets-frankenstein-s-daughter-1966) (1966) filmlerinde yönetmen koltuğuna oturdu. Beaudine 1970 yılında hayatını kaybetti.

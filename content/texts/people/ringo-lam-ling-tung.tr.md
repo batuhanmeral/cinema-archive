@@ -1,0 +1,3 @@
+Ringo Lam Ling-tung 1955'te Hong Kong'da doğdu. Toronto'da York Üniversitesi'nde sinema okudu. Senarist ve yapımcı olarak da çalışan Lam, karanlık ve gerçekçi bir dünyada geçen aksiyon ve gerilim filmleri çekti. Daha sonra 1996'da Maximum Risk ve 2001'de Replicant filmlerinde Jean-Claude Van Damme'ı yönetti.
+
+Lam 1987 yapımı [City On Fire](film:city-on-fire-1987) filminde yönetmenlik ve yapımcılığın yanında Chow'un bağlantı kurduğu kişiyi oynadı. Aynı yıl gösterilen [Prison on Fire](film:prison-on-fire-1987) filminde yine kamera arkasında yapım ve yönetmenliği üstlendi. Dört yıl sonra devam filmi [監獄風雲II逃犯](film:prison-on-fire-ii-1991) gösterime girdi. Lam 2018'de Hong Kong'da hayatını kaybetti.

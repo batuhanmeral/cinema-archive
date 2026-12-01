@@ -1,0 +1,3 @@
+Houston doğumlu Richard Linklater, 30 Temmuz 1960 tarihinde dünyaya geldi. Linklater filmlerinde sık sık zamanın geçişine ve Amerikan banliyölerindeki hayata döndü. Before üçlemesiyle bir aşk hikâyesini 1995 ile 2013 arasında gösterilen üç filme yaydı. Başka projelerinde yetişkinlere yönelik animasyona yöneldi. 2001'deki Waking Life bunlardan biriydi.
+
+Linklater, [Uyuşuk](film:slacker-1990) (1990), [Genç ve Heyecanlı](film:dazed-and-confused-1993) (1993) ve [Karanlığı Taramak](film:a-scanner-darkly-2006) (2006) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Linklater ile [Rory Cochrane](person:rory-cochrane) adları birlikte geçer.

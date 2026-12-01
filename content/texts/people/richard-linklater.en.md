@@ -1,0 +1,3 @@
+Richard Linklater was born on 30 July 1960 in Houston. Linklater has frequently returned to the passage of time and life in American suburbs. His Before films stretched one romantic story across a trilogy released between 1995 and 2013. In other projects he turned to animation for adults, including Waking Life in 2001.
+
+Linklater wrote and directed [Slacker](film:slacker-1990) (1990), [Dazed and Confused](film:dazed-and-confused-1993) (1993) and [A Scanner Darkly](film:a-scanner-darkly-2006) (2006). Linklater and [Rory Cochrane](person:rory-cochrane) have credits together on 2 films in the archive.

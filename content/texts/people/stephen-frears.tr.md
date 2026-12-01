@@ -1,0 +1,3 @@
+Leicester doğumlu Stephen Frears, 20 Haziran 1941 tarihinde dünyaya geldi. Frears, Britanya'da sinemayla birlikte televizyon yapımlarında çalıştı. Filmlerinde gerçek olayları ve toplumsal sınıfın insanların hayatına etkisini sık sık ele aldı. Fransa 2009'da kendisine Sanat ve Edebiyat Nişanı'nın komutan derecesini verdi. 2023'te Britanya'da şövalye unvanı aldı.
+
+Frears, [Yasak İlişkiler](film:the-grifters-1990) (1990), [Sensiz Olmaz](film:high-fidelity-2000) (2000) ve [Kirli Tatlı Şeyler](film:dirty-pretty-things-2002) (2002) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Frears ile [John Cusack](person:john-cusack) adları birlikte geçer.

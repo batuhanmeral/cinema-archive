@@ -1,0 +1,3 @@
+Manhattan doğumlu William Asher, 8 Ağustos 1921 tarihinde dünyaya geldi. Asher, radyo komedisi Our Miss Brooks'un televizyon uyarlamasında çalıştı. 1950'lerin başlarında I Love Lucy'nin bölümlerini yönetmeye başladı. 1964'te eşi Elizabeth Montgomery'nin oynadığı Bewitched'in yönetmenliğini üstlendi. Daha sonra dizinin yapım işlerinde de görev aldı.
+
+Asher, [The 27th Day](film:the-27th-day-1957) (1957), [Beach Party](film:beach-party-1963) (1963) ve [Butcher, Baker, Nightmare Maker](film:butcher-baker-nightmare-maker-1981) (1981) filmlerinde yönetmen koltuğuna oturdu. Asher 2012 yılında hayatını kaybetti.

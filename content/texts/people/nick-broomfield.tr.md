@@ -1,0 +1,3 @@
+Londra doğumlu Nick Broomfield, 30 Ocak 1948 tarihinde dünyaya geldi. Broomfield genellikle bir ya da iki kameramanla çalışır. Ses kaydını kendisi yapar ve çoğu zaman mikrofonla birlikte görüntüye girer. Belgesellerinde müzisyenlerin yanı sıra Güney Afrika'da apartheid'ın sona erdiği dönemin siyasetini ele aldı. Daha sonra senaryolu filmlerde profesyonel olmayan oyuncularla çalıştı.
+
+Broomfield, [Biggie & Tupac](film:biggie-tupac-2002) (2002) filminde yapımcı ve yönetmen olarak çalıştı. Broomfield, [Ghosts](film:ghosts-2006) (2006) ve [Battle for Haditha](film:battle-for-haditha-2007) (2007) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi.

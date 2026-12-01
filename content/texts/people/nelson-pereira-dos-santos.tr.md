@@ -1,0 +1,3 @@
+São Paulo doğumlu Nelson Pereira dos Santos, 22 Ekim 1928 tarihinde dünyaya geldi. Pereira dos Santos, Brezilya edebiyatından eserleri beyazperdeye taşıdı. [Vidas Secas](film:barren-lives-1963)'ı Graciliano Ramos'un aynı adlı kitabından uyarladı. Sonraki yıllarda kara komediye yöneldi. 1970'lerde çektiği [How Tasty Was My Little Frenchman](film:how-tasty-was-my-little-frenchman-1971), Brezilya dışında da tanınan filmlerinden biri oldu.
+
+Santos, Vidas Secas (1963), [Fome de Amor](film:hunger-for-love-1968) (1968) ve Como Era Gostoso o Meu Francês (1971) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Vidas Secas, arşivin [Cinema Novo](movement:cinema-novo) seçkisinde de yer alır. Santos 2018 yılında hayatını kaybetti.

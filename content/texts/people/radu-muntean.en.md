@@ -1,0 +1,3 @@
+Radu Muntean was born on 8 June 1971 in Bucharest. Muntean grew up in central Bucharest and finished secondary school in 1989. The Romanian Revolution interrupted his military service. He then entered the Theatre and Film Academy, making three shorts before graduating in 1994. From 1996 he also directed television commercials.
+
+Muntean wrote and directed [The Paper Will Be Blue](film:the-paper-will-be-blue-2006) (2006), [Boogie](film:boogie-2008) (2008) and [Tuesday, After Christmas](film:tuesday-after-christmas-2010) (2010). Muntean and [Adrian Văncică](person:adrian-vancica) have credits together on 3 films in the archive. The archive includes The Paper Will Be Blue in its selection for [Romanian New Wave](movement:romanian-new-wave).

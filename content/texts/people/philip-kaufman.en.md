@@ -1,0 +1,3 @@
+Philip Kaufman was born on 23 October 1936 in Chicago. Kaufman has directed fifteen films over nearly five decades, working as a screenwriter as well as a director. The subjects he has taken on range from westerns to crime films and horror. In 1988 he made The Unbearable Lightness of Being.
+
+Kaufman directed [Invasion of the Body Snatchers](film:invasion-of-the-body-snatchers-1978) (1978). Kaufman also wrote and directed [The Wanderers](film:the-wanderers-1979) (1979) and [Henry & June](film:henry-june-1990) (1990). Kaufman also contributed to the screenplay of [The Outlaw Josey Wales](film:the-outlaw-josey-wales-1976) (1976).

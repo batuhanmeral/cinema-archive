@@ -1,0 +1,3 @@
+Stephen Kijak, 1969 tarihinde Amerika Birleşik Devletleri kentinde doğdu. Kijak müzisyenler üzerine bir dizi uzun metrajlı belgesel çekti. 2006'da Scott Walker'ı konu alan filmin ardından 2010'da Stones in Exile'ı yönetti. Sonraki çalışmalarında Japon topluluğu X Japan ile Amerikalı grup Lynyrd Skynyrd gibi müzisyenleri ele aldı.
+
+Kijak, [Never Met Picasso](film:never-met-picasso-1997) (1997) filminde senaryo ve yönetmenlik görevlerini üstlendi. Kijak, [Cinemania](film:cinemania-2003) (2003) filminde yönetmen koltuğuna oturdu. Kijak, [Scott Walker: 30 Century Man](film:scott-walker-30-century-man-2007) (2007) filminde yapımcı ve yönetmen olarak çalıştı.

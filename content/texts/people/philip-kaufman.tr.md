@@ -1,0 +1,3 @@
+Şikago doğumlu Philip Kaufman, 23 Ekim 1936 tarihinde dünyaya geldi. Kaufman yönetmenlik ve senaristlik yaptığı yaklaşık elli yıllık dönemde on beş film çekti. Westernlerden suç ve korku filmlerine kadar farklı türlerde çalıştı. 1988'de The Unbearable Lightness of Being'i yönetti. Bilimkurgu ve erotik sinema da uğraştığı türler arasındaydı.
+
+Kaufman, [Beden Kemiricilerin İstılası](film:invasion-of-the-body-snatchers-1978) (1978) filminde yönetmen koltuğuna oturdu. Kaufman, [The Wanderers](film:the-wanderers-1979) (1979) ve [Henry ve June](film:henry-june-1990) (1990) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. [Kanunsuz Josey Wales](film:the-outlaw-josey-wales-1976) (1976) filminin senaryosunda da imzası vardı.

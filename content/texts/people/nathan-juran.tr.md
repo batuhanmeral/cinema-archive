@@ -1,0 +1,3 @@
+Gura Humorului doğumlu Nathan Juran, 1 Eylül 1907 tarihinde dünyaya geldi. Juran yönetmenliğe 1950'lerde geçmeden önce sanat yönetmenliği yaptı. 1942'de How Green Was My Valley ile sanat yönetimi Oscar'ını Richard Day ve Thomas Little ile paylaştı. The Razor's Edge için bir kez daha aynı ödüle aday gösterildi. Daha sonra fantastik filmler ve bilimkurgu çekti.
+
+Juran, [The Brain from Planet Arous](film:the-brain-from-planet-arous-1957) (1957), [Attack of the 50 Foot Woman](film:attack-of-the-50-foot-woman-1958) (1958) ve [Sinbad'ın 7. Yolculuğu](film:the-7th-voyage-of-sinbad-1958) (1958) filmlerinde yönetmen koltuğuna oturdu. Juran 2002 yılında hayatını kaybetti.

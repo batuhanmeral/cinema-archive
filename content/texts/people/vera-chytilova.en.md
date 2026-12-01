@@ -1,0 +1,3 @@
+Věra Chytilová was born on 2 February 1929 in Kunčice. Chytilová worked in Czechoslovak avant-garde cinema in the 1960s. She made [Daisies](film:daisies-1966) in 1966, in a decade when the authorities also banned her from working. Her later directing included Wolf's Hole in 1987 and A Hoof Here, a Hoof There in 1989.
+
+Chytilová wrote and directed [Something Different](film:something-different-1963) (1963), Daisies (1966) and [Pearls of the Deep](film:pearls-of-the-deep-1966) (1966). Chytilová and [Jan Klusák](person:jan-klusak) have credits together on 2 films in the archive. The archive includes Something Different in its selection for [Czechoslovak New Wave](movement:czechoslovak-new-wave). Chytilová died in 2014.

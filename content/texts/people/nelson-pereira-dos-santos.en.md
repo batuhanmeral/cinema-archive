@@ -1,0 +1,3 @@
+Nelson Pereira dos Santos was born on 22 October 1928 in São Paulo. Pereira dos Santos brought Brazilian literature to the screen. For [Vidas Secas](film:barren-lives-1963) he adapted Graciliano Ramos's book of the same name. Later he turned to black comedy in [How Tasty Was My Little Frenchman](film:how-tasty-was-my-little-frenchman-1971), which reached audiences outside Brazil in the 1970s.
+
+Santos wrote and directed Barren Lives (1963), [Hunger for Love](film:hunger-for-love-1968) (1968) and How Tasty Was My Little Frenchman (1971). The archive includes Barren Lives in its selection for [Cinema Novo](movement:cinema-novo). Santos died in 2018.

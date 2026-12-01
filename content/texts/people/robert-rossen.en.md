@@ -1,0 +1,3 @@
+Robert Rossen was born on 16 March 1908 in New York City. Rossen wrote and directed for the New York stage before moving to Hollywood in 1937. There he wrote for Warner Bros. until 1941. His film All the King's Men won the Oscar for best picture. He later directed [The Hustler](film:the-hustler-1961), which received nine Oscar nominations.
+
+Rossen directed [Body and Soul](film:body-and-soul-1947) (1947). Rossen also wrote and directed The Hustler (1961) and [Lilith](film:lilith-1964) (1964). Rossen also contributed to the screenplay of [The Strange Love of Martha Ivers](film:the-strange-love-of-martha-ivers-1946) (1946). Rossen died in 1966.

@@ -1,0 +1,3 @@
+New York doğumlu Robert Rossen, 16 Mart 1908 tarihinde dünyaya geldi. Rossen 1937'de Hollywood'a taşınmadan önce New York'ta tiyatro oyunları yazıp yönetti. 1941'e kadar Warner Bros. için senaryo yazdı. Yönettiği All the King's Men en iyi film Oscar'ını kazandı. Daha sonra çektiği [The Hustler](film:the-hustler-1961) dokuz dalda Oscar'a aday gösterildi.
+
+Rossen, [Body and Soul](film:body-and-soul-1947) (1947) filminde yönetmen koltuğuna oturdu. Rossen, Bilardocu (1961) ve [Lilith](film:lilith-1964) (1964) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. [Martha Ivers'in Aşkı](film:the-strange-love-of-martha-ivers-1946) (1946) filminin senaryosunda da imzası vardı. Rossen 1966 yılında hayatını kaybetti.

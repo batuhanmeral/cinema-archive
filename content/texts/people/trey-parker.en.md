@@ -1,0 +1,3 @@
+Trey Parker was born on 19 October 1969 in Conifer. Parker studied film and Japanese at the University of Colorado Boulder, where he met [Matt Stone](person:matt-stone). They made a musical as students, then created the animated series South Park. For [Team America: World Police](film:team-america-world-police-2004) the pair told an action story using marionettes.
+
+Parker wrote and directed [Cannibal! The Musical](film:cannibal-the-musical-1996) (1996), [South Park: Bigger, Longer & Uncut](film:south-park-bigger-longer-uncut-1999) (1999) and Team America: World Police (2004). Parker and Matt Stone have credits together on 3 films in the archive.

@@ -1,0 +1,3 @@
+New York doğumlu Sam Newfield, 6 Aralık 1899 tarihinde dünyaya geldi. Newfield bazı filmlerini Sherman Scott ve Peter Stewart adlarıyla çekti. Kardeşi Sigmund'un yönettiği PRC Pictures'da çoğu western olan düşük bütçeli uzun metrajlar yaptı. Sessiz sinemadan televizyona uzanan meslek hayatında eğitim filmleri ve bir ya da iki makaralık komediler de yönetti.
+
+Newfield, [The Terror of Tiny Town](film:the-terror-of-tiny-town-1938) (1938), [The Mad Monster](film:the-mad-monster-1942) (1942) ve [Lost Continent](film:lost-continent-1951) (1951) filmlerinde yönetmen koltuğuna oturdu. Newfield 1964 yılında hayatını kaybetti.

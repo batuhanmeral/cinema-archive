@@ -1,0 +1,3 @@
+San Diego doğumlu W.S. Van Dyke, 21 Mart 1889 tarihinde dünyaya geldi. Van Dyke sesli sinemanın ilk yıllarında Nelson Eddy ile Jeanette MacDonald'ın rol aldığı altı müzikal çekti. Hem [The Thin Man](film:the-thin-man-1934) hem [San Francisco](film:san-francisco-1936) ile yönetmenlik dalında Oscar'a aday gösterildi. Çekimleri takvimine uygun tamamlama alışkanlığı ona One Take Woody lakabını kazandırdı.
+
+Dyke, [Maymun Adam Tarzan](film:tarzan-the-ape-man-1932) (1932) ve The Thin Man (1934) filmlerinde yönetmen koltuğuna oturdu. Dyke, San Francisco (1936) filminde yapımcı ve yönetmen olarak çalıştı. Arşivdeki 2 filmin jeneriğinde Dyke ile [Maureen O'Sullivan](person:maureen-o-sullivan) adları birlikte geçer. Dyke 1943 yılında hayatını kaybetti.

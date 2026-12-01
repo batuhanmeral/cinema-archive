@@ -1,0 +1,3 @@
+Teruo Ishii was born on 1 January 1924 in Kōjimachi-ku. Ishii made early entries in the Super Giant series. In the 1960s he directed Abashiri Prison, which helped establish Ken Takakura as a star in Japan. Later in that decade he made films in the ero guro tradition, combining erotic and grotesque subjects.
+
+Ishii wrote and directed [Horrors of Malformed Men](film:horrors-of-malformed-men-1969) (1969), [Yakuza Law](film:yakuza-law-1969) (1969) and [The Executioner II: Karate Inferno](film:the-executioner-ii-karate-inferno-1974) (1974). Ishii and [Teruo Yoshida](person:teruo-yoshida) have credits together on 2 films in the archive. Ishii died in 2005.

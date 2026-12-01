@@ -1,0 +1,3 @@
+Bromont-Lamothe doğumlu Robert Bresson, 25 Eylül 1901 tarihinde dünyaya geldi. Bresson oyunculuk deneyimi olmayan kişilerle çalıştı. Filmlerinde müziği seyrek kullandı. Kurguda olayın her anını göstermek yerine kimi bölümleri atladı. 1950'lerde bir hapishane hikâyesi olan [A Man Escaped](film:a-man-escaped-1956)'i ve ardından [Pickpocket](film:pickpocket-1959)'ı çekti.
+
+Bresson, [Bir Taşra Papazının Güncesi](film:diary-of-a-country-priest-1951) (1951), Bir İdam Mahkumu Kaçtı (1956) ve Yankesici (1959) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Bresson 1999 yılında hayatını kaybetti.

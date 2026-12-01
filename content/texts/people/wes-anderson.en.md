@@ -1,0 +1,3 @@
+Wes Anderson was born on 1 May 1969 in Houston. Anderson worked with brothers Luke and [Owen Wilson](person:owen-wilson) during the period of his first films, [Bottle Rocket](film:bottle-rocket-1996) and [Rushmore](film:rushmore-1998). His ensemble casts often play families dealing with loss or troubled relationships. Those family stories recur alongside his interest in the end of childhood.
+
+Anderson wrote and directed Bottle Rocket (1996), Rushmore (1998) and [The Royal Tenenbaums](film:the-royal-tenenbaums-2001) (2001). Anderson and [Luke Wilson](person:luke-wilson) have credits together on 3 films in the archive.

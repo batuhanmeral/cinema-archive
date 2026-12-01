@@ -1,0 +1,3 @@
+Nathan Juran was born on 1 September 1907 in Gura Humorului. Juran was an art director before he began directing films in the 1950s. He shared the 1942 art direction Oscar with Richard Day and Thomas Little for How Green Was My Valley. His work on The Razor's Edge earned another nomination. He later directed fantasy and science fiction.
+
+Juran directed [The Brain from Planet Arous](film:the-brain-from-planet-arous-1957) (1957), [Attack of the 50 Foot Woman](film:attack-of-the-50-foot-woman-1958) (1958) and [The 7th Voyage of Sinbad](film:the-7th-voyage-of-sinbad-1958) (1958). Juran died in 2002.

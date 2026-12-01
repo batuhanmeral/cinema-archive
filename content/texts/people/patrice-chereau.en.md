@@ -1,0 +1,3 @@
+Patrice Chéreau was born on 2 November 1944 in Lézigné. Chéreau took charge of a public theatre in Sartrouville in 1966. At Bayreuth in 1976 he staged the Ring cycle for its centenary. He alternated theatre and opera with film directing and acting, and chaired the Cannes Film Festival jury in 2003.
+
+Chéreau wrote and directed [The Wounded Man](film:the-wounded-man-1983) (1983), [Queen Margot](film:queen-margot-1994) (1994) and [Intimacy](film:intimacy-2001) (2001). Chéreau and [Jean-Hugues Anglade](person:jean-hugues-anglade) have credits together on 2 films in the archive. The archive includes Intimacy in its selection for [New French Extremity](movement:new-french-extremity). Chéreau died in 2013.

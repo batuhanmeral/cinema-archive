@@ -1,0 +1,3 @@
+Bronx doğumlu Richard Donner, 24 Nisan 1930 tarihinde dünyaya geldi. Donner 1957'de televizyon yönetmenliğine başladı. The Twilight Zone ve The Fugitive dizilerinin bölümlerini çekti. İlk sinema filmi 1961'de gösterilen, düşük bütçeli havacılık draması X-15 oldu. Altmış yılı aşan çalışma hayatında farklı türlerde yapımlar yönetmeyi sürdürdü.
+
+Donner, [Kehanet](film:the-omen-1976) (1976) ve [Superman](film:superman-1978) (1978) filmlerinde yönetmen koltuğuna oturdu. Donner, [Define Avcıları](film:the-goonies-1985) (1985) filminde yapımcı ve yönetmen olarak çalıştı. Kehanet, arşivin [Yeni Hollywood](movement:new-hollywood) seçkisinde de yer alır. Donner 2021 yılında hayatını kaybetti.

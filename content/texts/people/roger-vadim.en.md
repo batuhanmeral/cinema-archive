@@ -1,0 +1,3 @@
+Roger Vadim was born on 26 January 1928 in Paris. Vadim wrote screenplays and produced films as well as directing and occasionally acting. His features often approached their subjects through erotic imagery. Between And God Created Woman in the 1950s and [Barbarella](film:barbarella-1968) in the following decade he made Blood and Roses and [The Game](film:the-game-1997) Is Over.
+
+Vadim wrote and directed [...And God Created Woman](film:and-god-created-woman-1956) (1956), Barbarella (1968) and [Spirits of the Dead](film:spirits-of-the-dead-1968) (1968). Vadim and [Brigitte Bardot](person:brigitte-bardot) have credits together on 2 films in the archive. Vadim died in 2000.

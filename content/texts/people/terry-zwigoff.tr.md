@@ -1,0 +1,3 @@
+Appleton doğumlu Terry Zwigoff, 18 Mayıs 1949 tarihinde dünyaya geldi. Zwigoff önce belgeselleriyle tanındı. 1985'te Louie Bluie'yi, daha sonra [Crumb](film:crumb-1995)'ı çekti. Crumb'ın ardından kurmaca uzun metrajlar yazıp yönetmeye başladı. Oscar'a aday gösterilen [Ghost World](film:ghost-world-2001) ve [Bad Santa](film:bad-santa-2003) bu dönemin filmleriydi. Toplum dışında kalan kişiler ve anti kahramanlar kurmacalarında da yer buldu.
+
+Zwigoff, Crumb (1995) ve Hayalet Dünya (2001) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Zwigoff, Yeni Yıl Soygunu (2003) filminde yönetmen koltuğuna oturdu.

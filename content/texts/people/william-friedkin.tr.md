@@ -1,0 +1,3 @@
+Şikago doğumlu William Friedkin, 29 Ağustos 1935 tarihinde dünyaya geldi. Friedkin 1960'ların başında belgeseller çekerek işe başladı. 1971 yapımı suç filmi The French Connection, en iyi film ve yönetmenlik dahil beş dalda Oscar kazandı. İki yıl sonra bu kez korku filmi [The Exorcist](film:the-exorcist-1973) ile yönetmenlik dalında aday gösterildi.
+
+Friedkin, [The Boys in the Band](film:the-boys-in-the-band-1970) (1970) ve Şeytan (1973) filmlerinde yönetmen koltuğuna oturdu. Friedkin, [Dehşetin Bedeli](film:sorcerer-1977) (1977) filminde senaryo ve yönetmenlik görevlerini üstlendi. Şeytan, arşivin [Yeni Hollywood](movement:new-hollywood) seçkisinde de yer alır. Friedkin 2023 yılında hayatını kaybetti.

@@ -1,0 +1,3 @@
+Brookline doğumlu William A. Wellman, 29 Şubat 1896 tarihinde dünyaya geldi. Askerî pilotluk yapan Wellman sinemaya oyuncu olarak girdi. Yönetmenliğinde havacılık konusuna sık sık döndü. 1927'de çektiği sessiz film Wings ilk Oscar töreninde en iyi film ödülünü aldı. Daha sonra aksiyonun yanı sıra suç filmleri ve hiciv türünde komediler yönetti.
+
+Wellman, [Night Nurse](film:night-nurse-1931) (1931) ve [Roxie Hart](film:roxie-hart-1942) (1942) filmlerinde yönetmen koltuğuna oturdu. Wellman, [Beau Geste](film:beau-geste-1939) (1939) filminde yapımcı ve yönetmen olarak çalıştı. Wellman 1975 yılında hayatını kaybetti.

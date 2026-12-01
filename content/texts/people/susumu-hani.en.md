@@ -1,0 +1,3 @@
+Susumu Hani was born on 10 October 1928 in Tokyo. Hani worked in both documentary and fiction in Japan. His first fiction film [Bad Boys](film:bad-boys-1961) brought him the Japanese directors' guild award for a new director in 1961. Two years later the Moscow festival awarded a special diploma to his documentary Children Hand in Hand.
+
+Hani wrote and directed Bad Boys (1961), [She and He](film:she-and-he-1963) (1963) and [Nanami: The Inferno of First Love](film:nanami-the-inferno-of-first-love-1968) (1968). The archive includes Bad Boys in its selection for [Japanese New Wave](movement:japanese-new-wave).

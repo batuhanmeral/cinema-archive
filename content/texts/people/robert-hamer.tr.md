@@ -1,0 +1,3 @@
+Kidderminster doğumlu Robert Hamer, 31 Mart 1911 tarihinde dünyaya geldi. Hamer bursla Cambridge'deki Corpus Christi College'a girdi. Ekonomi okudu ve 1933'te mezun oldu. İngiliz sinemasında yönetmenliğin yanında senaryo yazdı. 1940'ların ikinci yarısında çektiği filmler arasında kara komedi türündeki [Kind Hearts and Coronets](film:kind-hearts-and-coronets-1949) de vardı.
+
+Hamer, [Ölüm Gecesi](film:dead-of-night-1945) (1945) filminde yönetmen koltuğuna oturdu. Hamer, [It Always Rains on Sunday](film:it-always-rains-on-sunday-1947) (1947) ve Yumuşak Kalpler (1949) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Hamer ile [Googie Withers](person:googie-withers) adları birlikte geçer. Hamer 1963 yılında hayatını kaybetti.

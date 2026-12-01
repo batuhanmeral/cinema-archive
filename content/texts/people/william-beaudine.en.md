@@ -1,0 +1,3 @@
+William Beaudine was born on 15 January 1892 in The Bronx. Beaudine directed Mary Pickford in the silent films Little Annie Rooney and Sparrows. Later he worked with W. C. Fields on a comedy and made thrillers with [Bela Lugosi](person:bela-lugosi). The Bowery Boys comedies were among the series he directed during a career of 179 features.
+
+Beaudine directed [Bela Lugosi Meets a Brooklyn Gorilla](film:bela-lugosi-meets-a-brooklyn-gorilla-1952) (1952), [Billy the Kid Versus Dracula](film:billy-the-kid-versus-dracula-1966) (1966) and [Jesse James Meets Frankenstein's Daughter](film:jesse-james-meets-frankenstein-s-daughter-1966) (1966). Beaudine died in 1970.

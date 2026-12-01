@@ -1,0 +1,3 @@
+Detroit doğumlu Vincenzo Natali, 6 Ocak 1969 tarihinde dünyaya geldi. Natali bir yaşındayken ailesiyle Toronto'ya taşındı. Okulda tanıştığı [David Hewlett](person:david-hewlett) daha sonra filmlerinin çoğunda rol aldı. Ryerson Polytechnical Institute'ta sinema eğitimi gördü. Bilimkurgu ve korku filmleri yönetmeden önce Nelvana animasyon stüdyosunda çekim taslakları çizdi.
+
+Natali, [Küp](film:cube-1998) (1998) ve [Deney](film:splice-2010) (2010) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Natali, [Nothing](film:nothing-2003) (2003) filminde yönetmen koltuğuna oturdu. Arşivdeki 3 filmin jeneriğinde Natali ile David Hewlett adları birlikte geçer.

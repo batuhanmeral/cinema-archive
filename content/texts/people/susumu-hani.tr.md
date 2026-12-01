@@ -1,0 +1,3 @@
+Tokyo doğumlu Susumu Hani, 10 Ekim 1928 tarihinde dünyaya geldi. Hani Japonya'da hem belgesel hem kurmaca filmler çekti. 1961'de ilk kurmaca filmi [Bad Boys](film:bad-boys-1961) ile Japon Yönetmenler Birliği'nin yeni yönetmen ödülünü aldı. İki yıl sonra Children Hand in Hand adlı belgeseline Moskova Film Festivali'nde özel diploma verildi.
+
+Hani, Bad Boys (1961), [She and He](film:she-and-he-1963) (1963) ve [Nanami: The Inferno of First Love](film:nanami-the-inferno-of-first-love-1968) (1968) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Bad Boys, arşivin [Japon Yeni Dalgası](movement:japanese-new-wave) seçkisinde de yer alır.

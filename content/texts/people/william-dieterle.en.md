@@ -1,0 +1,3 @@
+William Dieterle was born on 15 July 1893 in Ludwigshafen. Dieterle left Germany for the United States in 1930 and became an American citizen in 1937. That year he directed The Life of Emile Zola, which won the Academy Award for best picture. After spending much of his career in Hollywood he returned to Germany in the late 1950s.
+
+Dieterle directed [The Story of Louis Pasteur](film:the-story-of-louis-pasteur-1936) (1936) and [The Hunchback of Notre Dame](film:the-hunchback-of-notre-dame-1939) (1939). Dieterle also produced and directed [All That Money Can Buy](film:all-that-money-can-buy-1941) (1941). Dieterle and [Emil Jannings](person:emil-jannings) have credits together on 2 films in the archive. Dieterle died in 1972.

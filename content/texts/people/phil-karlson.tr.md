@@ -1,0 +1,3 @@
+Şikago doğumlu Phil Karlson, 2 Temmuz 1908 tarihinde dünyaya geldi. Philip N. Karlstein adıyla doğan yönetmen, 1950'lerde art arda suç filmleri çekti. Kansas City Confidential ve Scandal Sheet 1952'de gösterime girdi. Daha sonra [Kid Galahad](film:kid-galahad-1962)'da [Elvis Presley](person:elvis-presley)'i yönetti. The Silencers'da ise [Dean Martin](person:dean-martin) ile bir casus komedisi çekti.
+
+Karlson, [The Phenix City Story](film:the-phenix-city-story-1955) (1955), Kid Galahad (1962) ve [Ben](film:ben-1972) (1972) filmlerinde yönetmen koltuğuna oturdu. Karlson 1985 yılında hayatını kaybetti.

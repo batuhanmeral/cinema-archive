@@ -1,0 +1,3 @@
+Robert Hamer was born on 31 March 1911 in Kidderminster. Hamer won a scholarship to Corpus Christi College, Cambridge, where he studied economics and graduated in 1933. In British cinema he worked as a screenwriter as well as a director. His films in the late 1940s included the black comedy [Kind Hearts and Coronets](film:kind-hearts-and-coronets-1949).
+
+Hamer directed [Dead of Night](film:dead-of-night-1945) (1945). Hamer also wrote and directed [It Always Rains on Sunday](film:it-always-rains-on-sunday-1947) (1947) and Kind Hearts and Coronets (1949). Hamer and [Googie Withers](person:googie-withers) have credits together on 2 films in the archive. Hamer died in 1963.

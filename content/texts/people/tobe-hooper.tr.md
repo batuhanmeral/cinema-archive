@@ -1,0 +1,3 @@
+Austin doğumlu Tobe Hooper, 25 Ocak 1943 tarihinde dünyaya geldi. Hooper ile Kim Henkel, 1969'da Hooper'ın yönettiği bağımsız yapım Eggshells'in senaryosunu birlikte yazdı. [The Texas Chain Saw Massacre](film:the-texas-chain-saw-massacre-1974)'ın senaryosunda yeniden buluştular. Hooper uzun metrajlı korku filmlerinin yanında televizyona da çalıştı. 1979'da Salem's Lot adlı mini diziyi çekti.
+
+Hooper, Teksas Katliamı (1974) filminde senaryo ve yönetmenlik görevlerini üstlendi. Hooper, [Kötü Ruh](film:poltergeist-1982) (1982) ve [Yaşam Savaşı: Uzay Vampirleri](film:lifeforce-1985) (1985) filmlerinde yönetmen koltuğuna oturdu. Teksas Katliamı, arşivin [Yeni Hollywood](movement:new-hollywood) seçkisinde de yer alır. Hooper 2017 yılında hayatını kaybetti.

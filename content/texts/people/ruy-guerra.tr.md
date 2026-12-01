@@ -1,0 +1,3 @@
+Maputo doğumlu Ruy Guerra, 22 Ağustos 1931 tarihinde dünyaya geldi. Guerra, Mozambik henüz Portekiz sömürgesiyken doğdu. Paris'te IDHEC'te sinema okudu. Brezilya'ya göç etmeden önce Fransa'da yönetmen yardımcılığı yaptı. İlk uzun metrajı 1962'de Berlin'de yarıştı. İki yıl sonra [The Guns](film:the-guns-1964) aynı festivalde Gümüş Ayı aldı.
+
+Guerra, [Os Cafajestes](film:the-unscrupulous-ones-1962) (1962), Os Fuzis (1964) ve [Os Deuses e os Mortos](film:of-gods-and-the-undead-1970) (1970) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Guerra ile [Hugo Carvana](person:hugo-carvana) adları birlikte geçer. Os Cafajestes, arşivin [Cinema Novo](movement:cinema-novo) seçkisinde de yer alır.

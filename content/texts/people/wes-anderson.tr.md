@@ -1,0 +1,3 @@
+Houston doğumlu Wes Anderson, 1 Mayıs 1969 tarihinde dünyaya geldi. Anderson ilk filmleri [Bottle Rocket](film:bottle-rocket-1996) ve [Rushmore](film:rushmore-1998)'u çektiği dönemde Luke ve [Owen Wilson](person:owen-wilson) kardeşlerle çalıştı. Kalabalık oyuncu topluluklarıyla, kayıp yaşayan ya da ilişkileri bozulmuş ailelerin hikâyelerini anlattı. Filmlerinde çocukluğun sona ermesi de sık sık işlediği konulardan biriydi.
+
+Anderson, Bottle Rocket (1996), Çılgın Liseliler (1998) ve [Tenenbaum Ailesi](film:the-royal-tenenbaums-2001) (2001) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 3 filmin jeneriğinde Anderson ile [Luke Wilson](person:luke-wilson) adları birlikte geçer.

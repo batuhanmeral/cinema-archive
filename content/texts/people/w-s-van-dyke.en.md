@@ -1,0 +1,3 @@
+W.S. Van Dyke was born on 21 March 1889 in San Diego. Van Dyke made films during the early years of sound, including six musicals with Nelson Eddy and Jeanette MacDonald. [The Thin Man](film:the-thin-man-1934) and [San Francisco](film:san-francisco-1936) both brought him Academy Award nominations for directing. His habit of completing shoots on schedule earned him the nickname One Take Woody.
+
+Dyke directed [Tarzan the Ape Man](film:tarzan-the-ape-man-1932) (1932) and The Thin Man (1934). Dyke also produced and directed San Francisco (1936). Dyke and [Maureen O'Sullivan](person:maureen-o-sullivan) have credits together on 2 films in the archive. Dyke died in 1943.

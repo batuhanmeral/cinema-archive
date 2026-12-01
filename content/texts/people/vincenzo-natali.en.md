@@ -1,0 +1,3 @@
+Vincenzo Natali was born on 6 January 1969 in Detroit. Natali moved to Toronto with his family at the age of one. At school he befriended [David Hewlett](person:david-hewlett), who acted in many of his films. He studied film at Ryerson Polytechnical Institute and worked as a storyboard artist at Nelvana Animation Studios before directing science fiction and horror.
+
+Natali wrote and directed [Cube](film:cube-1998) (1998) and [Splice](film:splice-2010) (2010). Other directing credits include [Nothing](film:nothing-2003) (2003). Natali and David Hewlett have credits together on 3 films in the archive.

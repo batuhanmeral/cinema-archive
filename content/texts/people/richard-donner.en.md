@@ -1,0 +1,3 @@
+Richard Donner was born on 24 April 1930 in The Bronx. Donner began directing for television in 1957. His series work included The Twilight Zone and The Fugitive. For his first feature he directed X-15, a low-budget aviation drama released in 1961. He continued to work across genres over more than six decades.
+
+Donner directed [The Omen](film:the-omen-1976) (1976) and [Superman](film:superman-1978) (1978). Donner also produced and directed [The Goonies](film:the-goonies-1985) (1985). The archive includes The Omen in its selection for [New Hollywood](movement:new-hollywood). Donner died in 2021.

@@ -1,0 +1,3 @@
+Ted V. Mikels was born on 29 April 1929 in Saint Paul. Mikels produced as well as directed his independent horror films. In the 1960s and 1970s he also ran Geneni Records. The label issued recordings of radio advertisements for his films along with singles by musicians including Vic Lance and Little Leon Payne.
+
+Mikels wrote and directed [The Astro-Zombies](film:the-astro-zombies-1968) (1968) and [Blood Orgy of the She-Devils](film:blood-orgy-of-the-she-devils-1973) (1973). Mikels also produced and directed [The Corpse Grinders](film:the-corpse-grinders-1971) (1971). Mikels and [Victor Izay](person:victor-izay) have credits together on 2 films in the archive. Mikels died in 2016.

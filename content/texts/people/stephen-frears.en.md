@@ -1,0 +1,3 @@
+Stephen Frears was born on 20 June 1941 in Leicester. Frears worked in British television as well as cinema. His films have often drawn on actual events or followed the effect of social class on particular characters. In 2009 France awarded him the rank of commander in the Order of Arts and Letters. He received a British knighthood in 2023.
+
+Frears directed [The Grifters](film:the-grifters-1990) (1990), [High Fidelity](film:high-fidelity-2000) (2000) and [Dirty Pretty Things](film:dirty-pretty-things-2002) (2002). Frears and [John Cusack](person:john-cusack) have credits together on 2 films in the archive.
