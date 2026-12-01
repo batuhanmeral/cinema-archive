@@ -1,0 +1,3 @@
+Catherine Breillat was born on 13 July 1948 in Bressuire. Breillat grew up in Niort and spent time in the town library. At twelve she saw [Ingmar Bergman](person:ingmar-bergman)'s Sawdust and Tinsel and decided to write and make films. She went on to publish novels as well as directing features, and taught auteur cinema at the European Graduate School.
+
+Breillat wrote and directed [Romance](film:romance-1999) (1999), [Fat Girl](film:fat-girl-2001) (2001) and [Anatomy of Hell](film:anatomy-of-hell-2004) (2004). Breillat also contributed to the screenplay of [Police](film:police-1985) (1985). The archive includes Romance in its selection for [New French Extremity](movement:new-french-extremity).

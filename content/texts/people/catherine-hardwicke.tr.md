@@ -1,0 +1,3 @@
+Cameron doğumlu Catherine Hardwicke, 21 Ekim 1955 tarihinde dünyaya geldi. Hardwicke sinemada yönetmenliğin yanı sıra yapım tasarımında çalıştı. [Thirteen](film:thirteen-2003)'i çekerken filmde rol alan genç oyunculardan [Nikki Reed](person:nikki-reed) ile senaryoyu birlikte yazdı. Sonraki filmlerinden The Nativity Story'de tarihsel bir konuyu ele aldı. [Twilight](film:twilight-2008) ile yeniden günümüzde geçen bir hikâyeye döndü.
+
+Hardwicke, Onüç (2003) filminde senaryo ve yönetmenlik görevlerini üstlendi. Hardwicke, [Dogtown'un Efendileri](film:lords-of-dogtown-2005) (2005) ve Alacakaranlık (2008) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 3 filmin jeneriğinde Hardwicke ile Nikki Reed adları birlikte geçer.

@@ -1,0 +1,3 @@
+Buenos Aires doğumlu Héctor Babenco, 7 Şubat 1946 tarihinde dünyaya geldi. Arjantin'de doğan Babenco ülkesinin yanı sıra Brezilya ve ABD sinemalarında çalıştı. Filmlerinde sık sık toplumun kıyısında yaşayan insanlara yer verdi. 1980'de Brezilya'da çektiği Pixote yurtdışında da tanındı. Daha sonra İngilizce uzun metrajlar yönetti.
+
+Babenco, [Örümcek Kadının Öpücüğü](film:kiss-of-the-spider-woman-1985) (1985) ve [Sonsuz Matem](film:ironweed-1987) (1987) filmlerinde yönetmen koltuğuna oturdu. Babenco, [Carandiru](film:carandiru-2003) (2003) filminde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Babenco ile [Milton Gonçalves](person:milton-goncalves) adları birlikte geçer. Babenco 2016 yılında hayatını kaybetti.

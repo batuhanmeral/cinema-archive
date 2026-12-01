@@ -1,0 +1,3 @@
+Fred F. Sears was born on 7 July 1913 in Boston. Columbia Pictures hired Sears in 1946 to coach dialogue. He played small parts in the studio's productions and moved on to supporting roles in Charles Starrett westerns. In 1949 he began directing for the same unit. By 1957 he had made fifty-two features for Columbia.
+
+Sears directed [Earth vs. the Flying Saucers](film:earth-vs-the-flying-saucers-1956) (1956), [Rock Around the Clock](film:rock-around-the-clock-1956) (1956) and [The Giant Claw](film:the-giant-claw-1957) (1957). Sears and [Morris Ankrum](person:morris-ankrum) have credits together on 2 films in the archive. Sears died in 1957.

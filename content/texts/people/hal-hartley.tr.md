@@ -1,0 +1,3 @@
+Lindenhurst doğumlu Hal Hartley, 3 Kasım 1959 tarihinde dünyaya geldi. Hartley filmlerinin müziğini sık sık kendisi besteledi, kimi bestelerinde Ned Rifle takma adını kullandı. Film müziklerinde Sonic Youth ve Yo La Tengo kayıtlarına da yer verdi. 1980'ler ve 1990'larda Amerikan bağımsız sineması içinde, ciddi bir yüz ifadesiyle yapılan esprileri felsefi konuşmalarla yan yana getirdi.
+
+Hartley, [The Unbelievable Truth](film:the-unbelievable-truth-1990) (1990), [The Book of Life](film:the-book-of-life-1998) (1998) ve [No Such Thing](film:no-such-thing-2002) (2002) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Hartley ile [James Urbaniak](person:james-urbaniak) adları birlikte geçer.

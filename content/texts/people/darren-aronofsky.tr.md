@@ -1,0 +1,3 @@
+Brooklyn doğumlu Darren Aronofsky, 12 Şubat 1969 tarihinde dünyaya geldi. Aronofsky, Harvard'da sosyal antropoloji ve sinema okudu. Ardından AFI Konservatuvarı'nda yönetmenlik eğitimi aldı. Bitirme filmi Supermarket Sweep öğrenci Oscar'larında finale kaldı. 1997'de sinema ve televizyon için yapımlar gerçekleştirmek üzere Protozoa Pictures adlı şirketi kurdu.
+
+Aronofsky, [Pi](film:pi-1998) (1998) ve [Bir Rüya İçin Ağıt](film:requiem-for-a-dream-2000) (2000) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Aronofsky, [Şampiyon](film:the-wrestler-2008) (2008) filminde yapımcı ve yönetmen olarak çalıştı. Arşivdeki 3 filmin jeneriğinde Aronofsky ile [Ajay Naidu](person:ajay-naidu) adları birlikte geçer.

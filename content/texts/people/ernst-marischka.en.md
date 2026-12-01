@@ -1,0 +1,3 @@
+Ernst Marischka was born on 2 January 1893 in Vienna. Marischka wrote for more than ninety films between 1913 and 1962. A Song to Remember brought him an original screenplay Oscar nomination in 1946. In the 1950s he wrote and directed three films on the life of Empress Elisabeth of Austria, releasing one each year from 1955.
+
+Marischka wrote and directed [Sissi](film:sissi-1955) (1955), [Sissi: The Young Empress](film:sissi-the-young-empress-1956) (1956) and [Sissi: The Fateful Years of an Empress](film:sissi-the-fateful-years-of-an-empress-1957) (1957). Marischka and [Gustav Knuth](person:gustav-knuth) have credits together on 3 films in the archive. Marischka died in 1963.

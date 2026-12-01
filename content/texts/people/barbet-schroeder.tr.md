@@ -1,0 +1,3 @@
+Tahran doğumlu Barbet Schroeder, 26 Ağustos 1941 tarihinde dünyaya geldi. Schroeder 1960'larda Fransız sinemasında yapımcı olarak çalışmaya başladı. [Jacques Rivette](person:jacques-rivette) ve Eric Rohmer ile filmler yaptı. Kendi filmlerini yönetirken Rivette'in Celine and Julie Go Boating filmi gibi yapımların yapımcılığını da sürdürdü. 1978'de Koko adlı goril üzerine bir belgesel çekti.
+
+Schroeder, [More](film:more-1969) (1969) ve [Maîtresse](film:maitresse-1976) (1976) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Schroeder, [Bar Kelebeği](film:barfly-1987) (1987) filminde yapımcı ve yönetmen olarak çalıştı. Arşivdeki 4 filmin jeneriğinde Schroeder ile [Éric Rohmer](person:eric-rohmer) adları birlikte geçer.

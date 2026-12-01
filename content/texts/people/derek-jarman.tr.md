@@ -1,0 +1,3 @@
+Londra doğumlu Derek Jarman, 31 Ocak 1942 tarihinde dünyaya geldi. Ressam olarak eğitim gören Jarman, 1960'ların sonlarında sahne ve yapım tasarımına geçti. 1971'de [Ken Russell](person:ken-russell)'ın [The Devils](film:the-devils-1971) filminde çalıştı. Yönetmen olarak ilk uzun metrajında Aziz Sebastian'ın hikâyesini çekti. Bu filmde oyuncuların konuştuğu dil Latinceydi.
+
+Jarman, [Sebastiane](film:sebastiane-1976) (1976), [Jubilee](film:jubilee-1978) (1978) ve [Caravaggio](film:caravaggio-1986) (1986) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Jarman 1994 yılında hayatını kaybetti.

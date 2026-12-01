@@ -1,0 +1,3 @@
+Bernardo Bertolucci was born on 16 March 1941 in Parma. Bertolucci learned from [Pier Paolo Pasolini](person:pier-paolo-pasolini) and was twenty-two when he directed his first film. He followed it with Before the Revolution. His career as a director and writer lasted fifty years. In 1987 he made The Last Emperor, the film for which he received the Academy Award for directing.
+
+Bertolucci wrote and directed [The Spider's Stratagem](film:the-spider-s-stratagem-1970) (1970), [The Conformist](film:the-conformist-1971) (1971) and [Last Tango in Paris](film:last-tango-in-paris-1972) (1972). Bertolucci died in 2018.

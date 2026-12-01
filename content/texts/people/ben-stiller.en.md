@@ -1,0 +1,3 @@
+Ben Stiller was born on 30 November 1965 in New York City. The son of comedians Jerry Stiller and Anne Meara began by writing mock documentaries. He produced and hosted thirteen episodes of the sketch series The Ben Stiller Show before becoming known to film audiences as a comic actor. He continued to work on both sides of the camera.
+
+Stiller wrote and directed [The Cable Guy](film:the-cable-guy-1996) (1996), [Zoolander](film:zoolander-2001) (2001) and [Tropic Thunder](film:tropic-thunder-2008) (2008). Stiller and [Owen Wilson](person:owen-wilson) have credits together on 4 films in the archive.

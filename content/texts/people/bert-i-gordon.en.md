@@ -1,0 +1,3 @@
+Bert I. Gordon was born on 24 September 1922 in Kenosha. Gordon made his own visual effects for films about oversized creatures, using rear projection to put actors and monsters in the same shot. Forrest J Ackerman gave him the nickname Mr. B.I.G., a reference to his initials as well as to the enormous animals in his films.
+
+Gordon wrote and directed [The Amazing Colossal Man](film:the-amazing-colossal-man-1957) (1957). Gordon also produced and directed [War of the Colossal Beast](film:war-of-the-colossal-beast-1958) (1958) and [Empire of the Ants](film:empire-of-the-ants-1977) (1977). Gordon and [Russ Bender](person:russ-bender) have credits together on 2 films in the archive. Gordon died in 2023.

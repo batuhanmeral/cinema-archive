@@ -1,0 +1,3 @@
+Barbet Schroeder was born on 26 August 1941 in Tehran. Schroeder began in French cinema in the 1960s as a producer, working with [Jacques Rivette](person:jacques-rivette) and Eric Rohmer. While making his own features he continued to produce for other directors, including Rivette's Celine and Julie Go Boating. In 1978 he directed a documentary about Koko, a gorilla.
+
+Schroeder wrote and directed [More](film:more-1969) (1969) and [Maîtresse](film:maitresse-1976) (1976). Schroeder also produced and directed [Barfly](film:barfly-1987) (1987). Schroeder and [Éric Rohmer](person:eric-rohmer) have credits together on 4 films in the archive.

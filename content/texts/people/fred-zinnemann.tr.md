@@ -1,0 +1,3 @@
+Rzeszów doğumlu Fred Zinnemann, 29 Nisan 1907 tarihinde dünyaya geldi. Zinnemann Fransa ve Almanya'da eğitim gördü. ABD'ye yerleşmeden önce Avrupa sinemasında çalıştı. Amerika'da uzun metraja geçmeden önce kısa filmler üzerine yoğunlaştı. Elli yıla yayılan çalışmalarında yirmi beş uzun metraj yönetti. Gerilimin yanı sıra westernler ve tiyatro uyarlamaları da çekti.
+
+Zinnemann, [The Men](film:the-men-1950) (1950), [Kahraman Şerif](film:high-noon-1952) (1952) ve [Çakalın Günü](film:the-day-of-the-jackal-1973) (1973) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Zinnemann ile [Stanley Kramer](person:stanley-kramer) adları birlikte geçer. Zinnemann 1997 yılında hayatını kaybetti.

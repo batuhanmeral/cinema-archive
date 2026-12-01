@@ -1,0 +1,3 @@
+Asghar Farhadi was born on 7 May 1972 in Isfahan Province. Farhadi builds his films around conflicts inside families. He writes screenplays as well as directing them. His films brought him two Academy Awards, the Golden Bear in Berlin and a screenplay prize at Cannes. France awarded him the Legion of Honour in 2012.
+
+Farhadi wrote and directed [About Elly](film:about-elly-2009) (2009), [A Separation](film:a-separation-2011) (2011) and [The Salesman](film:the-salesman-2016) (2016). Farhadi and [Shahab Hosseini](person:shahab-hosseini) have credits together on 3 films in the archive. The archive includes About Elly in its selection for [Iranian New Wave](movement:iranian-new-wave).

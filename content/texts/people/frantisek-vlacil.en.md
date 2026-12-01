@@ -1,0 +1,3 @@
+František Vláčil was born on 19 February 1924 in Český Těšín. Vláčil studied aesthetics and art history at Masaryk University in Brno from 1945 to 1950. He worked as a painter and graphic artist and took part in animation workshops before concentrating on live-action cinema. In 1998 he received a prize at Karlovy Vary.
+
+Vláčil directed [The Devil's Trap](film:the-devil-s-trap-1962) (1962). Vláčil also wrote and directed [Marketa Lazarová](film:marketa-lazarova-1967) (1967) and [The Valley of the Bees](film:the-valley-of-the-bees-1968) (1968). The archive includes The Devil's Trap in its selection for [Czechoslovak New Wave](movement:czechoslovak-new-wave). Vláčil died in 1999.

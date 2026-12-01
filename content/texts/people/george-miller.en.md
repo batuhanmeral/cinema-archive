@@ -1,0 +1,3 @@
+George Miller was born on 3 March 1945 in Brisbane. Miller began making the [Mad Max](film:mad-max-1979) films in Australia in 1979, working with his friend and producing partner Byron Kennedy. Three films in the series appeared between 1979 and 1985. Miller subsequently directed in Hollywood, making [The Witches of Eastwick](film:the-witches-of-eastwick-1987) there.
+
+Miller wrote and directed Mad Max (1979) and [Mad Max 2](film:mad-max-2-1981) (1981). Other directing credits include The Witches of Eastwick (1987). Miller and [Mel Gibson](person:mel-gibson) have credits together on 2 films in the archive.

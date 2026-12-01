@@ -1,0 +1,3 @@
+Christopher Nolan was born on 30 July 1970 in City of Westminster. Nolan studied English literature at University College London and made short films before turning to features. His Hollywood productions take up intricate narrative structures on a large scale. In Britain he was appointed a Commander of the Order of the British Empire in 2019 and knighted in 2024.
+
+Nolan wrote and directed [Memento](film:memento-2000) (2000), [The Prestige](film:the-prestige-2006) (2006) and [The Dark Knight](film:the-dark-knight-2008) (2008). Nolan and [Christian Bale](person:christian-bale) have credits together on 2 films in the archive.

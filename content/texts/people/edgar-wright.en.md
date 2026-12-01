@@ -1,0 +1,3 @@
+Edgar Wright was born on 18 April 1974 in Poole. Wright made independent shorts before directing his first feature in 1995. He moved between film and television, creating the comedy Asylum with writer David Walliams. On the sitcom Spaced he directed [Simon Pegg](person:simon-pegg) and Nick Frost, both of whom became recurring collaborators.
+
+Wright wrote and directed [Shaun of the Dead](film:shaun-of-the-dead-2004) (2004), [Hot Fuzz](film:hot-fuzz-2007) (2007) and [Scott Pilgrim vs. the World](film:scott-pilgrim-vs-the-world-2010) (2010). Wright and Simon Pegg have credits together on 2 films in the archive.

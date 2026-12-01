@@ -1,0 +1,3 @@
+New York doğumlu Ben Stiller, 30 Kasım 1965 tarihinde dünyaya geldi. Komedyen Jerry Stiller ile Anne Meara'nın oğlu, işe kurmaca belgeseller yazarak başladı. The Ben Stiller Show adlı skeç programının on üç bölümünü hazırlayıp sundu. Daha sonra sinemada komedi oyuncusu olarak tanındı. Kamera önünde çalışırken kendi filmlerini de yönetti.
+
+Stiller, [Baş Belası](film:the-cable-guy-1996) (1996), [Zırtapoz](film:zoolander-2001) (2001) ve [Tropik Fırtına](film:tropic-thunder-2008) (2008) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 4 filmin jeneriğinde Stiller ile [Owen Wilson](person:owen-wilson) adları birlikte geçer.

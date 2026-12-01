@@ -1,0 +1,3 @@
+Chang Cheh was born on 10 February 1923 in Shanghai. Chang made more than ninety films in Hong Kong and Taiwan. He directed most of them at the Shaw Brothers studio in Hong Kong, concentrating on wuxia swordplay and kung fu films. He worked as a lyricist and screenwriter as well as producing and directing films.
+
+Chang directed [The New One-Armed Swordsman](film:the-new-one-armed-swordsman-1971) (1971) and [The Legend of the 7 Golden Vampires](film:the-legend-of-the-7-golden-vampires-1974) (1974). Chang also wrote and directed [The Five Venoms](film:the-five-venoms-1978) (1978). Chang and [David Chiang Da-wei](person:david-chiang-da-wei) have credits together on 2 films in the archive. Chang died in 2002.

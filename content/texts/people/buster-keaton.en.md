@@ -1,0 +1,3 @@
+Buster Keaton was born on 4 October 1895 in Piqua. Keaton first performed as a child in his family's touring vaudeville act. In the early 1920s he worked with [Edward F. Cline](person:edward-f-cline) on two-reel screen comedies. He performed physical stunts while keeping his face expressionless, a habit that brought him the nickname the Great Stone Face.
+
+Keaton wrote and directed [The Play House](film:the-play-house-1921) (1921). Keaton also produced and directed [Sherlock Jr.](film:sherlock-jr-1924) (1924). Other directing credits include [College](film:college-1927) (1927). Keaton died in 1966.

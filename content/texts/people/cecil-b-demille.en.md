@@ -1,0 +1,3 @@
+Cecil B. DeMille was born on 12 August 1881 in Ashfield. DeMille grew up in New York City and went on the stage as an actor in 1900. Between 1914 and 1958 he made seventy features, working in both silent and sound cinema. His silent films ranged from social comedies to westerns and historical pageants.
+
+DeMille directed [The Affairs of Anatol](film:the-affairs-of-anatol-1921) (1921). DeMille also produced and directed [The Sign of the Cross](film:the-sign-of-the-cross-1932) (1932) and [The Ten Commandments](film:the-ten-commandments-1956) (1956). DeMille and [John Carradine](person:john-carradine) have credits together on 2 films in the archive. DeMille died in 1959.

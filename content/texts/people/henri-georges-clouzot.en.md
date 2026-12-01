@@ -1,0 +1,3 @@
+Henri-Georges Clouzot was born on 20 November 1907 in Niort. Clouzot went to Paris intending to become a writer. Producer Adolphe Osso hired him to work in Berlin on French versions of German films. Alongside the thrillers he later directed he also made documentaries, including The Mystery of Picasso in 1956.
+
+Clouzot wrote and directed [Le Corbeau](film:le-corbeau-1943) (1943), [The Wages of Fear](film:the-wages-of-fear-1953) (1953) and [Diabolique](film:diabolique-1955) (1955). Clouzot and [Charles Vanel](person:charles-vanel) have credits together on 2 films in the archive. Clouzot died in 1977.

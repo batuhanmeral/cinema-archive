@@ -1,0 +1,3 @@
+Westminster doğumlu Christopher Nolan, 30 Temmuz 1970 tarihinde dünyaya geldi. Nolan, University College London'da İngiliz edebiyatı okudu. Uzun metraja geçmeden önce kısa filmler çekti. Hollywood yapımlarında karmaşık anlatı yapılarını büyük bütçeli filmlere taşıdı. Britanya'da 2019'da Britanya İmparatorluk Nişanı'nın komutan derecesini, 2024'te şövalye unvanını aldı.
+
+Nolan, [Akıl Defteri](film:memento-2000) (2000), [Prestij](film:the-prestige-2006) (2006) ve [Kara Şövalye](film:the-dark-knight-2008) (2008) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Nolan ile [Christian Bale](person:christian-bale) adları birlikte geçer.

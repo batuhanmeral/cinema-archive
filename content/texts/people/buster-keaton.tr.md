@@ -1,0 +1,3 @@
+Piqua doğumlu Buster Keaton, 4 Ekim 1895 tarihinde dünyaya geldi. Keaton çocukken ailesinin turneye çıkan vodvil topluluğuyla sahneye çıktı. 1920'lerin başında [Edward F. Cline](person:edward-f-cline) ile iki makara uzunluğunda komediler yaptı. Hareketli sahnelerde tehlikeli numaralar yaparken yüz ifadesini değiştirmiyordu. Taş Surat lakabını bu oyunculuk biçiminden aldı.
+
+Keaton, [The Play House](film:the-play-house-1921) (1921) filminde senaryo ve yönetmenlik görevlerini üstlendi. Keaton, [Genç Sherlock](film:sherlock-jr-1924) (1924) filminde yapımcı ve yönetmen olarak çalıştı. Keaton, [College](film:college-1927) (1927) filminde yönetmen koltuğuna oturdu. Keaton 1966 yılında hayatını kaybetti.

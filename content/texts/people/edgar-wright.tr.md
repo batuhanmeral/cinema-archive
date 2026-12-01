@@ -1,0 +1,3 @@
+Poole doğumlu Edgar Wright, 18 Nisan 1974 tarihinde dünyaya geldi. Wright ilk uzun metrajını 1995'te çekmeden önce bağımsız kısa filmler yaptı. Televizyonda yazar David Walliams ile Asylum adlı komedi dizisini hazırladı. Spaced dizisinde ise ileride tekrar birlikte çalışacağı iki oyuncuyu, [Simon Pegg](person:simon-pegg) ile Nick Frost'u yönetti.
+
+Wright, [Zombilerin Şafağı](film:shaun-of-the-dead-2004) (2004), [Sıkı Aynasızlar](film:hot-fuzz-2007) (2007) ve [Scott Pilgrim Dünyaya Karşı](film:scott-pilgrim-vs-the-world-2010) (2010) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Wright ile Simon Pegg adları birlikte geçer.

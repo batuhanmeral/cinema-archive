@@ -1,0 +1,3 @@
+Kopenhag doğumlu Carl Theodor Dreyer, 3 Şubat 1889 tarihinde dünyaya geldi. Danimarkalı yönetmen ve senarist filmlerinde sık sık toplumsal hoşgörüsüzlüğü ve ölümü ele aldı. Olayları ağır bir tempoyla anlattı. 1928'de Jeanne d'Arc'ın yargılanması üzerine çektiği sessiz filmde dramın büyük bir bölümünü yüzlere bakan yakın planlar taşıdı.
+
+Dreyer, [Jeanne d'Arc'ın Tutkusu](film:the-passion-of-joan-of-arc-1928) (1928), [Vampir](film:vampyr-1932) (1932) ve [Söz](film:ordet-1955) (1955) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Dreyer ile [Rudolph Maté](person:rudolph-mate) adları birlikte geçer. Vampir, arşivin [Alman Dışavurumculuğu](movement:german-expressionism) seçkisinde de yer alır. Dreyer 1968 yılında hayatını kaybetti.

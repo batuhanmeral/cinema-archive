@@ -1,0 +1,3 @@
+Danny Boyle was born on 20 October 1956 in Radcliffe. Boyle's first film, [Shallow Grave](film:shallow-grave-1994), received BAFTA's award for British film. He followed it two years later with [Trainspotting](film:trainspotting-1996). In 2008 he made Slumdog Millionaire, for which he received directing awards from BAFTA, the Golden Globes and the Academy of Motion Picture Arts and Sciences.
+
+Boyle directed Shallow Grave (1994), Trainspotting (1996) and [28 Days Later](film:28-days-later-2002) (2002). Boyle and [Christopher Eccleston](person:christopher-eccleston) have credits together on 2 films in the archive.

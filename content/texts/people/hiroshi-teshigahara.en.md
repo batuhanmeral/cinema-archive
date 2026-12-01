@@ -1,0 +1,3 @@
+Hiroshi Teshigahara was born on 28 January 1927 in Tokyo. Teshigahara worked as a visual artist as well as making films during Japan's New Wave period. His first feature was [Pitfall](film:pitfall-1962) in 1962. Two years later he made [Woman in the Dunes](film:woman-in-the-dunes-1964), for which he became the first director of Asian descent nominated for the directing Oscar.
+
+Teshigahara directed Pitfall (1962), Woman in the Dunes (1964) and [The Face of Another](film:the-face-of-another-1966) (1966). Teshigahara and [Hideo Kanze](person:hideo-kanze) have credits together on 3 films in the archive. The archive includes Pitfall in its selection for [Japanese New Wave](movement:japanese-new-wave). Teshigahara died in 2001.

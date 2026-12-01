@@ -1,0 +1,3 @@
+Gordon Douglas was born on 15 December 1907 in New York City. Born Gordon Douglas Brickner, he spent five decades directing American films. His work ranged across genres. His archive films follow that career from the 1950s into the next decade, including the science-fiction film [Them!](film:them-1954) and the later productions [Follow That Dream](film:follow-that-dream-1962) and [Tony Rome](film:tony-rome-1967).
+
+Douglas directed Them! (1954), Follow That Dream (1962) and Tony Rome (1967). Douglas and [Simon Oakland](person:simon-oakland) have credits together on 2 films in the archive. Douglas died in 1993.

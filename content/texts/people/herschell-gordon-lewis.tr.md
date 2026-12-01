@@ -1,0 +1,3 @@
+Pittsburgh doğumlu Herschell Gordon Lewis, 15 Haziran 1926 tarihinde dünyaya geldi. Lewis, korku filmlerinde kan ve yaralanmaları açıkça gösteren sahnelere ağırlık verdi. Splatter adı verilen korku türünün gelişiminde bu filmlerin payı vardı. Genç suçlular üzerine filmler ve komediler de çekti. Yönetmenliğini yaptığı yapımlar arasında çocuklar için çekilmiş iki film de bulunur.
+
+Lewis, [Blood Feast](film:blood-feast-1963) (1963) ve [The Gore Gore Girls](film:the-gore-gore-girls-1972) (1972) filmlerinde yapımcı ve yönetmen olarak çalıştı. Lewis, [Two Thousand Maniacs!](film:two-thousand-maniacs-1964) (1964) filminde senaryo ve yönetmenlik görevlerini üstlendi. Lewis 2016 yılında hayatını kaybetti.

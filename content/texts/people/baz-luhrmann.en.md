@@ -1,0 +1,3 @@
+Baz Luhrmann was born on 17 September 1962 in Sydney. Luhrmann's work in opera, theatre and recorded music overlaps with his work for the screen. He takes part in designing films and choosing their music as well as writing them. His romantic comedy [Strictly Ballroom](film:strictly-ballroom-1992) is one of three films he grouped together as the Red Curtain Trilogy.
+
+Luhrmann wrote and directed Strictly Ballroom (1992), [Moulin Rouge!](film:moulin-rouge-2001) (2001) and [Australia](film:australia-2008) (2008). Luhrmann and [Bill Hunter](person:bill-hunter) have credits together on 2 films in the archive.

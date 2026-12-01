@@ -1,0 +1,3 @@
+Darren Aronofsky was born on 12 February 1969 in Brooklyn. Aronofsky studied social anthropology and film at Harvard before training as a director at the AFI Conservatory. His senior thesis film Supermarket Sweep reached the finals of the student Academy Awards. In 1997 he set up Protozoa Pictures to produce work for film and television.
+
+Aronofsky wrote and directed [Pi](film:pi-1998) (1998) and [Requiem for a Dream](film:requiem-for-a-dream-2000) (2000). Aronofsky also produced and directed [The Wrestler](film:the-wrestler-2008) (2008). Aronofsky and [Ajay Naidu](person:ajay-naidu) have credits together on 3 films in the archive.

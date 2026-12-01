@@ -1,0 +1,3 @@
+Los Angeles doğumlu Gregg Araki, 17 Aralık 1959 tarihinde dünyaya geldi. Araki gençleri konu alan üç filmini Teenage Apocalypse üçlemesi adıyla bir araya getirdi. Üçlemeyi 1997'de Nowhere ile tamamladı. 2010'da Cannes'da ilk kez verilen Queer Palm ödülünü Kaboom adlı filmiyle kazandı.
+
+Araki, [The Living End](film:the-living-end-1992) (1992), [Tam Anlamıyla Düzülmüş](film:totally-f-ed-up-1994) (1994) ve [Kıyamet Kuşağı](film:the-doom-generation-1995) (1995) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Araki ile [James Duval](person:james-duval) adları birlikte geçer.

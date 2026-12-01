@@ -1,0 +1,3 @@
+Carl Reiner was born on 20 March 1922 in The Bronx. Reiner wrote sketches for Sid Caesar and performed in the same shows on television during the 1950s. His fellow writers included [Mel Brooks](person:mel-brooks) and Neil Simon. He later recorded a series of comedy albums with Brooks. His work as a performer and writer continued alongside directing films.
+
+Reiner directed [Where’s Poppa?](film:where-s-poppa-1970) (1970). Reiner also wrote and directed [Dead Men Don't Wear Plaid](film:dead-men-don-t-wear-plaid-1982) (1982) and [The Man with Two Brains](film:the-man-with-two-brains-1983) (1983). Reiner and [Steve Martin](person:steve-martin) have credits together on 2 films in the archive. Reiner died in 2020.

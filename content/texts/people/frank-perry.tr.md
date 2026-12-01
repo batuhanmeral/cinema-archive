@@ -1,0 +1,3 @@
+New York doğumlu Frank Perry, 21 Ağustos 1930 tarihinde dünyaya geldi. Perry bağımsız yapım David and Lisa'yı o dönem evli olduğu Eleanor Perry'nin senaryosundan çekti. Film yönetmenlik ve uyarlama senaryo dallarında ikisine de Oscar adaylığı getirdi. Ardından birlikte beş film daha yaptılar. Perry daha sonra United Artists Theatres'ın finansmanıyla Corsair Pictures'ı kurdu.
+
+Perry, [Yüzücü](film:the-swimmer-1968) (1968) filminde yapımcı ve yönetmen olarak çalıştı. Perry, [Last Summer](film:last-summer-1969) (1969) filminde yönetmen koltuğuna oturdu. Perry, [Canım Annem](film:mommie-dearest-1981) (1981) filminde senaryo ve yönetmenlik görevlerini üstlendi. Perry 1995 yılında hayatını kaybetti.

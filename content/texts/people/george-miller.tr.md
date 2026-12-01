@@ -1,0 +1,3 @@
+Brisbane doğumlu George Miller, 3 Mart 1945 tarihinde dünyaya geldi. Miller, [Mad Max](film:mad-max-1979) filmlerini 1979'da Avustralya'da çekmeye başladı. Arkadaşı ve yapım ortağı Byron Kennedy ile çalışıyordu. 1979 ile 1985 arasında dizinin üç filmi gösterime girdi. Miller daha sonra Hollywood'da yönetmenlik yaptı. Orada çektiği filmlerden biri [The Witches of Eastwick](film:the-witches-of-eastwick-1987)'ti.
+
+Miller, Çılgın Maks (1979) ve [Mad Max 2: Yol Savaşcısı](film:mad-max-2-1981) (1981) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Miller, Kasabanın Cadıları (1987) filminde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Miller ile [Mel Gibson](person:mel-gibson) adları birlikte geçer.

@@ -1,0 +1,3 @@
+İsfahan Eyaleti doğumlu Asghar Farhadi, 7 Mayıs 1972 tarihinde dünyaya geldi. Farhadi, filmlerini aile içinde yaşanan ve çözümü kolay olmayan çatışmalar etrafında kurar. Yönetmenliğin yanı sıra senaryo yazarlığı da yapar. Filmleriyle iki Oscar, Berlin'de Altın Ayı ve Cannes'da senaryo ödülü kazandı. Fransa 2012'de kendisine Légion d'honneur nişanı verdi.
+
+Farhadi, [Elly Hakkında](film:about-elly-2009) (2009), [Bir Ayrılık](film:a-separation-2011) (2011) ve [Satıcı](film:the-salesman-2016) (2016) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 3 filmin jeneriğinde Farhadi ile [Shahab Hosseini](person:shahab-hosseini) adları birlikte geçer. Elly Hakkında, arşivin [İran Yeni Dalgası](movement:iranian-new-wave) seçkisinde de yer alır.

@@ -1,0 +1,3 @@
+Okayama doğumlu Hideo Nakata, 19 Temmuz 1961 tarihinde dünyaya geldi. Nakata 1996'da Ghost Actress'i çekti. Ardından yönettiği Japon korku filmlerinden bazıları İngilizce yeniden çevrildi. DreamWorks, 2005'te [The Ring](film:the-ring-2002) Two için yönetmenliği kendisine verdi. Böylece Nakata ilk İngilizce filminde, kendi filminin Amerikan çevriminin devamını çekmiş oldu.
+
+Nakata, [Halka](film:ring-1998) (1998) ve [Halka 2](film:ring-2-1999) (1999) filmlerinde yönetmen koltuğuna oturdu. Nakata, [Karanlık Sular](film:dark-water-2002) (2002) filminde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Nakata ile [Yōichi Numata](person:yoichi-numata) adları birlikte geçer.

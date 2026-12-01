@@ -1,0 +1,3 @@
+Hal Hartley was born on 3 November 1959 in Lindenhurst. Hartley often composes the music for his own films and sometimes signs his scores as Ned Rifle. His soundtracks also use recordings by Sonic Youth and Yo La Tengo. His American independent films of the 1980s and 1990s paired deadpan humour with characters given to philosophical conversation.
+
+Hartley wrote and directed [The Unbelievable Truth](film:the-unbelievable-truth-1990) (1990), [The Book of Life](film:the-book-of-life-1998) (1998) and [No Such Thing](film:no-such-thing-2002) (2002). Hartley and [James Urbaniak](person:james-urbaniak) have credits together on 2 films in the archive.

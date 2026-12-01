@@ -1,0 +1,3 @@
+New York doğumlu Gordon Douglas, 15 Aralık 1907 tarihinde dünyaya geldi. Doğum adı Gordon Douglas Brickner olan yönetmen elli yıl boyunca Amerikan sinemasında farklı türlerde film çekti. Arşivdeki filmleri 1950'lerden sonraki on yıla uzanıyor. Bilimkurgu filmi [Them!](film:them-1954) bu seçkinin erken örneği. Daha sonraki yapımları arasında [Follow That Dream](film:follow-that-dream-1962) ve [Tony Rome](film:tony-rome-1967) yer alıyor.
+
+Douglas, Yeryüzüne Hücum (1954), Follow That Dream (1962) ve Tony Rome (1967) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Douglas ile [Simon Oakland](person:simon-oakland) adları birlikte geçer. Douglas 1993 yılında hayatını kaybetti.

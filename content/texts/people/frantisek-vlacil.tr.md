@@ -1,0 +1,3 @@
+Český Těšín doğumlu František Vláčil, 19 Şubat 1924 tarihinde dünyaya geldi. Vláčil, 1945 ile 1950 arasında Brno'daki Masaryk Üniversitesi'nde estetik ve sanat tarihi okudu. Resim ve grafik alanında çalıştı. Oyuncularla yapılan filmlere ağırlık vermeden önce animasyon atölyelerinde de yer aldı. 1998'de Karlovy Vary Film Festivali'nde ödül aldı.
+
+Vláčil, [Ďáblova past](film:the-devil-s-trap-1962) (1962) filminde yönetmen koltuğuna oturdu. Vláčil, [Marketa Lazarová](film:marketa-lazarova-1967) (1967) ve [Údolí včel](film:the-valley-of-the-bees-1968) (1968) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Ďáblova past, arşivin [Çekoslovak Yeni Dalgası](movement:czechoslovak-new-wave) seçkisinde de yer alır. Vláčil 1999 yılında hayatını kaybetti.

@@ -1,0 +1,3 @@
+Fruit Chan was born on 15 April 1959 in Guangzhou. Chan cast people without professional acting experience in stories about everyday life in Hong Kong. Sam Lee appeared in [Made in Hong Kong](film:made-in-hong-kong-1997) and Wong Yau-Nam in Hollywood Hong Kong. The former film, released in 1997, brought Chan awards both at home and abroad.
+
+Chan wrote and directed Made in Hong Kong (1997) and [Dumplings](film:dumplings-2004) (2004). Other directing credits include [Three... Extremes](film:three-extremes-2004) (2004). Chan and [Bai Ling](person:bai-ling) have credits together on 2 films in the archive. The archive includes Made in Hong Kong in its selection for [Hong Kong New Wave](movement:hong-kong-new-wave).

@@ -1,0 +1,3 @@
+Boston doğumlu Fred F. Sears, 7 Temmuz 1913 tarihinde dünyaya geldi. Columbia Pictures, Sears'ı 1946'da oyuncularla diyalog çalışması için işe aldı. Stüdyonun filmlerinde küçük roller oynadı. Charles Starrett westernlerinde yardımcı rollere, 1949'da aynı ekip içinde yönetmenliğe geçti. 1957'ye gelindiğinde Columbia için elli iki uzun metraj çekmişti.
+
+Sears, [Earth vs. the Flying Saucers](film:earth-vs-the-flying-saucers-1956) (1956), [Rock Around the Clock](film:rock-around-the-clock-1956) (1956) ve [The Giant Claw](film:the-giant-claw-1957) (1957) filmlerinde yönetmen koltuğuna oturdu. Arşivdeki 2 filmin jeneriğinde Sears ile [Morris Ankrum](person:morris-ankrum) adları birlikte geçer. Sears 1957 yılında hayatını kaybetti.

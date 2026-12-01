@@ -1,0 +1,3 @@
+Héctor Babenco was born on 7 February 1946 in Buenos Aires. Born in Argentina, Babenco worked in Brazilian and American cinema as well as in his country of birth. His films frequently follow people living on the margins of society. Pixote brought his work in Brazil to international audiences in 1980, before his later English-language features.
+
+Babenco directed [Kiss of the Spider Woman](film:kiss-of-the-spider-woman-1985) (1985) and [Ironweed](film:ironweed-1987) (1987). Babenco also wrote and directed [Carandiru](film:carandiru-2003) (2003). Babenco and [Milton Gonçalves](person:milton-goncalves) have credits together on 2 films in the archive. Babenco died in 2016.

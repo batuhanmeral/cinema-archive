@@ -1,0 +1,3 @@
+Chaojhou Township doğumlu Ang Lee, 23 Ekim 1954 tarihinde dünyaya geldi. Lee, Tayvan'da Hualien'de büyüdü. Sonradan Tayvan Ulusal Sanat Üniversitesi adını alacak okuldan 1975'te mezun oldu ve ABD'ye taşındı. Berlin'de Altın Ayı'yı, Venedik'te Altın Aslan'ı ikişer kez kazandı. 2020'de BAFTA kendisine Fellowship ödülünü verdi.
+
+Lee, [Eat Drink Man Woman](film:eat-drink-man-woman-1994) (1994) filminde senaryo ve yönetmenlik görevlerini üstlendi. Lee, [Kaplan ve Ejderha](film:crouching-tiger-hidden-dragon-2000) (2000) ve [Dikkat Şehvet](film:lust-caution-2007) (2007) filmlerinde yapımcı ve yönetmen olarak çalıştı.

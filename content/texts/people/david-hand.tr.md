@@ -1,0 +1,3 @@
+Plainfield doğumlu David Hand, 23 Ocak 1900 tarihinde dünyaya geldi. Hand, 1930'lar boyunca Walt Disney Productions'ın kısa filmlerinde animatör olarak çalıştı. Stüdyonun uzun metrajlı animasyonlara yönelmesiyle görevi de değişti. Hem [Snow White and the Seven Dwarfs](film:snow-white-and-the-seven-dwarfs-1938) hem de [Bambi](film:bambi-1942) filmlerinde yönetmenlerin çalışmalarını bir araya getiren üst yönetmenlik görevini üstlendi.
+
+Hand, Pamuk Prenses ve Yedi Cüceler (1938), [Fantasia](film:fantasia-1940) (1940) ve Bambi (1942) filmlerinde yönetmen koltuğuna oturdu. Hand 1986 yılında hayatını kaybetti.

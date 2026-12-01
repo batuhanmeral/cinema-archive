@@ -1,0 +1,3 @@
+David Lean was born on 25 March 1908 in Surrey. Lean edited films in the early 1930s. His first directing assignment, In Which We Serve in 1942, began a collaboration with Noël Coward that ran to four films. He adapted two novels by Charles Dickens before turning to large-scale historical films in the following decades.
+
+Lean wrote and directed [Blithe Spirit](film:blithe-spirit-1945) (1945). Other directing credits include [Brief Encounter](film:brief-encounter-1945) (1945). Lean also produced and directed [Lawrence of Arabia](film:lawrence-of-arabia-1962) (1962). Lean and [Ronald Neame](person:ronald-neame) have credits together on 2 films in the archive. Lean died in 1991.

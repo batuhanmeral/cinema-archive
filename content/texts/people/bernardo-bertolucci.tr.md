@@ -1,0 +1,3 @@
+Parma doğumlu Bernardo Bertolucci, 16 Mart 1941 tarihinde dünyaya geldi. [Pier Paolo Pasolini](person:pier-paolo-pasolini)'nin yanında yetişen Bertolucci ilk filmini yirmi iki yaşında yönetti. İkinci filmi Before the Revolution oldu. Yönetmen ve senarist olarak elli yıl boyunca sinemada çalıştı. 1987'de çektiği The Last Emperor kendisine yönetmenlik dalında Oscar kazandırdı.
+
+Bertolucci, [Strategia del ragno](film:the-spider-s-stratagem-1970) (1970), [Konformist](film:the-conformist-1971) (1971) ve [Paris'te Son Tango](film:last-tango-in-paris-1972) (1972) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Bertolucci 2018 yılında hayatını kaybetti.

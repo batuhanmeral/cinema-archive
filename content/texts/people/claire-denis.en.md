@@ -1,0 +1,3 @@
+Claire Denis was born on 21 April 1946 in Paris. Denis has filmed stories about West Africa during and after colonial rule, as well as life in contemporary France. In 2022 two different films brought her festival prizes. She received Berlin's Silver Bear for directing Both Sides of the Blade and the Grand Prix in Cannes for Stars at Noon.
+
+Denis wrote and directed [Beau Travail](film:beau-travail-2000) (2000), [Trouble Every Day](film:trouble-every-day-2001) (2001) and [Friday Night](film:friday-night-2002) (2002). Denis and [Florence Loiret Caille](person:florence-loiret-caille) have credits together on 2 films in the archive. The archive includes Trouble Every Day in its selection for [New French Extremity](movement:new-french-extremity).

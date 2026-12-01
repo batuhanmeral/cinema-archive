@@ -1,0 +1,3 @@
+Frank Perry was born on 21 August 1930 in New York City. Perry directed the independent film David and Lisa from a screenplay by his then-wife Eleanor Perry. The film brought Oscar nominations for his direction and her adaptation. They made five more films together. Later he set up Corsair Pictures with private financing from United Artists Theatres.
+
+Perry produced and directed [The Swimmer](film:the-swimmer-1968) (1968). Other directing credits include [Last Summer](film:last-summer-1969) (1969). Perry also wrote and directed [Mommie Dearest](film:mommie-dearest-1981) (1981). Perry died in 1995.

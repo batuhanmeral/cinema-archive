@@ -1,0 +1,3 @@
+Carl Theodor Dreyer was born on 3 February 1889 in Copenhagen. The Danish screenwriter and director returned repeatedly to social intolerance and the prospect of death. His films often unfold at a slow pace. In his silent film about Joan of Arc in 1928, much of the drama was carried by close shots of faces.
+
+Dreyer wrote and directed [The Passion of Joan of Arc](film:the-passion-of-joan-of-arc-1928) (1928), [Vampyr](film:vampyr-1932) (1932) and [Ordet](film:ordet-1955) (1955). Dreyer and [Rudolph Maté](person:rudolph-mate) have credits together on 2 films in the archive. The archive includes Vampyr in its selection for [German Expressionism](movement:german-expressionism). Dreyer died in 1968.

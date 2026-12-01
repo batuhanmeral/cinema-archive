@@ -1,0 +1,3 @@
+Niort doğumlu Henri-Georges Clouzot, 20 Kasım 1907 tarihinde dünyaya geldi. Yazar olmak isteyen Clouzot Paris'e gitti. Yapımcı Adolphe Osso'nun yanında Berlin'de çalışmaya başladı ve Alman filmlerinin Fransızca versiyonlarını yazdı. Daha sonra yönettiği gerilim filmlerinin yanı sıra belgeseller de çekti. Bunlardan biri 1956'da yaptığı The Mystery of Picasso'ydu.
+
+Clouzot, [Karga](film:le-corbeau-1943) (1943), [Dehşet Yolcuları](film:the-wages-of-fear-1953) (1953) ve [Şeytan Ruhlu İnsanlar](film:diabolique-1955) (1955) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Clouzot ile [Charles Vanel](person:charles-vanel) adları birlikte geçer. Clouzot 1977 yılında hayatını kaybetti.

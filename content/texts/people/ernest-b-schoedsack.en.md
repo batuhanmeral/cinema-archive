@@ -1,0 +1,3 @@
+Ernest B. Schoedsack was born on 8 June 1893 in Council Bluffs. Schoedsack operated a camera for the US Army Signal Corps during the First World War and stayed in Europe after the fighting ended. He made several films with [Merian C. Cooper](person:merian-c-cooper). Another collaborator was the screenwriter Ruth Rose, whom he later married.
+
+Schoedsack directed [The Most Dangerous Game](film:the-most-dangerous-game-1932) (1932) and [Dr. Cyclops](film:dr-cyclops-1940) (1940). Schoedsack also produced and directed [King Kong](film:king-kong-1933) (1933). Schoedsack and [Fay Wray](person:fay-wray) have credits together on 2 films in the archive. Schoedsack died in 1979.

@@ -1,0 +1,3 @@
+Catherine Hardwicke was born on 21 October 1955 in Cameron. Hardwicke worked as a production designer as well as a director. When she made [Thirteen](film:thirteen-2003), one of the young actors in the film, [Nikki Reed](person:nikki-reed), also worked with her on the screenplay. Hardwicke subsequently directed The Nativity Story, returning to a contemporary setting in [Twilight](film:twilight-2008).
+
+Hardwicke wrote and directed Thirteen (2003). Other directing credits include [Lords of Dogtown](film:lords-of-dogtown-2005) (2005) and Twilight (2008). Hardwicke and Nikki Reed have credits together on 3 films in the archive.

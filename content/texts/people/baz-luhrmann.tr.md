@@ -1,0 +1,3 @@
+Sidney doğumlu Baz Luhrmann, 17 Eylül 1962 tarihinde dünyaya geldi. Luhrmann sinemanın yanı sıra opera, tiyatro ve müzik kayıtları üzerinde çalıştı. Filmlerinin senaryosuna olduğu kadar tasarımına ve müziğine de katıldı. Romantik komedi türünde çektiği [Strictly Ballroom](film:strictly-ballroom-1992), Kırmızı Perde üçlemesi adıyla bir araya getirdiği üç filmden biriydi.
+
+Luhrmann, Strictly Ballroom (1992), [Kırmızı Değirmen](film:moulin-rouge-2001) (2001) ve [Avustralya](film:australia-2008) (2008) filmlerinde senaryo ve yönetmenlik görevlerini üstlendi. Arşivdeki 2 filmin jeneriğinde Luhrmann ile [Bill Hunter](person:bill-hunter) adları birlikte geçer.
