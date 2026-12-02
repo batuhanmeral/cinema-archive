@@ -126,3 +126,17 @@ test('random film opens another film page in the same language', async ({ page }
   await random('Random film', 'Menu')
   await expect(page).toHaveURL(/\/en\/film\/[^/]+$/)
 })
+
+test('search finds directors by name and opens the first person result', async ({
+  page,
+}, testInfo) => {
+  await page.goto('/')
+  const box = await searchBox(page, isMobile(testInfo.project.name))
+  await box.fill('tarkovski')
+  await expect(page.locator('[role="option"][href="/person/andrei-tarkovsky"]')).toBeVisible()
+  await box.fill('godard')
+  const first = page.getByRole('option').first()
+  await expect(first).toContainText('Jean-Luc Godard')
+  await first.click()
+  await expect(page).toHaveURL(/\/person\/jean-luc-godard$/)
+})
