@@ -8,7 +8,10 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ## Features
 
-- Film pages with credits, trailer, tags and similar films; movement and collection pages; a weekly rotating home page.
+- Film pages with credits, trailers, tags and similar films.
+- Movement histories, collection descriptions and a weekly rotating home page.
+- Person pages for directors and recurring cast members, with film credits and related people. Directors with at least three archive films have biographies in both languages.
+- A directors index ordered by number of archive films.
 - An archive of every film, filtered by genre, theme, country, decade and language, sorted by year, title or popularity; the filters live in the URL, so any view can be shared.
-- A site search in the navbar (press "/") that finds films by Turkish, English or original title and by director, plus movements and collections.
+- Site search in the navbar (press "/"). Find films by Turkish, English or original title or by director, and open people, movements and collections directly.
 - A "Random film" button that opens a film page at random.
