@@ -1,5 +1,5 @@
-Stephen Kijak was born in 1969. At Boston University he studied with film scholar Ray Carney. For [Never Met Picasso](film:never-met-picasso-1997) he wrote the screenplay and produced as well as directing. Kristin Hersh supplied the music.
+Stephen Kijak was born in 1969 and studied at Boston University with the film scholar Ray Carney. He wrote, produced and directed his first feature, [Never Met Picasso](film:never-met-picasso-1997) (1997), with [Margot Kidder](person:margot-kidder), Alexis Arquette and Don McKellar and music by Kristin Hersh.
 
-Kijak has made a series of feature-length documentaries about musicians. After his film on Scott Walker in 2006, he directed Stones in Exile in 2010. Later subjects included the Japanese band X Japan and the American group Lynyrd Skynyrd.
+[Cinemania](film:cinemania-2003) (2003), made with the German director Angela Christlieb, looks at obsessive film buffs in New York. It grew out of Kijak's short Movie Madness: The Passion of Jack Angstreich, made for John Pierson's IFC series Split Screen.
 
-In 1997 Kijak directed Never Met Picasso, with Alexis Arquette and Georgia Ragsdale in the cast. [Cinemania](film:cinemania-2003) (2003) brought Jack Angstreich and Eric Chadbourne in front of the camera. Kijak produced and directed [Scott Walker: 30 Century Man](film:scott-walker-30-century-man-2007) (2007). Scott Walker and [David Bowie](person:david-bowie) appear in the cast.
+Most of his later work consists of feature documentaries about musicians. He produced and directed [Scott Walker: 30 Century Man](film:scott-walker-30-century-man-2007) (2007), in which [David Bowie](person:david-bowie) appears, and went on to make Stones in Exile (2010) and films about X Japan and Lynyrd Skynyrd.

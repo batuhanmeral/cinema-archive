@@ -1,5 +1,5 @@
-Lukas Moodysson was born on 17 January 1969 in Lund. Music fixed the period of his film about a Stockholm commune. For [Together](film:together-2000) he used Swedish progressive rock and contemporary pop, including ABBA's SOS, to evoke the 1970s.
+Lukas Moodysson was born in Lund on 17 January 1969. He first made his name as a poet in the 1980s and has kept writing poetry, novels and short stories alongside his films.
 
-Moodysson was publishing poetry in Sweden in the 1980s before he became known to film audiences. His romantic film [Show Me Love](film:show-me-love-1998) found an audience both in Sweden and abroad in 1998. While directing later features he continued to write poetry, novels and short stories.
+His breakthrough at home and abroad came with [Show Me Love](film:show-me-love-1998) (1998), released in Sweden as Fucking Åmål. [Together](film:together-2000) (2000) followed life in a commune in suburban Stockholm in the 1970s and fixed the period with Swedish progressive rock and pop songs, ABBA's "SOS" among them.
 
-In 1998 Moodysson directed Show Me Love, with Alexandra Dahlström and Rebecka Liljeberg in the cast. In Together (2000), Lisa Lindgren plays Elisabeth. Michael Nyqvist also appears in the film. Moodysson wrote and directed [Lilya 4-ever](film:lilya-4-ever-2002) (2002). Oksana Akinshina and Artyom Bogucharsky appear in the cast.
+After these two hopeful films he wrote and directed the harsh [Lilya 4-ever](film:lilya-4-ever-2002) (2002), mostly spoken in Russian. Much later he returned to the mood of his early films with We Are the Best!, based on a comic by his wife Coco Moodysson, and in 2023 released Together 99, a sequel to Together. He wrote and directed all three of his films in the archive.
