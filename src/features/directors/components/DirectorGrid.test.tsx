@@ -12,6 +12,23 @@ const all = Array.from({ length: 100 }, (_, i) => ({
 afterEach(() => vi.unstubAllGlobals())
 
 describe('DirectorGrid', () => {
+  it('prioritizes the two portraits in the first mobile row', () => {
+    const initial = all
+      .slice(0, 3)
+      .map((card, i) => ({ ...card, profilePath: `/director-${i}.jpg` }))
+    const { container } = render(
+      <DirectorGrid initial={initial} total={3} url="/x.json" locale="tr" />,
+    )
+
+    const [first, second, third] = container.querySelectorAll('img')
+    expect(first).toHaveAttribute('loading', 'eager')
+    expect(first).toHaveAttribute('fetchpriority', 'high')
+    expect(second).toHaveAttribute('loading', 'eager')
+    expect(second).toHaveAttribute('fetchpriority', 'high')
+    expect(third).toHaveAttribute('loading', 'lazy')
+    expect(third).not.toHaveAttribute('fetchpriority')
+  })
+
   it('shows 48, fetches once for more, then hides the button at the end', async () => {
     const fetchMock = vi.fn(async () => Response.json(all))
     vi.stubGlobal('fetch', fetchMock)

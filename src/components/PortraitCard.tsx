@@ -12,6 +12,7 @@ export function PortraitCard({
   profilePath,
   note,
   reason,
+  priority = false,
 }: {
   name: string
   href?: string
@@ -19,12 +20,21 @@ export function PortraitCard({
   note: string
   // Varsa notun altında vurgu renginde tek satır (ör. benzer kişi gerekçesi).
   reason?: string
+  priority?: boolean
 }) {
   return (
     <div className="group relative">
       {profilePath ? (
         <div className="relative aspect-3/4">
-          <Image src={profilePath} alt="" fill sizes={PHOTO_SIZES} className="object-cover" />
+          <Image
+            src={profilePath}
+            alt=""
+            fill
+            sizes={PHOTO_SIZES}
+            loading={priority ? 'eager' : 'lazy'}
+            fetchPriority={priority ? 'high' : undefined}
+            className="object-cover"
+          />
         </div>
       ) : (
         <div className="grid aspect-3/4 place-items-center border border-line text-muted">

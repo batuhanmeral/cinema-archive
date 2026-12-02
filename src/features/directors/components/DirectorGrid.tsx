@@ -60,9 +60,9 @@ export function DirectorGrid({
   return (
     <>
       <ul className="wrap grid grid-cols-2 gap-x-4 gap-y-8 pb-16 md:grid-cols-[repeat(auto-fill,minmax(160px,1fr))] md:gap-x-5 md:gap-y-9">
-        {visible.map((card) => (
+        {visible.map((card, index) => (
           <li key={card.href} className="min-w-0">
-            <PortraitCard {...card} />
+            <PortraitCard {...card} priority={index < 2} />
           </li>
         ))}
       </ul>
