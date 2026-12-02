@@ -1,3 +1,3 @@
 Dwain Esper was born on 7 October 1892 in Snohomish. Esper had worked as a building contractor and served in the First World War before entering the film business in the mid-1920s. He produced inexpensive films and promoted them with travelling attractions. His wife Hildagarde Stadie wrote many of the screenplays he brought to the screen.
 
-Esper produced and directed [Narcotic](film:narcotic-1933) (1933), [Maniac](film:maniac-1934) (1934) and [Marihuana](film:marihuana-1936) (1936). Esper died in 1982.
+Esper shared the direction of [Narcotic](film:narcotic-1933) (1933) with [Vival Sodar't](person:vival-sodar-t). The cast includes Harry Cording and Joan Dix. In [Maniac](film:maniac-1934) (1934), Bill Woods plays Don Maxwell. Horace B. Carpenter also appears in the film. Esper produced and directed [Marihuana](film:marihuana-1936) (1936). Harlene Wood and Hugh McArthur appear in the cast.

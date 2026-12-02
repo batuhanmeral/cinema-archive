@@ -1,3 +1,3 @@
 Raoul Walsh was born on 11 March 1887 in Manhattan. Walsh acted in silent cinema, playing John Wilkes Booth in The Birth of a Nation in 1915. He later gave [John Wayne](person:john-wayne) his first leading role in the widescreen western The Big Trail. Walsh was among the founding members of the American film academy.
 
-Walsh directed [The Thief of Bagdad](film:the-thief-of-bagdad-1924) (1924), [Pursued](film:pursued-1947) (1947) and [White Heat](film:white-heat-1949) (1949). Walsh died in 1980.
+In 1924 Walsh directed [The Thief of Bagdad](film:the-thief-of-bagdad-1924), with Douglas Fairbanks and [Snitz Edwards](person:snitz-edwards) in the cast. In [Pursued](film:pursued-1947) (1947), [Teresa Wright](person:teresa-wright) plays Thor. [Robert Mitchum](person:robert-mitchum) also appears in the film. Walsh directed [White Heat](film:white-heat-1949) (1949). James Cagney and [Virginia Mayo](person:virginia-mayo) appear in the cast.

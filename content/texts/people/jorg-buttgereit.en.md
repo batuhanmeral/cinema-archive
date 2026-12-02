@@ -1,3 +1,5 @@
-Jörg Buttgereit was born on 20 December 1963 in Berlin. Buttgereit made horror films in Berlin in the late 1980s and early 1990s. In 1999, after a six-year absence, he directed an episode of the television series Lexx. He later joined two other horror directors on German Angst, an anthology in which each filmmaker contributed a short.
+Jörg Buttgereit was born on 20 December 1963 in Berlin. Cinema in West Berlin brought together films from the different countries that administered the city. He took an early interest in the monsters he saw on screen, going to screenings from the age of four.
 
-Buttgereit wrote and directed [Nekromantik](film:nekromantik-1988) (1988), [Nekromantik 2](film:nekromantik-2-1991) (1991) and [Schramm](film:schramm-1993) (1993).
+Buttgereit made horror films in Berlin in the late 1980s and early 1990s. Television brought him back behind the camera in 1999. His assignment on Lexx came six years after his previous work. He later joined two other horror directors on German Angst, an anthology in which each filmmaker contributed a short.
+
+On [Nekromantik](film:nekromantik-1988) (1988), Buttgereit worked from a screenplay whose writers also included Franz Rodenkirchen. The cast includes Beatrice Manowski and Harald Lundt. In [Nekromantik 2](film:nekromantik-2-1991) (1991), Monika M. plays Monika. Mark Reeder also appears in the film. Buttgereit and Franz Rodenkirchen have screenplay credits on [Schramm](film:schramm-1993) (1993). Florian Koerner von Gustorf and Monika M. appear in the cast.
