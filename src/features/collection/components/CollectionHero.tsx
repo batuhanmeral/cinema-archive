@@ -14,6 +14,9 @@ export function CollectionHero({ view }: { view: CollectionView }) {
           {view.name}
         </h1>
         <p className="mt-4 text-[15px] text-muted">{view.meta}</p>
+        {view.description && (
+          <p className="mt-4 max-w-[60ch] text-[15px] leading-[1.6]">{view.description}</p>
+        )}
       </div>
     </section>
   )

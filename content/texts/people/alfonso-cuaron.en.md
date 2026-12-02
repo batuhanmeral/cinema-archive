@@ -1,0 +1,5 @@
+Alfonso Cuarón was born in Mexico City on 28 November 1961. He studied philosophy and film at the national university there, where the cinematographer Emmanuel Lubezki was a fellow student. His brother Carlos also became a filmmaker.
+
+His first feature in cinemas was the romantic comedy Sólo con tu pareja (1991), followed by adaptations of A Little Princess and Great Expectations. He wrote [Y Tu Mamá También](film:y-tu-mama-tambien-2001) (2001) with Carlos and also produced it. It won the screenplay prize at Venice and was nominated for the Oscar for original screenplay.
+
+[Harry Potter and the Prisoner of Azkaban](film:harry-potter-and-the-prisoner-of-azkaban-2004) (2004) was the third film in the series; J. K. Rowling called it her favourite of the films so far. He co-wrote [Children of Men](film:children-of-men-2006) (2006), from a P. D. James novel; the archive places it in [Cyberpunk and Dystopia](collection:cyberpunk-and-dystopia). The same year his company Esperanto Filmoj co-produced [Guillermo del Toro](person:guillermo-del-toro)'s [Pan's Labyrinth](film:pan-s-labyrinth-2006), which won three Oscars.

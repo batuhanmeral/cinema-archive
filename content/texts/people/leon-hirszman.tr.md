@@ -1,0 +1,5 @@
+Leon Hirszman 22 Kasım 1937'de Rio de Janeiro'nun Lins de Vasconcelos semtinde doğdu. Brezilya Komünist Partisi üyesiydi ve [Cinema Novo](movement:cinema-novo)'nun önde gelen isimlerindendi. Filmleri emekçileri ve askerî yönetim altındaki Brezilya'nın siyasetini anlatır.
+
+Arşivdeki üç filmi de bu akıma ait. [Joaquim Pedro de Andrade](person:joaquim-pedro-de-andrade) ve [Carlos Diegues](person:carlos-diegues)'in de bulunduğu ortak film [Cinco Vezes Favela](film:five-times-favela-1962) (1962) için bir bölüm yazdı, yönetti ve yapımcılığını üstlendi. Fernanda Montenegro'nun ilk filmi olan [A Falecida](film:the-deceased-1965) (1965) filmini yazıp yönetti.
+
+Ardından Graciliano Ramos'un romanından uyarladığı, başrolünde [Othon Bastos](person:othon-bastos)'un oynadığı [S. Bernardo](film:saint-bernard-1972) (1972) geldi. They Don't Wear Black Tie (1981) Venedik'te Jüri Özel Ödülü'nü kazandı. Grev belgeseli ABC da Greve'yi de çekti. 15 Eylül 1987'de Rio de Janeiro'da AIDS'e bağlı komplikasyonlardan öldü.

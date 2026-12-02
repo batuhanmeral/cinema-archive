@@ -36,21 +36,27 @@ export function matchesRule(rule: CollectionRule, film: Film, facts: CollectionF
 const byVotes = (a: Film, b: Film) => b.voteCount - a.voteCount || a.tmdbId - b.tmdbId
 const byYear = (a: Film, b: Film) => a.year - b.year || a.tmdbId - b.tmdbId
 
+// El listesi filmleri her zaman üyedir (yayında ve dışlanmamışsa); kalan yer oya göre dolar.
 export function buildCollections(
   contents: CollectionContent[],
   films: Film[],
   factsOf: (tmdbId: number) => CollectionFacts,
+  handIds: ReadonlyMap<string, number[]> = new Map(),
 ): { collections: Collection[]; sizes: Map<string, number> } {
   const collections: Collection[] = []
   const sizes = new Map<string, number>()
   for (const { slug, name, rule } of contents) {
-    const matched = films.filter((film) => matchesRule(rule, film, factsOf(film.tmdbId)))
-    const filmIds = matched
-      .sort(byVotes)
-      .slice(0, COLLECTION_MAX_FILMS)
+    const hand = new Set(handIds.get(slug) ?? [])
+    const excluded = new Set(rule.excludeTmdbIds ?? [])
+    const handFilms = films.filter((film) => hand.has(film.tmdbId) && !excluded.has(film.tmdbId))
+    const ruleFilms = films.filter(
+      (film) => !hand.has(film.tmdbId) && matchesRule(rule, film, factsOf(film.tmdbId)),
+    )
+    const room = Math.max(COLLECTION_MAX_FILMS - handFilms.length, 0)
+    const filmIds = [...handFilms, ...ruleFilms.sort(byVotes).slice(0, room)]
       .sort(byYear)
       .map((film) => film.tmdbId)
-    sizes.set(slug, matched.length)
+    sizes.set(slug, handFilms.length + ruleFilms.length)
     if (filmIds.length > 0) collections.push({ slug, name, filmIds })
   }
   return { collections, sizes }

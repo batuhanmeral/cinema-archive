@@ -1,0 +1,5 @@
+Masahiro Shinoda was born in Gifu on 9 March 1931. He studied theatre at Waseda University and ran in the Hakone long-distance relay. Shochiku hired him as an assistant director in 1953, and he worked on the sets of [Yasujirō Ozu](person:yasujiro-ozu) among others.
+
+He directed for Shochiku from 1960 to 1965 and worked independently from 1966. His films draw on Japanese fiction and theatre and are full of people on the edges of society, many of whom turn to crime or suicide. All three of his films in the archive belong to its [Japanese New Wave](movement:japanese-new-wave) selection.
+
+In 1964 he co-wrote and directed [Pale Flower](film:pale-flower-1964) and directed [Assassination](film:assassination-1964), with [Tetsuro Tamba](person:tetsuro-tamba), which is also in the archive's [Samurai and Jidaigeki Films](collection:samurai-and-jidaigeki) collection. As an independent he wrote, produced and directed [Double Suicide](film:double-suicide-1969) (1969), sharing the script with the composer Toru Takemitsu and Taeko Tomioka. He died in Gifu on 25 March 2025.

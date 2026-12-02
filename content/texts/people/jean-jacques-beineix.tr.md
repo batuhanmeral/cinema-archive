@@ -1,0 +1,5 @@
+Jean-Jacques Beineix 8 Ekim 1946'da Paris'te doğdu. Televizyon dizisi Les Saintes chéries'de üç yıl Jean Becker'in asistanlığını yaptı. Tıp fakültesine yazıldı, Mayıs 1968'den sonra bıraktı, Paris'teki sinema okulunun giriş sınavını geçemedi. Kendi filmini yönetene kadar asistan olarak çalıştı.
+
+Jean Van Hamme'la birlikte yazdığı ilk uzun metrajı [Diva](film:diva-1981) (1981) César ödülleri kazandı ve cinéma du look akımının ilk filmi sayılır. Ardından [Gérard Depardieu](person:gerard-depardieu) ve [Nastassja Kinski](person:nastassja-kinski)'li [La Lune dans le caniveau](film:the-moon-in-the-gutter-1983) (1983) filmini yazıp yönetti. [Dominique Pinon](person:dominique-pinon) iki filmde de oynar.
+
+Yazdığı, yönettiği ve yapımcılığını üstlendiği [Sabah Ateşi 37°2](film:betty-blue-1986) (1986), şirketi Cargo'nun ilk filmiydi. Beineix şirketin sonraki tüm projelerinde yönetici yapımcı oldu. Film ona 1992'de Seattle'da, sonraki bir filmiyle paylaştığı yönetmenlik ödülünü getirdi. 13 Ocak 2022'de Paris'te öldü.

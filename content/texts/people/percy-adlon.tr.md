@@ -1,0 +1,5 @@
+Percy Adlon 1 Haziran 1935'te Münih'te doğdu. Radyoda edebiyat programları okudu ve hazırladı. İlk kısa filmi 1970'te Bavyera televizyonunda yayımlandı. 150'den fazla belgesel yaptı, kurmaca filmleri çoğunlukla güçlü kadınların etrafında döner.
+
+İlk üç uzun metrajı arşivin [Yeni Alman Sineması](movement:new-german-cinema) seçkisinde ve hepsini kendisi yazıp yönetti. [Eva Mattes](person:eva-mattes)'in oynadığı [Céleste](film:celeste-1981) (1981), Marcel Proust'un son yıllarını aşçısı Céleste Albaret'yle ilişkisi üzerinden anlatır. [Fünf letzte Tage](film:last-five-days-1982) (1982) filminde Lena Stolze, Sophie Scholl'u oynar. [Irm Hermann](person:irm-hermann) bu filmde ve [Die Schaukel](film:the-swing-1983) (1983) filminde yer alır.
+
+Eleonore Adlon'la birlikte yazdığı, yapımcılığını ve yönetmenliğini üstlendiği [Bağdat Cafe](film:bagdad-cafe-1987) (1987) filminde Marianne Sägebrecht, Mojave Çölü'nde CCH Pounder'ın motelinde mahsur kalan bir Alman turisti oynar. [Jack Palance](person:jack-palance) da filmdedir. Akira Kurosawa filmi en sevdiği yüz film arasında saydı. Ardından Rosalie Goes Shopping ve Salmonberries geldi. 10 Mart 2024'te Los Angeles'ta öldü.

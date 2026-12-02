@@ -1,0 +1,5 @@
+Derek Jarman was born in London on 31 January 1942. At King's College London he studied English, history and art history, and then spent four years at the Slade training as a painter. In the late 1960s he moved into design for the stage and screen, and in 1971 he worked on [Ken Russell](person:ken-russell)'s [The Devils](film:the-devils-1971).
+
+His first feature, [Sebastiane](film:sebastiane-1976) (1976), co-directed with [Paul Humfress](person:paul-humfress), tells the martyrdom of Saint Sebastian in Latin. It premiered at Locarno and then had a well-attended run at the Gate Cinema in London. Meeting the punk figure Jordan led to [Jubilee](film:jubilee-1978) (1978), in which Elizabeth I is carried forward in time into a ruined England; Adam and the Ants and the Slits appear in it.
+
+The same year he acted in Ron Peck's [Nighthawks](film:nighthawks-1978). He wrote and directed [Caravaggio](film:caravaggio-1986) (1986), about the painter, and later Edward II (1991). He died at St Bartholomew's Hospital in London on 19 February 1994.

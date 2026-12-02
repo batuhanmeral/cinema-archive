@@ -1,0 +1,5 @@
+Richard Linklater was born in Houston on 30 July 1960. His first feature, It's Impossible to Learn to Plow by Reading Books, was shot on Super 8 and took a year to film and another to edit. His films return often to suburban life and to the passing of time.
+
+He made [Slacker](film:slacker-1990) (1990) for $23,000; he wrote, produced and directed it and appears in it himself, and it was later added to the National Film Registry. [Dazed and Confused](film:dazed-and-confused-1993) (1993), which he also wrote and produced, drew on his years at Huntsville High School; [Matthew McConaughey](person:matthew-mcconaughey) acts in it.
+
+His Before trilogy followed one romance from 1995 to 2013. He used rotoscope animation for Waking Life (2001) and again for [A Scanner Darkly](film:a-scanner-darkly-2006) (2006), which he wrote and directed with [Keanu Reeves](person:keanu-reeves) and [Robert Downey Jr.](person:robert-downey-jr); it is in the archive's [Cult Animation](collection:cult-animation) collection. [Rory Cochrane](person:rory-cochrane) acts in it and in Dazed and Confused.

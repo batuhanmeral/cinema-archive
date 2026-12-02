@@ -4,7 +4,8 @@ import { store } from '@/lib/data'
 import { LOCALES, type Locale } from '@/lib/i18n/locale'
 import { buildCollectionTiles } from '@/features/collection/view-model'
 import { buildMovementStrips } from '@/features/movement/view-model'
-import type { ArchiveFilm, ArchiveGroup, ArchiveIndex } from './schemas'
+import { pagePeople, personFilms } from '@/features/person/queries'
+import type { ArchiveFilm, ArchiveGroup, ArchiveIndex, SearchPerson } from './schemas'
 
 export type ArchiveContext = {
   films: Film[]
@@ -69,8 +70,44 @@ export function buildArchiveIndex(locale: Locale, ctx: ArchiveContext): ArchiveI
   }
 }
 
+export type PeopleContext = {
+  people: Person[]
+  films: Film[]
+  filmCount: (tmdbId: number) => number
+}
+
+// Rol: arşivde bir film yönetmişse yönetmen, aksi halde oyuncu. Film sayısı kişi sayfasındakiyle aynıdır.
+export function buildPeopleRows(ctx: PeopleContext): SearchPerson[] {
+  const directors = new Set(
+    ctx.films.flatMap((film) =>
+      film.crew.filter((member) => member.job === 'director').map((member) => member.personId),
+    ),
+  )
+  return ctx.people.flatMap((person) =>
+    person.slug
+      ? [
+          {
+            slug: person.slug,
+            name: person.name,
+            role: directors.has(person.tmdbId) ? ('director' as const) : ('actor' as const),
+            films: ctx.filmCount(person.tmdbId),
+            image: person.profilePath,
+          },
+        ]
+      : [],
+  )
+}
+
+export function buildPeopleIndex(): SearchPerson[] {
+  return buildPeopleRows({
+    people: pagePeople(),
+    films: store.films(),
+    filmCount: (id) => personFilms(id).length,
+  })
+}
+
 export function archiveDataFiles(): string[] {
-  return [...LOCALES.map((locale) => `index-${locale}.json`), 'film-slugs.json']
+  return [...LOCALES.map((locale) => `index-${locale}.json`), 'film-slugs.json', 'people.json']
 }
 
 export function archiveDataBody(file: string): unknown {
@@ -85,6 +122,7 @@ export function archiveDataBody(file: string): unknown {
         filmById: store.filmById,
       })
   }
+  if (file === 'people.json') return buildPeopleIndex()
   if (file === 'film-slugs.json') return store.films().map((film) => film.slug)
   throw new Error(`Unknown archive data file: ${file}`)
 }

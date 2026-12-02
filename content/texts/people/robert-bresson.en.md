@@ -1,0 +1,5 @@
+Robert Bresson was born in Bromont-Lamothe on 25 September 1901. After school in Sceaux he took up painting. When the Second World War began he joined the French army; the Germans captured him in 1940 and held him as a prisoner of war for more than a year.
+
+He made only thirteen features, sometimes waiting years for the money between them. He worked with people who had never acted, used little music and often left parts of an event unseen. He wrote and directed [Diary of a Country Priest](film:diary-of-a-country-priest-1951) (1951), which [Ingmar Bergman](person:ingmar-bergman) named as an influence on his own Winter Light.
+
+His time as a prisoner informed [A Man Escaped](film:a-man-escaped-1956) (1956), the story of a prisoner's escape that [Krzysztof Kieślowski](person:krzysztof-kieslowski) later counted among the ten films that had affected him most. [Pickpocket](film:pickpocket-1959) (1959) followed; [Werner Herzog](person:werner-herzog) was among its admirers. Bresson wrote both. He died in Droue-sur-Drouette on 18 December 1999.

@@ -1,0 +1,5 @@
+Victor Fleming 23 Şubat 1889'da Pasadena'da doğdu. Yönetmenliğin yanında görüntü yönetmeni ve yapımcı olarak çalıştı. Douglas Fairbanks'in oynadığı sessiz komedi [When the Clouds Roll By](film:when-the-clouds-roll-by-1919) (1919) filmini yazıp yönetti, filmde kendisi de görünür. Film arşivin [Sessiz Sinema Başyapıtları](collection:silent-cinema-masterpieces) koleksiyonunda.
+
+1930'larda, yapımcılığını da üstlendiği [Red Dust](film:red-dust-1932) (1932) ile başlayarak Jean Harlow'la birkaç film çekti. Treasure Island ve Captains Courageous gibi macera filmleri de yaptı. Red Dust, [Clark Gable](person:clark-gable)'ı yönettiği beş filmin ilkiydi.
+
+En bilinen iki filmi 1939'da geldi. Yapımcısı ve yönetmeni olduğu [Oz Büyücüsü](film:the-wizard-of-oz-1939), [Judy Garland](person:judy-garland)'a gençlere verilen Akademi Ödülü'nü getirdi. Ardından yönettiği [Rüzgâr Gibi Geçti](film:gone-with-the-wind-1939) sekiz Oscar kazandı, bunlardan biri onun yönetmenlik ödülüydü. İki film de arşivin [Klasik Hollywood](collection:classic-hollywood) koleksiyonunda ve AFI'ın 2007 tarihli Amerikan filmleri listesinin ilk onunda. 6 Ocak 1949'da Cottonwood'da öldü.

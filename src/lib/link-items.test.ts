@@ -3,12 +3,12 @@ import { makePerson } from '@/data/fixtures'
 import { genreLinks, personLink, themeLinks } from './link-items'
 
 describe('link items', () => {
-  it('links a person with a slug without prefetch and leaves others as text', () => {
+  it('links a person with a slug and leaves others as text', () => {
     expect(personLink(makePerson(), 'en')).toEqual({
       text: 'Andrei Tarkovsky',
       href: '/en/person/andrei-tarkovsky',
-      prefetch: false,
     })
+    expect('prefetch' in personLink(makePerson(), 'en')).toBe(false)
     expect(personLink(makePerson({ slug: null }), 'tr')).toEqual({ text: 'Andrei Tarkovsky' })
   })
 

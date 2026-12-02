@@ -1,0 +1,5 @@
+Tony Scott was born in North Shields on 21 June 1944. He and his older brother [Ridley Scott](person:ridley-scott) both graduated from the Royal College of Art in London.
+
+MGM hired him in 1982 for its vampire film [The Hunger](film:the-hunger-1983) (1983), his first feature for cinemas, with [Catherine Deneuve](person:catherine-deneuve), [David Bowie](person:david-bowie) and [Susan Sarandon](person:susan-sarandon). The producers Don Simpson and Jerry Bruckheimer, impressed by it and by a Saab commercial he had made in which a car races a fighter jet, persuaded the reluctant Scott to direct [Top Gun](film:top-gun-1986) (1986), with [Tom Cruise](person:tom-cruise).
+
+In 1993 he directed [True Romance](film:true-romance-1993) for $13 million from a script by [Quentin Tarantino](person:quentin-tarantino); [Val Kilmer](person:val-kilmer) acts in it and in Top Gun. His other Hollywood action films and thrillers include Beverly Hills Cop II, Crimson Tide and Unstoppable (2010). He died in San Pedro on 19 August 2012.

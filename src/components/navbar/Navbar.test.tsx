@@ -34,14 +34,18 @@ describe('Navbar', () => {
     navigation.pathname = '/film/x'
   })
 
-  it.each(['/movements', '/collections/', '/en/movements/', '/en/collections'])(
-    'is solid from the top on %s',
-    async (pathname) => {
-      navigation.pathname = pathname
-      const header = await renderNavbar(pathname.startsWith('/en') ? 'en' : 'tr')
-      expect(header).toHaveClass('bg-hall')
-    },
-  )
+  it.each([
+    '/movements',
+    '/collections/',
+    '/directors',
+    '/en/movements/',
+    '/en/collections',
+    '/en/directors/',
+  ])('is solid from the top on %s', async (pathname) => {
+    navigation.pathname = pathname
+    const header = await renderNavbar(pathname.startsWith('/en') ? 'en' : 'tr')
+    expect(header).toHaveClass('bg-hall')
+  })
 
   it('is transparent over the hero on a film page', async () => {
     const header = await renderNavbar('tr')

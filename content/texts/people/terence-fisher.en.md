@@ -1,0 +1,5 @@
+Terence Fisher was born in London on 23 February 1904. He left school at sixteen and spent five years at sea in the Merchant Navy. In 1933 he started in films at Lime Grove Studios, working the clapperboard, and moved on to editing.
+
+Hammer asked him to direct its first colour horror film, [The Curse of Frankenstein](film:the-curse-of-frankenstein-1957) (1957). It began the studio's long association with Gothic horror and made [Peter Cushing](person:peter-cushing) and [Christopher Lee](person:christopher-lee) the leading horror actors of their time. Dracula (1958) and The Mummy (1959) followed, along with [The Revenge of Frankenstein](film:the-revenge-of-frankenstein-1958) (1958), a successful sequel with Cushing.
+
+Away from Hammer he directed Cushing again in the science fiction film [Island of Terror](film:island-of-terror-1966) (1966), made for Planet Film Productions. Back at Hammer he and Lee made [The Devil Rides Out](film:the-devil-rides-out-1968) (1968), from Dennis Wheatley's novel, which is counted among his best films. He died in Twickenham on 18 June 1980.

@@ -1,0 +1,5 @@
+Raoul Walsh was born Albert Edward Walsh in Manhattan on 11 March 1887; his brother George became a silent film actor. Raoul acted too, playing John Wilkes Booth in The Birth of a Nation (1915), and he was later one of the founding members of the Academy of Motion Picture Arts and Sciences.
+
+He directed the silent fantasy [The Thief of Bagdad](film:the-thief-of-bagdad-1924) (1924), with Douglas Fairbanks and Anna May Wong, which is in the archive's [Silent Cinema Masterpieces](collection:silent-cinema-masterpieces) collection. In 1930 he gave [John Wayne](person:john-wayne) his first leading role in the widescreen western The Big Trail, and later he made The Roaring Twenties with James Cagney.
+
+[Pursued](film:pursued-1947) (1947), with [Robert Mitchum](person:robert-mitchum) and [Teresa Wright](person:teresa-wright), and the gangster film [White Heat](film:white-heat-1949) (1949), with Cagney and [Virginia Mayo](person:virginia-mayo), are both in the archive's [Film Noir](collection:film-noir) collection. He died in Simi Valley on 31 December 1980.

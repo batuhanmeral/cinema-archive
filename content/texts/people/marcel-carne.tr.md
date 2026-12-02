@@ -1,0 +1,5 @@
+Marcel Carné 18 Ağustos 1906'da Paris'te, bir mobilya ustasının oğlu olarak doğdu. Annesi o beş yaşındayken öldü. Cinémagazine ve Cinémonde'a yazdı, haftalık Hebdo-Films'in editörlüğünü yaptı, [Jacques Feyder](person:jacques-feyder)'in kamera asistanı oldu. 1929'da Nogent'da bir pazar gününü anlatan kısa bir film çekti. Feyder İngiltere'ye gidince Carné'nin Jenny'yi (1936) devralmasına yardım etti. Bu film, senarist Jacques Prévert'le on iki yılı aşan ortaklığının başlangıcı oldu.
+
+Arşivdeki dört filmi de [Fransız Şiirsel Gerçekçiliği](movement:french-poetic-realism) seçkisinde. 1938'de [Hôtel du Nord](film:hotel-du-nord-1938) ve [Le quai des brumes](film:port-of-shadows-1938) filmlerini çekti, ardından [Gün Ağarıyor](film:daybreak-1939) (1939) geldi. Son iki filmde başrol [Jean Gabin](person:jean-gabin)'indir.
+
+[Cennetin Çocukları](film:children-of-paradise-1945) (1945), savaş yıllarının zor koşullarında çekildi ve Kurtuluş'tan sonra gösterildi. [Arletty](person:arletty) bu filmde, Hôtel du Nord'da ve Gün Ağarıyor'da oynar. Carné son filmini 1976'da çekti, 31 Ekim 1996'da Clamart'ta öldü.

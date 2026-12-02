@@ -1,0 +1,5 @@
+Miloš Forman was born in Čáslav on 18 February 1932, where his mother ran a summer hotel. He lost both parents during the German occupation; his father, Rudolf, was arrested for distributing banned books for the resistance.
+
+His three Czech films in the archive belong to its [Czechoslovak New Wave](movement:czechoslovak-new-wave) selection, and [Jan Vostrčil](person:jan-vostrcil) acts in each. He co-wrote [Black Peter](film:black-peter-1964) (1964) with Jaroslav Papoušek and then wrote and directed [Loves of a Blonde](film:loves-of-a-blonde-1965) (1965), which won awards at Venice and Locarno. [The Firemen's Ball](film:the-firemen-s-ball-1967) (1967), written with Papoušek and [Ivan Passer](person:ivan-passer), was read by critics and the authorities alike as a satire on communism, and it was banned after the Warsaw Pact invasion of 1968.
+
+Forman left for the United States that year. [One Flew Over the Cuckoo's Nest](film:one-flew-over-the-cuckoo-s-nest-1975) (1975), with [Jack Nicholson](person:jack-nicholson), won five Oscars, among them Forman's first for directing; his second came with Amadeus (1984). He died in Danbury on 13 April 2018.

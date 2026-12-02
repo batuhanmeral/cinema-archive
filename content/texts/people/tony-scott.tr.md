@@ -1,0 +1,5 @@
+Tony Scott 21 Haziran 1944'te North Shields'da doğdu. O da ağabeyi [Ridley Scott](person:ridley-scott) da Londra'daki Royal College of Art'tan mezun oldu.
+
+MGM onu 1982'de vampir filmi [Açlık](film:the-hunger-1983) (1983) için tuttu. [Catherine Deneuve](person:catherine-deneuve), [David Bowie](person:david-bowie) ve [Susan Sarandon](person:susan-sarandon)'ın oynadığı bu film, sinemalar için çektiği ilk uzun metrajdı. Yapımcılar Don Simpson ve Jerry Bruckheimer bu filmden ve bir otomobilin savaş uçağıyla yarıştığı Saab reklamından etkilendi. İsteksiz olan Scott'ı, [Tom Cruise](person:tom-cruise)'lu [Top Gun](film:top-gun-1986) (1986) filmini yönetmeye ikna ettiler.
+
+1993'te [Quentin Tarantino](person:quentin-tarantino)'nun senaryosundan [Çılgın Romantik](film:true-romance-1993) filmini 13 milyon dolara çekti. [Val Kilmer](person:val-kilmer) bu filmde ve Top Gun'da oynar. Hollywood'da çektiği diğer aksiyon ve gerilim filmleri arasında Beverly Hills Cop II, Crimson Tide ve Unstoppable (2010) var. 19 Ağustos 2012'de San Pedro'da öldü.

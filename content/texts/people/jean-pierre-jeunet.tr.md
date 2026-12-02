@@ -1,0 +1,5 @@
+Jean-Pierre Jeunet 3 Eylül 1953'te Le Coteau'da doğdu. On yedi yaşında bir kamera aldı, kısa filmler çekerken animasyon okudu. 1970'lerde Annecy festivalinde [Marc Caro](person:marc-caro)'yla tanıştı. Birlikte önce animasyon filmleri yaptılar.
+
+Jeunet ile Caro ilk uzun metrajları [Şarküteri](film:delicatessen-1991) (1991) filmini birlikte yazıp yönetti. Kara komedi, adı konmamış bir felaketten sonra açlık çeken bir dünyada geçer. Dört yıl sonra aynı şekilde [Kayıp Çocuklar Şehri](film:the-city-of-lost-children-1995) (1995) filmini yaptılar. Bu fantastik film, çocukların rüyalarını çalan bir bilim insanını anlatır. İki film de arşivin [Siberpunk ve Distopya](collection:cyberpunk-and-dystopia) koleksiyonunda.
+
+Kayıp Çocuklar Şehri, onun tek Amerikan filmi olan ve Alien serisinin dördüncüsü Alien Resurrection'ın (1997) önünü açtı. Fransa'ya dönünce [Amelie](film:amelie-2001) (2001) filmini Guillaume Laurant'la yazdı ve tek başına yönetti. Film en büyük başarısı oldu. [Dominique Pinon](person:dominique-pinon) bu üç filmin hepsinde oynar.

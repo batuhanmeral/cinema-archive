@@ -1,0 +1,5 @@
+Park Chan-wook was born in Seoul on 23 August 1963 and wrote film criticism before he directed. He has largely disowned his first two features from the 1990s. His third, Joint Security Area (2000), became the highest-grossing film in South Korean history up to then, and he prefers to count it as his debut.
+
+The success gave him freedom to make what became known as his Vengeance trilogy. He co-wrote and directed [Sympathy for Mr. Vengeance](film:sympathy-for-mr-vengeance-2002) (2002), which lost money and divided critics. [Oldboy](film:oldboy-2003) (2003), which he also co-wrote, did well with critics and audiences and made his name outside Korea. Lady Vengeance (2005) closed the trilogy.
+
+In between he wrote and directed a segment of [Three... Extremes](film:three-extremes-2004) (2004), alongside segments by [Fruit Chan](person:fruit-chan) and [Takashi Miike](person:takashi-miike). His later films include The Handmaiden (2016), which won a BAFTA, and Decision to Leave (2022), which won him the directing prize at Cannes.

@@ -1,0 +1,5 @@
+Chang Cheh was born and grew up in Shanghai. He enrolled to study politics in Chongqing but left university to join a troupe working in public education.
+
+In Hong Kong his main base was the Shaw Brothers studio, and with Taiwan he directed more than ninety films, most of them violent kung fu and wuxia sword films. He also wrote screenplays and song lyrics and produced. All three of his films in the archive are in its [Hong Kong Martial Arts and Action Cinema](collection:hong-kong-martial-arts-and-action) collection, and [David Chiang Da-wei](person:david-chiang-da-wei) acts in two of them.
+
+He directed [The New One-Armed Swordsman](film:the-new-one-armed-swordsman-1971) (1971) and, with [Roy Ward Baker](person:roy-ward-baker), [The Legend of the 7 Golden Vampires](film:the-legend-of-the-7-golden-vampires-1974) (1974), made by Shaw Brothers together with the British company Hammer. For [The Five Venoms](film:the-five-venoms-1978) (1978) he asked Ni Kuang for a script built around five new actors. The film was a hit in Hong Kong and Taiwan, and in the West the five became known as the Venom Mob. He died in Hong Kong on 22 June 2002.

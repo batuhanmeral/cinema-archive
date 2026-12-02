@@ -1,0 +1,5 @@
+Ruy Guerra was born on 22 August 1931 in Lourenço Marques, now Maputo, in Mozambique, then a Portuguese colony. He studied at IDHEC in Paris and worked as an assistant on French films before moving to Brazil.
+
+His first three films in the archive belong to its [Cinema Novo](movement:cinema-novo) selection, and he co-wrote each. His first feature, [The Unscrupulous Ones](film:the-unscrupulous-ones-1962) (1962), competed at Berlin. [The Guns](film:the-guns-1964) (1964) won a Silver Bear there and put him at the front of the movement. After the international production Tendres Chasseurs (1969), with Sterling Hayden, he made [Of Gods and the Undead](film:of-gods-and-the-undead-1970) (1970); [Norma Bengell](person:norma-bengell) acts in this film and in his first.
+
+He has also acted, and international audiences know him best as Don Pedro de Ursúa in [Werner Herzog](person:werner-herzog)'s [Aguirre, the Wrath of God](film:aguirre-the-wrath-of-god-1972) (1972), part of the archive's [New German Cinema](movement:new-german-cinema) selection.

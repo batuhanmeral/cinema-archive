@@ -29,11 +29,7 @@ export function FilmHero({ view }: { view: FilmView; locale: Locale }) {
               {view.tags.map((tag) => (
                 <li key={tag.href ?? tag.text} className="mr-4">
                   {tag.href ? (
-                    <Link
-                      href={tag.href}
-                      prefetch={tag.prefetch}
-                      className="border-b border-accent text-accent"
-                    >
+                    <Link href={tag.href} className="border-b border-accent text-accent">
                       {tag.text}
                     </Link>
                   ) : (

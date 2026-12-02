@@ -1,0 +1,5 @@
+John Gilling was born in London on 29 May 1912. As a teenager he left a job with an oil company and tried his luck in Hollywood. Back in England in 1933 he worked on Father O'Flynn and learned editing and assistant direction. He later wrote and produced for television as well as directing films.
+
+He co-wrote [The Gamma People](film:the-gamma-people-1956) (1956) with John W. Gossage and directed it. He wrote and directed [The Flesh and the Fiends](film:the-flesh-and-the-fiends-1960) (1960), in which [Peter Cushing](person:peter-cushing) plays the Edinburgh anatomist Dr. Robert Knox and [Donald Pleasence](person:donald-pleasence) also acts.
+
+Most of his best-known horror films were made for Hammer, starting with The Shadow of the Cat (1961). For the same studio he made the adventure films The Pirates of Blood River and The Scarlet Blade, and in 1966 he directed both The Plague of the Zombies and [The Reptile](film:the-reptile-1966). The Mummy's Shroud followed in 1967. He died in Madrid on 22 November 1984.

@@ -1,0 +1,5 @@
+Herschell Gordon Lewis was born in Pittsburgh on 15 June 1926. After his father died he spent much of his adolescence in Chicago, and he took a master's degree in journalism at Northwestern University. Besides horror he made films about juvenile delinquents, nudie films, a rural comedy and two films for children.
+
+With David F. Friedman he moved from nudie films to [Blood Feast](film:blood-feast-1963) (1963), on which Lewis was director, producer, cinematographer and composer and the voice of a radio announcer. It is usually counted as the first gore film, and it earned him the name Godfather of Gore. He wrote, shot and directed [Two Thousand Maniacs!](film:two-thousand-maniacs-1964) the next year.
+
+By the time of [The Gore Gore Girls](film:the-gore-gore-girls-1972) (1972), which he produced, directed and scored, the gore had turned into self-parody, and the film began his semi-retirement. Thirty years later he made Blood Feast 2: All U Can Eat, and in 2004 he had a cameo in [Chainsaw Sally](film:chainsaw-sally-2004). He died in Pompano Estates on 26 September 2016.

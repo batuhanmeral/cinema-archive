@@ -1,0 +1,5 @@
+William Friedkin 29 Ağustos 1935'te Chicago'da doğdu, 1960'ların başında belgesellerle işe başladı. Gençliğinde Les Diaboliques'i, Psycho'yu ve sonradan yeniden çekeceği [Dehşet Yolcuları](film:the-wages-of-fear-1953)'nı izledi.
+
+İlk uzun metrajları arasında Harold Pinter'ın The Birthday Party'si ile Mart Crowley'nin oyunundan uyarlanan [The Boys in the Band](film:the-boys-in-the-band-1970) (1970) vardı. The French Connection (1971), en iyi film ve onun yönetmenlik ödülü dahil beş Oscar kazandı.
+
+William Peter Blatty'nin romanından uyarlanan, [Ellen Burstyn](person:ellen-burstyn) ve [Linda Blair](person:linda-blair)'in oynadığı [Şeytan](film:the-exorcist-1973) (1973), yönetmenlik dahil on dalda Oscar'a aday oldu ve iki ödül kazandı. Walon Green'le yazdığı, yapımcısı ve yönetmeni olduğu [Dehşetin Bedeli](film:sorcerer-1977) (1977), [Roy Scheider](person:roy-scheider)'lı, 22 milyon dolarlık bir Dehşet Yolcuları yeniden çevrimiydi. Star Wars'tan bir hafta sonra gösterime girdi ve onun gölgesinde kaldı. İki film de arşivin [Yeni Hollywood](movement:new-hollywood) seçkisinde. 7 Ağustos 2023'te Bel Air'de öldü.

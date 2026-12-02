@@ -1,0 +1,5 @@
+Danny Boyle 20 Ekim 1956'da Radcliffe'te doğdu. Senaryosunu John Hodge'un yazdığı, yapımcılığını Andrew Macdonald'ın üstlendiği ilk filmi [Mezarını Derin Kaz](film:shallow-grave-1994) (1994), 1995'te İngiltere'de en çok kazanan İngiliz filmi oldu. Film en iyi İngiliz filmi dalında BAFTA aldı ve arşivin [Kara komedi](collection:black-comedy) koleksiyonunda yer alıyor.
+
+Aynı ekip ardından [Trainspotting](film:trainspotting-1996)'i (1996) çekti. [Ewan McGregor](person:ewan-mcgregor) iki filmde de oynadı. The Beach (2000) ve BBC için çektiği iki televizyon filminden sonra [28 Gün Sonra](film:28-days-later-2002)'yı (2002) yönetti. Bu filmde Mezarını Derin Kaz'dan [Christopher Eccleston](person:christopher-eccleston) yine kadrodaydı. Arşiv bu filmi [Siberpunk ve Distopya](collection:cyberpunk-and-dystopia) koleksiyonuna alıyor.
+
+2008'de çektiği Slumdog Millionaire ile BAFTA'nın, Altın Küre'nin ve Oscar'ın yönetmenlik ödüllerini kazandı. Sonraki filmleri arasında Steve Jobs (2015) ve T2 Trainspotting (2017) var.

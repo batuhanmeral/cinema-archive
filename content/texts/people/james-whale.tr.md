@@ -1,0 +1,5 @@
+James Whale 22 Temmuz 1889'da Worcestershire'ın Dudley kasabasında kalabalık bir ailede doğdu. Sanat eğitimi aldı, Birinci Dünya Savaşı'nda İngiliz Ordusu'nda subay olarak görev yaptı. Sinema kariyerinin büyük kısmını Hollywood'da geçirmeden önce tiyatroda oyuncu ve yönetmen olarak çalıştı.
+
+Universal'da [Frankenstein](film:frankenstein-1931) (1931) projesini, stüdyonun diğer projeleri ilgisini çekmediği ve savaş filmi dışında bir şey yapmak istediği için seçti. Stüdyo, Mary Shelley'nin romanının Peggy Webling tarafından yapılan sahne uyarlamasının haklarına sahipti. Whale, Henry Frankenstein rolüne [Colin Clive](person:colin-clive)'ı seçti. Film hemen büyük ilgi gördü.
+
+[Boris Karloff](person:boris-karloff) arşivdeki üç filminin üçünde de oynar: Frankenstein, [Eski Karanlık Ev](film:the-old-dark-house-1932) (1932) ve [Frankenstein'ın Gelini](film:bride-of-frankenstein-1935) (1935). İki Frankenstein filmi arşivin [Klasik Hollywood](collection:classic-hollywood) koleksiyonunda. Whale ayrıca The Invisible Man'i (1933) ve müzikal Show Boat'u (1936) çekti. 29 Mayıs 1957'de Hollywood'da öldü.

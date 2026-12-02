@@ -1,0 +1,185 @@
+{
+  "tmdbId": 30903,
+  "slug": "the-strange-vice-of-mrs-wardh-1971",
+  "year": 1971,
+  "runtime": 96,
+  "originalTitle": "Lo strano vizio della Signora Wardh",
+  "title": {
+    "en": "The Strange Vice of Mrs. Wardh",
+    "tr": "Yılan Ruhlu Kadın"
+  },
+  "overview": {
+    "en": "When socialite and heiress Julie Wardh begins receiving blackmail letters attributed to a mysterious serial killer, she suspects her cruel and sadistic former lover Jean is behind them. With her husband Neil frequently out of town, she falls into the arms of her friend's cousin George, and as the unknown assassin begins to make his move, she fears that one of the three men in her life may be the killer.",
+    "tr": "Julie, yeni evlendiği borsacı kocası Neil'le birlikte daha önce yaşamış olduğu Viyana'ya döner. Viyana o sırada manyak bir katilin kadınları hedef alıp öldürmesiyle çalkalanmaktadır. Julie, çok geçmeden, kendisinin kente dönüşünü sabırsızlıkla bekleyen sadist ruhlu sevgilisi Jean'ı karşısında bulur. Ne var ki, bir zamanlar Julie'nin ruhunun karanlık yanınına hitap etmiş olan Jean, onun peşindeki tek erkek değildir. Julie'nin yakın arkadaşının kuzeni olan çapkın George'un da gözü Julie'dedir. Aldığı bir tehdit telefonu sonrasında hayatının tehlikede olduğunu fark eden Julie, ilgisiz kocasına ve Jean'a karşı George'a sığınır. Yine de bu, genç kadının bir zulüm girdabına yuvarlanmak üzere olduğu gerçeğini değiştirmeyecektir."
+  },
+  "poster": {
+    "tr": "/6UvVeGdC1DFc97e8U2Jis121bjq.jpg",
+    "en": "/iZUdOCdaka8k1v43EFjN9QTbp2y.jpg"
+  },
+  "backdrops": [
+    "/qrVhrvFjIFNDpzd4FrskdfReuXQ.jpg",
+    "/h6jNheRQAdwnJ2i3w6qQMYu3Lh2.jpg",
+    "/417q2l31GkarJrmvAlHldZCYCpj.jpg",
+    "/8kd87C82qegblaGBOuHpLwOamp7.jpg",
+    "/ovjuyiShsoriFOMJeDlUmZdGQVB.jpg",
+    "/ec3jW9pKFFss1InGWSSpSHZoE9K.jpg",
+    "/y0sd4on1jyrJ9QBB4imQuyaRYPT.jpg",
+    "/p2EFTBF3ZS2RnPXvR3iRFz4YtEU.jpg",
+    "/rHL4tgATo4KnjpjuIKgRFNtJzM0.jpg",
+    "/4wW9fSjSkUpVK131u7PB4KtX5If.jpg"
+  ],
+  "trailerKey": "rvw6lEIn1nA",
+  "genreIds": [
+    27,
+    9648,
+    80
+  ],
+  "keywordIds": [
+    4320,
+    10714,
+    13112
+  ],
+  "countries": [
+    "IT",
+    "ES"
+  ],
+  "languages": [
+    "it",
+    "es"
+  ],
+  "studios": [
+    "Copercines",
+    "Devon Film",
+    "Copercines, Cooperativa Cinematográfica"
+  ],
+  "crew": [
+    {
+      "personId": 557350,
+      "job": "composer"
+    },
+    {
+      "personId": 557349,
+      "job": "producer"
+    },
+    {
+      "personId": 557348,
+      "job": "writer"
+    },
+    {
+      "personId": 21230,
+      "job": "producer"
+    },
+    {
+      "personId": 50818,
+      "job": "writer"
+    },
+    {
+      "personId": 80942,
+      "job": "writer"
+    },
+    {
+      "personId": 21227,
+      "job": "director"
+    },
+    {
+      "personId": 53947,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 80944,
+      "job": "cinematographer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 44434,
+      "character": "Julie Wardh",
+      "order": 0
+    },
+    {
+      "personId": 80875,
+      "character": "George Corro",
+      "order": 1
+    },
+    {
+      "personId": 44961,
+      "character": "Jean",
+      "order": 2
+    },
+    {
+      "personId": 7700,
+      "character": "Carol Brandt",
+      "order": 3
+    },
+    {
+      "personId": 107284,
+      "character": "Dr. Arbe",
+      "order": 4
+    },
+    {
+      "personId": 24689,
+      "character": "Commissioner",
+      "order": 5
+    },
+    {
+      "personId": 24494,
+      "character": "Neil Wardh",
+      "order": 6
+    },
+    {
+      "personId": 33819,
+      "character": "The Killer",
+      "order": 7
+    },
+    {
+      "personId": 1650599,
+      "character": "Inspector",
+      "order": 8
+    },
+    {
+      "personId": 1755114,
+      "character": "Victim Who Escapes from the Killer",
+      "order": 9
+    },
+    {
+      "personId": 228496,
+      "character": "Spanish Doctor",
+      "order": 10
+    },
+    {
+      "personId": 225198,
+      "character": "Party Guest",
+      "order": 11
+    },
+    {
+      "personId": 1755125,
+      "character": "Victim in the Shower",
+      "order": 12
+    },
+    {
+      "personId": 3491581,
+      "character": "Room Maid",
+      "order": 13
+    },
+    {
+      "personId": 239655,
+      "character": "Neighbor (uncredited)",
+      "order": 14
+    },
+    {
+      "personId": 1722935,
+      "character": "Police Photographer (uncredited)",
+      "order": 15
+    },
+    {
+      "personId": 1755131,
+      "character": "Party Guest (uncredited)",
+      "order": 16
+    }
+  ],
+  "awards": {},
+  "voteCount": 186,
+  "sources": [
+    "collection:giallo"
+  ]
+}

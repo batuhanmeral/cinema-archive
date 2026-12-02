@@ -1,0 +1,5 @@
+Marcel Carné was born in Paris on 18 August 1906, the son of a cabinet maker; his mother died when he was five. He wrote for Cinémagazine and Cinémonde, edited the weekly Hebdo-Films and worked as a camera assistant to [Jacques Feyder](person:jacques-feyder). In 1929 he made a short about a Sunday in Nogent. When Feyder left for England, he helped Carné take over Jenny (1936), the start of a partnership with the writer Jacques Prévert that lasted more than a dozen years.
+
+All four of his films in the archive belong to its [French Poetic Realism](movement:french-poetic-realism) selection. In 1938 he made [Hôtel du Nord](film:hotel-du-nord-1938) and [Port of Shadows](film:port-of-shadows-1938), followed by [Daybreak](film:daybreak-1939) (1939); [Jean Gabin](person:jean-gabin) has the lead in the second and third.
+
+[Children of Paradise](film:children-of-paradise-1945) (1945) was made in difficult wartime conditions and released after the Liberation. [Arletty](person:arletty) acts in it as well as in Hôtel du Nord and Daybreak. Carné made his last film in 1976 and died in Clamart on 31 October 1996.

@@ -1,0 +1,5 @@
+Masahiro Shinoda 9 Mart 1931'de Gifu'da doğdu. Waseda Üniversitesi'nde tiyatro okudu ve Hakone uzun mesafe bayrak yarışında koştu. Shochiku onu 1953'te yönetmen yardımcısı olarak işe aldı. Çalıştığı setler arasında [Yasujirō Ozu](person:yasujiro-ozu)'nunkiler de vardı.
+
+1960-1965 arasında Shochiku için film yönetti, 1966'dan itibaren bağımsız çalıştı. Filmleri Japon edebiyatından ve tiyatrosundan beslenir. Toplumun kıyısında yaşayan, çoğu suça ya da intihara sürüklenen insanlarla doludur. Arşivdeki üç filmi de [Japon Yeni Dalgası](movement:japanese-new-wave) seçkisinde.
+
+1964'te [Pale Flower](film:pale-flower-1964) filmini ortak yazıp yönetti. Aynı yıl [Tetsuro Tamba](person:tetsuro-tamba)'lı [Assassination](film:assassination-1964) filmini yönetti. Bu film arşivin [Samuray ve Jidaigeki Filmleri](collection:samurai-and-jidaigeki) koleksiyonunda da yer alıyor. Bağımsız dönemde senaryosunu besteci Toru Takemitsu ve Taeko Tomioka'yla yazdığı [Double Suicide](film:double-suicide-1969) (1969) filminin yapımcısı ve yönetmeni oldu. 25 Mart 2025'te Gifu'da öldü.

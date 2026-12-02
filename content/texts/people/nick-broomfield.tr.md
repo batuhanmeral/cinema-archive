@@ -1,0 +1,5 @@
+Nick Broomfield 30 Ocak 1948'de Londra'da doğdu. Genellikle çok küçük bir ekiple çalışır, sesi kendisi kaydeder ve çoğu zaman elinde mikrofon direğiyle kadraja girer. Belgeselleri eğlence dünyasından apartheid'ın sonu çevresindeki Güney Afrika siyasetine uzanır. 2000'lerde profesyonel olmayan oyuncularla senaryolu filmler çekmeye başladı.
+
+İki rapçiyi konu alan ve kendisinin de göründüğü belgesel [Biggie & Tupac](film:biggie-tupac-2002) (2002) filminin yapımcısı ve yönetmeni oldu.
+
+Channel 4 için yazıp yönettiği ve yapımcılığını üstlendiği dram [Ghosts](film:ghosts-2006) (2006), 23 Çinli midye toplayıcısının gelgitte mahsur kalıp boğulduğu 2004 Morecambe Bay faciasına dayanır. Film bir ödül aldı ve kurbanların ailelerine yaklaşık 500 bin sterlin toplanmasına yardım etti. Yine yazıp yapımcılığını üstlendiği [Battle for Haditha](film:battle-for-haditha-2007) (2007) filminde profesyonel oyuncuların yanında eski deniz piyadeleri ve Iraklı mültecilerle çalıştı. Film iki uluslararası ödül kazandı.

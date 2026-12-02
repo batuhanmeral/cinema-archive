@@ -1,0 +1,5 @@
+Robert Hamer 31 Mart 1911'de Kidderminster'da doğdu. Burs kazanarak Cambridge'deki Corpus Christi College'a girdi, iktisat okudu ve 1933'te mezun oldu. Ealing'de meslektaşlarının yerine geçerek yönetmenlik deneyimi kazandı, yönetmenliğin yanında senaryo da yazdı.
+
+Diğer bölümlerini [Charles Crichton](person:charles-crichton), [Basil Dearden](person:basil-dearden) ve [Alberto Cavalcanti](person:alberto-cavalcanti)'nin yönettiği [Ölüm Gecesi](film:dead-of-night-1945) (1945) filmindeki perili ayna bölümünü o yönetti. [Googie Withers](person:googie-withers) bu filmde oynar, Hamer'ın sonraki iki filminde, Pink String and Sealing Wax (1946) ile senaryosunu ortak yazdığı [It Always Rains on Sunday](film:it-always-rains-on-sunday-1947) (1947) filminde de başroldedir.
+
+Kara komedi [Yumuşak Kalpler](film:kind-hearts-and-coronets-1949) (1949) filmini John Dighton'la yazıp yönetti. Filmde [Dennis Price](person:dennis-price) ve [Alec Guinness](person:alec-guinness) oynar. En çok Ealing'de kendi adıyla çektiği bu üç filmle hatırlanır. 4 Aralık 1963'te Londra'da öldü.

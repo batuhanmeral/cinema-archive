@@ -1,0 +1,186 @@
+{
+  "tmdbId": 30689,
+  "slug": "four-flies-on-grey-velvet-1971",
+  "year": 1971,
+  "runtime": 104,
+  "originalTitle": "4 mosche di velluto grigio",
+  "title": {
+    "en": "Four Flies on Grey Velvet",
+    "tr": "4 mosche di velluto grigio"
+  },
+  "overview": {
+    "en": "Roberto, a drummer in a rock band, keeps receiving weird phone calls and being followed by a mysterious man. One night he manages to catch up with his persecutor and tries to get him to talk but in the ensuing struggle he accidentally stabs him. He runs away, but he understands his troubles have just begun when the following day he receives an envelope with photos of him killing the man. Someone is killing all his friends and trying to frame him for the murders.",
+    "tr": null
+  },
+  "poster": {
+    "tr": "/dLwvOsuZ2pklMZQOGMWe6O2i7Gw.jpg",
+    "en": "/hEFlF2M4nJ9OszjZaJ2oaRt9lr0.jpg"
+  },
+  "backdrops": [
+    "/jVcHJSP3rYv03WgrglsREJtQjJj.jpg",
+    "/76ZeLcsivMqAUuWO4tGXuOjUFVh.jpg",
+    "/oAcOzQxU3jOXSKfuGFfMeO0IjmN.jpg",
+    "/jRV1q8fYsJZjR2bzVKTdiU1ozjB.jpg",
+    "/eALgvXhbCKOalxrfrUs7zBDeUhT.jpg",
+    "/qO0PI9SJSRk6XgURaqdyAan5s4o.jpg",
+    "/wh9cDsxaqN3tTeLKIyG0FAgetQe.jpg",
+    "/dz6W0oHwYmsD1ECxy4UoGC3nrvX.jpg",
+    "/pl9wrSGjfPvlaZ1JfhMN5nmy4Cz.jpg",
+    "/4um2rltWEUPG1WcnN9n8KzdQ7zF.jpg"
+  ],
+  "trailerKey": "mS6GKT4DPek",
+  "genreIds": [
+    27,
+    9648,
+    53
+  ],
+  "keywordIds": [
+    1003,
+    1936,
+    2147,
+    11181,
+    10180,
+    10714,
+    12570
+  ],
+  "countries": [
+    "FR",
+    "IT"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "Universal Productions France",
+    "Seda Spettacoli"
+  ],
+  "crew": [
+    {
+      "personId": 4955,
+      "job": "writer"
+    },
+    {
+      "personId": 4955,
+      "job": "director"
+    },
+    {
+      "personId": 66641,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 70886,
+      "job": "producer"
+    },
+    {
+      "personId": 1259,
+      "job": "composer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 131814,
+      "character": "Roberto Tobias",
+      "order": 0
+    },
+    {
+      "personId": 36938,
+      "character": "Nina Tobias",
+      "order": 1
+    },
+    {
+      "personId": 20795,
+      "character": "Gianni Arrosio",
+      "order": 2
+    },
+    {
+      "personId": 45984,
+      "character": "Pathologist",
+      "order": 3
+    },
+    {
+      "personId": 1072166,
+      "character": "Carlo Marosi",
+      "order": 4
+    },
+    {
+      "personId": 235253,
+      "character": "Amelia, the Maid",
+      "order": 5
+    },
+    {
+      "personId": 103115,
+      "character": "The Professor",
+      "order": 6
+    },
+    {
+      "personId": 1052768,
+      "character": "Mirko",
+      "order": 7
+    },
+    {
+      "personId": 234392,
+      "character": "Porter",
+      "order": 8
+    },
+    {
+      "personId": 24606,
+      "character": "Andrea",
+      "order": 9
+    },
+    {
+      "personId": 146999,
+      "character": "Maria",
+      "order": 10
+    },
+    {
+      "personId": 19073,
+      "character": "Dalia",
+      "order": 11
+    },
+    {
+      "personId": 18841,
+      "character": "Diomede / Godfrey",
+      "order": 12
+    },
+    {
+      "personId": 1008489,
+      "character": "Coffin Salesman",
+      "order": 13
+    },
+    {
+      "personId": 556759,
+      "character": "Rambaldi, the Neighbor",
+      "order": 14
+    },
+    {
+      "personId": 1139937,
+      "character": "Postman",
+      "order": 15
+    },
+    {
+      "personId": 39432,
+      "character": "Police Commissioner Pini",
+      "order": 16
+    },
+    {
+      "personId": 2549490,
+      "character": "Musician",
+      "order": 17
+    },
+    {
+      "personId": 98774,
+      "character": "Music Studio Manager",
+      "order": 18
+    },
+    {
+      "personId": 539963,
+      "character": "Bearded guy with girlfriend",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 446,
+  "sources": [
+    "collection:giallo"
+  ]
+}

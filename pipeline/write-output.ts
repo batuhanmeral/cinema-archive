@@ -10,6 +10,7 @@ import {
   movementsFileSchema,
   peopleFileSchema,
   type Person,
+  personPagesFileSchema,
 } from '../src/data/schemas'
 import { importReportSchema, keywordStatSchema, type LockFile, lockFileSchema } from './schemas'
 import { parseOrThrow } from './lib/validate'
@@ -31,6 +32,7 @@ function buildParts(output: ImportOutput): Part[] {
   const parts: Part[] = [
     ...filmParts,
     { path: 'people.json', data: output.people },
+    { path: 'person-pages.json', data: output.personPages },
     { path: 'genres.json', data: output.genres },
     { path: 'movements.json', data: output.movements },
     { path: 'collections.json', data: output.collections },
@@ -39,6 +41,7 @@ function buildParts(output: ImportOutput): Part[] {
     { path: 'reports/keywords.json', data: output.keywords },
   ]
   parseOrThrow(peopleFileSchema, 'people.json', output.people)
+  parseOrThrow(personPagesFileSchema, 'person-pages.json', output.personPages)
   parseOrThrow(genresFileSchema, 'genres.json', output.genres)
   parseOrThrow(movementsFileSchema, 'movements.json', output.movements)
   parseOrThrow(collectionsFileSchema, 'collections.json', output.collections)

@@ -1,0 +1,3 @@
+Tulsi Ramsay was born in Karachi in 1944. The son of F. U. Ramsay, he was one of seven brothers who worked in Indian cinema. He ran his own production company in the Andheri district of Mumbai and directed horror films through the 1980s and 1990s.
+
+His directing credits include [Do Gaz Zameen Ke Neeche](film:do-gaz-zameen-ke-neeche-1972) in 1972, followed by [Purana Mandir](film:purana-mandir-1984) in 1984 and [Veerana](film:veerana-1988) in 1988. He also made horror for television, directing The Zee Horror Show in 1993. Other films he directed include Hotel, Tahkhana and Bandh Darwaza. Ramsay died in Mumbai in 2018.

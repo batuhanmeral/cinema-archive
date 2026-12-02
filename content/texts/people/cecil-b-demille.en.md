@@ -1,0 +1,5 @@
+Cecil B. DeMille was born in Ashfield, Massachusetts, on 12 August 1881. He grew up in New York City and went on the stage as an actor in 1900. His brother William was making a name as a playwright and sometimes asked him to collaborate.
+
+Between 1914 and 1958 he made seventy features, silent and sound, ranging from social comedies to westerns and historical pageants. [The Affairs of Anatol](film:the-affairs-of-anatol-1921) (1921) is in the archive's [Silent Cinema Masterpieces](collection:silent-cinema-masterpieces) collection. He produced and directed the sound film [The Sign of the Cross](film:the-sign-of-the-cross-1932) (1932).
+
+He played himself in [Billy Wilder](person:billy-wilder)'s [Sunset Boulevard](film:sunset-boulevard-1950) (1950) and made an uncredited appearance in [Son of Paleface](film:son-of-paleface-1952) (1952). His last film, [The Ten Commandments](film:the-ten-commandments-1956) (1956), remade his own 1923 biblical epic; it was nominated for best picture and won one Oscar. [John Carradine](person:john-carradine) acts in both The Sign of the Cross and The Ten Commandments. He died in Hollywood on 21 January 1959.

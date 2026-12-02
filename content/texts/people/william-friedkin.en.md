@@ -1,0 +1,5 @@
+William Friedkin was born in Chicago on 29 August 1935 and began by making documentaries in the early 1960s. As a young man he saw Les Diaboliques, Psycho and [The Wages of Fear](film:the-wages-of-fear-1953), which he would later remake.
+
+His early features included an adaptation of Harold Pinter's The Birthday Party and [The Boys in the Band](film:the-boys-in-the-band-1970) (1970), from Mart Crowley's play. The French Connection (1971) won five Oscars, among them best picture and his own for directing.
+
+[The Exorcist](film:the-exorcist-1973) (1973), from William Peter Blatty's novel, with [Ellen Burstyn](person:ellen-burstyn) and [Linda Blair](person:linda-blair), received ten Oscar nominations, including one for his directing, and won two. He co-wrote with Walon Green, produced and directed [Sorcerer](film:sorcerer-1977) (1977), a $22 million remake of The Wages of Fear with [Roy Scheider](person:roy-scheider), which opened a week after Star Wars and was overshadowed by it. Both films are in the archive's [New Hollywood](movement:new-hollywood) selection. He died in Bel Air on 7 August 2023.

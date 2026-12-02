@@ -1,0 +1,3 @@
+Keith Fulton 17 Ekim 1965'te Boston'da doğdu. Arşivdeki üç filmini de [Louis Pepe](person:louis-pepe)'yle birlikte yaptı. İlk ikisi [Terry Gilliam](person:terry-gilliam)'ın çalışmaları üzerinedir.
+
+Gilliam'ın Twelve Monkeys filminin çekimini anlatan belgesel [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996) (1996) filmini birlikte yönettiler. Fulton filmin yazarı, yapımcısı, görüntü yönetmeni ve anlatıcısıdır. [Johnny Depp](person:johnny-depp) ve [Jeff Bridges](person:jeff-bridges)'in de göründüğü [Lost in La Mancha](film:lost-in-la-mancha-2002) (2002) filmini birlikte yazıp yönettiler. Dört yıl sonra İngiliz filmi [Brothers of the Head](film:brothers-of-the-head-2006) (2006) geldi.

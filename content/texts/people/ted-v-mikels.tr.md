@@ -1,0 +1,5 @@
+Ted V. Mikels 29 Nisan 1929'da Saint Paul'de Theodore Vincent Mikacevich adıyla doğdu. Girl in Gold Boots ve The Doll Squad gibi bağımsız korku ve istismar filmlerinin yapımcısı ve yönetmeniydi. 1960'larda ve 1970'lerde Geneni Records'u da işletti. Şirket çoğunlukla filmlerini tanıtan radyo spotları, ayrıca Vic Lance ve Little Leon Payne gibi sanatçıların plaklarını çıkardı.
+
+[The Astro-Zombies](film:the-astro-zombies-1968) (1968) filminin senaryosunu Wayne Rogers'la yazdı, yapımcısı ve yönetmeni oldu, bir gece kulübü sahnesinde davulcuyu oynadı. Filmde [John Carradine](person:john-carradine) ve [Wendell Corey](person:wendell-corey) de var. [Vahşet Evi](film:the-corpse-grinders-1971) (1971) filminin yapımcısı ve yönetmeni oldu.
+
+[Blood Orgy of the She-Devils](film:blood-orgy-of-the-she-devils-1973) (1973) filmini yazdı, yönetti ve yapımcılığını üstlendi. Alpha daha sonra Vahşet Evi'ni ve Blood Orgy of the She-Devils'ı dört başka filmiyle birlikte altı DVD'lik bir sette yayımladı. 16 Ekim 2016'da Las Vegas'ta öldü.

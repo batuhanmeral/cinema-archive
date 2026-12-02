@@ -1,0 +1,5 @@
+Nathan Juran was born in Gura Humorului on 1 September 1907, and his family moved to Minneapolis in 1912. He trained as an architect in Minnesota and at MIT and spent a summer studying in Paris. His brother was the management writer Joseph M. Juran.
+
+He first worked in film as an art director. With Richard Day and Thomas Little he won the 1942 Oscar for the sets of How Green Was My Valley, and The Razor's Edge brought him another nomination in 1946. In the 1950s he turned to directing science fiction and fantasy.
+
+Rather than continue with bigger features, he took two jobs, in his words, "for the money": [The Brain from Planet Arous](film:the-brain-from-planet-arous-1957) (1957) and [Attack of the 50 Foot Woman](film:attack-of-the-50-foot-woman-1958) (1958), both now in the archive's [1950s B-Movie Science Fiction](collection:1950s-b-movie-science-fiction) collection. The producer Charles Schneer then hired him to work with the effects artist Ray Harryhausen on [The 7th Voyage of Sinbad](film:the-7th-voyage-of-sinbad-1958) (1958). He died in Palos Verdes Peninsula on 23 October 2002.

@@ -1,0 +1,5 @@
+Richard Linklater 30 Temmuz 1960'ta Houston'da doğdu. İlk uzun metrajı It's Impossible to Learn to Plow by Reading Books'u Super 8 ile çekti. Çekimi bir yıl, kurgusu bir yıl daha sürdü. Filmleri sık sık banliyö hayatına ve zamanın geçişine döner.
+
+[Uyuşuk](film:slacker-1990) (1990) filmini 23 bin dolara çekti. Filmi yazdı, yönetti, yapımcılığını üstlendi ve kendisi de oynadı. Film sonradan ABD Ulusal Film Arşivi'ne alındı. Yine yazıp yapımcılığını üstlendiği [Genç ve Heyecanlı](film:dazed-and-confused-1993) (1993), Huntsville Lisesi'ndeki yıllarından yola çıkar. Filmde [Matthew McConaughey](person:matthew-mcconaughey) de oynar.
+
+Before üçlemesi tek bir aşk hikâyesini 1995'ten 2013'e kadar izledi. Waking Life'ta (2001) ve [Keanu Reeves](person:keanu-reeves) ile [Robert Downey Jr.](person:robert-downey-jr)'lı [Karanlığı Taramak](film:a-scanner-darkly-2006) (2006) filminde rotoskop animasyon kullandı. Yazıp yönettiği bu film arşivin [Kült Animasyonlar](collection:cult-animation) koleksiyonunda. [Rory Cochrane](person:rory-cochrane) bu filmde ve Genç ve Heyecanlı'da oynar.

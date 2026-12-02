@@ -1,0 +1,5 @@
+Marco Ferreri was born in Milan on 11 May 1928. He began his career in Spain, where he directed three films in the 1950s, and then made twenty-four films in Italy. Eight of his films competed at Cannes, and in 1991 he won the Golden Bear in Berlin.
+
+He co-wrote and directed [Dillinger Is Dead](film:dillinger-is-dead-1969) (1969) with [Michel Piccoli](person:michel-piccoli) in the lead. The same year he acted for [Pier Paolo Pasolini](person:pier-paolo-pasolini) in [Pigsty](film:pigsty-1969), alongside [Ugo Tognazzi](person:ugo-tognazzi).
+
+His best-known film, [La Grande Bouffe](film:la-grande-bouffe-1973) (1973), which he co-wrote, brought Piccoli and Tognazzi together with [Marcello Mastroianni](person:marcello-mastroianni) and Philippe Noiret. He adapted Charles Bukowski for [Tales of Ordinary Madness](film:tales-of-ordinary-madness-1981) (1981), with [Ben Gazzara](person:ben-gazzara). Three of his films are on the list of 100 films chosen for preservation as part of Italy's film heritage. He died of a heart attack in Paris on 9 May 1997.

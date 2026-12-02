@@ -132,6 +132,26 @@ export const movementListSchema = z.object({
 export type MovementList = z.infer<typeof movementListSchema>
 export const movementListsFileSchema = z.array(movementListSchema)
 
+export const collectionListSchema = z.object({
+  collection: slugSchema,
+  source: z.literal('owner'),
+  films: z
+    .array(
+      listFilmSchema.extend({
+        directors: z.array(z.string()).default([]),
+        tmdbId: idSchema.optional(),
+      }),
+    )
+    .min(1),
+})
+export type CollectionList = z.infer<typeof collectionListSchema>
+export const collectionListsFileSchema = z
+  .array(collectionListSchema)
+  .refine(
+    (lists) => new Set(lists.map((list) => list.collection)).size === lists.length,
+    'collections must be unique',
+  )
+
 export const collectionRuleSchema = z
   .object({
     wikidataGenres: z

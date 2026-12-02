@@ -1,0 +1,5 @@
+Carl Theodor Dreyer was born in Copenhagen on 3 February 1889. He wrote and directed films that return again and again to social intolerance and to death, and they often move at a slow pace.
+
+He made [The Passion of Joan of Arc](film:the-passion-of-joan-of-arc-1928) (1928) in France from a script he wrote with Joseph Delteil. Much of its drama is carried by close shots of faces, above all that of Maria Falconetti as Joan; it is in the archive's [Silent Cinema Masterpieces](collection:silent-cinema-masterpieces) collection. With the Danish film industry in financial trouble, he made [Vampyr](film:vampyr-1932) (1932) with private money from Baron Nicolas de Gunzburg, who also played its lead. The archive includes Vampyr in its [German Expressionism](movement:german-expressionism) selection, and [Rudolph Maté](person:rudolph-mate) shot both films.
+
+He made two documentaries in the years before his next feature, [Ordet](film:ordet-1955) (1955), which he adapted from Kaj Munk's play and produced. It won at Venice. He died in Copenhagen on 20 March 1968.

@@ -1,0 +1,5 @@
+Joseph L. Mankiewicz 11 Şubat 1909'da Wilkes-Barre'da doğdu. 1928'de Columbia Üniversitesi'nden mezun olunca Avrupa'ya gitti. Orada sessiz filmlerin Almanca ara yazılarını İngilizceye çevirdi ve Chicago Tribune'e haber gönderdi.
+
+Yönetmen olarak dış ses anlatımını ve geriye dönüşleri severdi. [Gene Tierney](person:gene-tierney)'yi [Hayalet ve Bayan Muir](film:the-ghost-and-mrs-muir-1947) (1947) filminde yönetti. 1950 ve 1951'de art arda iki yıl hem senaryo hem yönetmenlik Oscar'ını kazandı: önce A Letter to Three Wives, sonra [Perde Açılıyor](film:all-about-eve-1950) (1950) ile.
+
+Perde Açılıyor'u Mary Orr'un "The Wisdom of Eve" öyküsünden uyarladı. Filmin bir kısmını, bir Broadway tiyatrosu yerine kullanılan San Francisco'daki Curran Theatre'da çekti. Film rekor sayıda, on dört dalda aday gösterildi ve en iyi film ödülünü aldı. [George Sanders](person:george-sanders) bu filmde ve Hayalet ve Bayan Muir'de oynar. Daha sonra [Elizabeth Taylor](person:elizabeth-taylor) ve [Katharine Hepburn](person:katharine-hepburn)'u [Suddenly, Last Summer](film:suddenly-last-summer-1959) (1959) filminde yönetti. 5 Şubat 1993'te Bedford'da öldü.

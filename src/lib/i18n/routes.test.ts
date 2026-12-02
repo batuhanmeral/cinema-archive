@@ -3,6 +3,7 @@ import {
   archiveHref,
   collectionHref,
   collectionsHref,
+  directorsHref,
   filmHref,
   homeHref,
   movementHref,
@@ -27,6 +28,13 @@ describe('switchLocalePath', () => {
   it('maps the home pages', () => {
     expect(switchLocalePath('/', 'en')).toBe('/en')
     expect(switchLocalePath('/en', 'tr')).toBe('/')
+  })
+})
+
+describe('directorsHref', () => {
+  it('builds the directors list link per locale', () => {
+    expect(directorsHref('tr')).toBe('/directors')
+    expect(directorsHref('en')).toBe('/en/directors')
   })
 })
 

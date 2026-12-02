@@ -1,0 +1,5 @@
+Miloš Forman 18 Şubat 1932'de, annesinin bir yazlık otel işlettiği Čáslav'da doğdu. Alman işgali sırasında anne ve babasını kaybetti. Babası Rudolf, direniş için yasak kitaplar dağıttığı gerekçesiyle tutuklanmıştı.
+
+Arşivdeki üç Çek filmi [Çekoslovak Yeni Dalgası](movement:czechoslovak-new-wave) seçkisinde ve hepsinde [Jan Vostrčil](person:jan-vostrcil) oynar. [Černý Petr](film:black-peter-1964) (1964) filminin senaryosunu Jaroslav Papoušek'le yazdı. Ardından yazıp yönettiği [Bir Sarışının Aşkları](film:loves-of-a-blonde-1965) (1965), Venedik'te ve Locarno'da ödül aldı. Papoušek ve [Ivan Passer](person:ivan-passer)'le yazdığı [Koşun İtfaiyeciler](film:the-firemen-s-ball-1967) (1967), hem eleştirmenlerce hem yetkililerce komünizm hicvi olarak okundu ve 1968'deki Varşova Paktı işgalinden sonra yasaklandı.
+
+Forman aynı yıl ABD'ye gitti. [Jack Nicholson](person:jack-nicholson)'lı [Guguk Kuşu](film:one-flew-over-the-cuckoo-s-nest-1975) (1975) beş Oscar kazandı. Bunlardan biri Forman'ın ilk yönetmenlik Oscar'ıydı, ikincisi Amadeus (1984) ile geldi. 13 Nisan 2018'de Danbury'de öldü.

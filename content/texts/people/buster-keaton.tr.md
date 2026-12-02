@@ -1,0 +1,5 @@
+Buster Keaton 4 Ekim 1895'te Piqua'da doğdu. Çocukken ailesinin turneye çıkan vodvil gösterisinde sahneye çıktı. Bütün bedeniyle güldürürken yüzünü hiç kıpırdatmazdı. Seyirciler bu ifadeye Taş Surat adını verdi.
+
+1920'lerin başında [Edward F. Cline](person:edward-f-cline)'la iki makaralık komediler çekti. Senaryosunu Keaton'ın yazdığı [The Play House](film:the-play-house-1921) (1921) filmini birlikte yönettiler. Keaton bu filmde orkestrayı, şarkıcıları, dansçıları, seyircileri ve bir sahne işçisini tek başına oynar. Arşivdeki üç sessiz filmi de [Sessiz Sinema Başyapıtları](collection:silent-cinema-masterpieces) koleksiyonunda.
+
+Yapımcısı ve yönetmeni olduğu uzun metraj [Genç Sherlock](film:sherlock-jr-1924)'ta (1924), uyuyakalıp perdedeki filmin içine yürüyen bir sinema makinistini oynadı. Film bugün ABD Ulusal Film Arşivi'nde. [College](film:college-1927) (1927) filminde yönetmen olarak James W. Horne'la birlikte anılır. İleriki yıllarda küçük rollere çıktı. [Billy Wilder](person:billy-wilder)'ın [Sunset Bulvarı](film:sunset-boulevard-1950) (1950) filminde kendisini oynadı. 1 Şubat 1966'da Woodland Hills'te öldü.

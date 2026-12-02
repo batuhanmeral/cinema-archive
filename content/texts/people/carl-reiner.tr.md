@@ -1,0 +1,5 @@
+Carl Reiner 20 Mart 1922'de New York'un Bronx semtinde doğdu. On altı yaşında dikiş makinesi tamir ederek para kazanıyordu. Ağabeyi Charles ona ücretsiz bir drama atölyesinden söz etti. Reiner meslek değiştirmesini sonradan bu konuşmaya bağladı.
+
+1950'lerde Sid Caesar'ın televizyon programlarına skeç yazdı ve bu programlarda oynadı. Yazar arkadaşları arasında [Mel Brooks](person:mel-brooks) ve Neil Simon vardı. Brooks'la sonradan bir dizi komedi albümü kaydetti. On bir Emmy ve Mark Twain Ödülü aldı. 1970'te [Where's Poppa?](film:where-s-poppa-1970)'yu yönetti.
+
+[Steve Martin](person:steve-martin)'in ilk filmi The Jerk'ü (1979) yönetti. Ardından Martin'le birlikte yazıp yönettiği [Ölü Adamlar Ekose Giymez](film:dead-men-don-t-wear-plaid-1982) (1982) ve [İki Beyinli Adam](film:the-man-with-two-brains-1983) (1983) geldi. Reiner ilk filmde iki rolde de görünür. [Burt Reynolds](person:burt-reynolds)'ın [The End](film:the-end-1978) (1978) filminde oynadı, [Steven Soderbergh](person:steven-soderbergh)'in [Ocean's Eleven](film:ocean-s-eleven-2001) (2001) filminde Saul Bloom'u canlandırdı. 29 Haziran 2020'de Beverly Hills'te öldü.

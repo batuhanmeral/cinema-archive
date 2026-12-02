@@ -1,0 +1,5 @@
+Nathan Juran 1 Eylül 1907'de Gura Humorului'da doğdu, ailesi 1912'de Minneapolis'e taşındı. Minnesota'da ve MIT'de mimarlık okudu, bir yaz Paris'te eğitim aldı. Kardeşi yönetim yazarı Joseph M. Juran'dı.
+
+Sinemada önce sanat yönetmeni olarak çalıştı. Richard Day ve Thomas Little'la birlikte How Green Was My Valley'nin dekorlarıyla 1942 Oscar'ını kazandı. The Razor's Edge ona 1946'da bir adaylık daha getirdi. 1950'lerde bilimkurgu ve fantastik filmler yönetmeye başladı.
+
+Büyük bütçeli filmlerle devam etmek yerine, kendi deyişiyle "para için" iki iş aldı: [The Brain from Planet Arous](film:the-brain-from-planet-arous-1957) (1957) ve [Attack of the 50 Foot Woman](film:attack-of-the-50-foot-woman-1958) (1958). İkisi de arşivin [50'lerin "B-Tipi" Bilimkurguları](collection:1950s-b-movie-science-fiction) koleksiyonunda. Ardından yapımcı Charles Schneer onu efekt ustası Ray Harryhausen'la [Sinbad'ın 7. Yolculuğu](film:the-7th-voyage-of-sinbad-1958) (1958) için tuttu. 23 Ekim 2002'de Palos Verdes Peninsula'da öldü.

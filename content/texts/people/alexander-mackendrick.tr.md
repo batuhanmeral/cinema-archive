@@ -1,0 +1,5 @@
+Alexander Mackendrick 8 Eylül 1912'de Boston'da, İskoç bir ailenin oğlu olarak doğdu. Babası grip salgınında öldü. Büyükbabası 1919'da onu Glasgow'a götürdü, Mackendrick orada büyüdü ve okula gitti.
+
+Reklamcılıktan kurguya, oradan yönetmenliğe geçti. 1946'da senarist ve yapım tasarımcısı olarak Ealing stüdyolarına girdi. Burada geçirdiği dokuz yılda beş film yönetti. İlki [Bol Bol Viski!](film:whisky-galore-1949) (1949) oldu. The Man in the White Suit (1951) ona senaryo dalında Oscar adaylığı getirdi. Ealing'deki son filmi [Kadın Avcıları](film:the-ladykillers-1955) (1955), arşivin [Gangster ve Soygun Destanları](collection:gangster-and-heist-epics) koleksiyonunda yer alıyor.
+
+Amerika'da çektiği ilk film [Başarının Tatlı Kokusu](film:sweet-smell-of-success-1957) (1957), [Burt Lancaster](person:burt-lancaster)'ın ortağı olduğu Hecht-Hill-Lancaster şirketi için yapıldı ve gişede başarısız oldu. Aynı şirket onu daha sonra The Devil's Disciple'ın çekiminden çıkardı. 1949 ile 1967 arasında dokuz uzun metraj yönettikten sonra California Institute of the Arts'ta ders verdi. 22 Aralık 1993'te Los Angeles'ta öldü.

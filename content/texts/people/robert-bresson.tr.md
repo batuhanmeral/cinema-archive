@@ -1,0 +1,5 @@
+Robert Bresson 25 Eylül 1901'de Bromont-Lamothe'ta doğdu. Sceaux'daki okulu bitirince resme yöneldi. İkinci Dünya Savaşı başlayınca Fransız ordusuna katıldı. Almanlar onu 1940'ta esir aldı ve bir yıldan uzun süre savaş esiri olarak tuttu.
+
+Yalnızca on üç uzun metraj çekti, filmleri arasında para bulmak için bazen yıllarca bekledi. Daha önce hiç oynamamış insanlarla çalıştı, müziği az kullandı, bir olayın bazı kısımlarını çoğu zaman göstermeden bıraktı. Yazıp yönettiği [Bir Taşra Papazının Güncesi](film:diary-of-a-country-priest-1951) (1951), [Ingmar Bergman](person:ingmar-bergman)'ın kendi filmi Winter Light'ı etkileyen filmler arasında saydığı bir yapıttır.
+
+Esirlik deneyimi, bir mahkûmun kaçışını anlatan [Bir İdam Mahkumu Kaçtı](film:a-man-escaped-1956) (1956) filmine yansıdı. [Krzysztof Kieślowski](person:krzysztof-kieslowski) sonradan bu filmi kendisini en çok etkileyen on film arasında saydı. Ardından [Yankesici](film:pickpocket-1959) (1959) geldi. [Werner Herzog](person:werner-herzog) bu filmi övenler arasındaydı. Bresson iki filmin de senaryosunu yazdı. 18 Aralık 1999'da Droue-sur-Drouette'te öldü.

@@ -1,0 +1,5 @@
+Alexander Mackendrick was born in Boston on 8 September 1912 to Scottish parents. His father died in the influenza pandemic, and in 1919 his grandfather took him back to Glasgow, where he grew up and went to school.
+
+He worked in advertising before moving into editing and directing. In 1946 he joined Ealing Studios as a scriptwriter and production designer and stayed for nine years, directing five films there. The first was [Whisky Galore!](film:whisky-galore-1949) (1949). The Man in the White Suit (1951) brought him an Oscar nomination for its screenplay, and the last was [The Ladykillers](film:the-ladykillers-1955) (1955), now in the archive's [Gangster and Heist Epics](collection:gangster-and-heist-epics) collection.
+
+His first American film, [Sweet Smell of Success](film:sweet-smell-of-success-1957) (1957), was made for [Burt Lancaster](person:burt-lancaster)'s company Hecht-Hill-Lancaster and did poorly at the box office. The company later fired him from The Devil's Disciple. He made nine features between 1949 and 1967 and then taught at the California Institute of the Arts. He died in Los Angeles on 22 December 1993.

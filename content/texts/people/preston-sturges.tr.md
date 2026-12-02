@@ -1,0 +1,5 @@
+Preston Sturges 29 Ağustos 1898'de Chicago'da Edmund Preston Biden adıyla doğdu. Tiyatro oyunları yazdı, mucit olarak çalıştı. 1939'da senaristlikle geçimini sağlarken [The Great McGinty](film:the-great-mcginty-1940) senaryosunu, filmi kendisinin yönetmesi şartıyla Paramount'a on dolara sattı. Film ona özgün senaryo dalında verilen ilk Oscar'ı getirdi.
+
+Kendi senaryolarını yönetmekte başarılı olan ilk Hollywood senaristi sayılır. 1941'de [Bayan Eve](film:the-lady-eve-1941) ve [Sullivan'ın Öyküsü](film:sullivan-s-travels-1941) filmlerini yazıp yönetti. İkincisi arşivin [Klasik Hollywood](collection:classic-hollywood) koleksiyonunda. 1942'de [René Clair](person:rene-clair)'in [Bir Cadıyla Evlendim](film:i-married-a-witch-1942) filminin yapımcılığını üstlendi.
+
+Yazdığı, yönettiği ve yapımcılığını üstlendiği [Hail the Conquering Hero](film:hail-the-conquering-hero-1944) (1944), The Miracle of Morgan's Creek'le birlikte ona aynı yıl iki senaryo adaylığı getirdi. [William Demarest](person:william-demarest) arşivdeki filmlerinden dördünde oynar. 6 Ağustos 1959'da New York'ta öldü.

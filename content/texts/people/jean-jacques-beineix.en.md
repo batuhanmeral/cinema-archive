@@ -1,0 +1,5 @@
+Jean-Jacques Beineix was born in Paris on 8 October 1946. He spent three years as assistant to Jean Becker on the television series Les Saintes chéries, enrolled in medical school and left after May 1968, and failed the entrance examination for the Paris film school. He kept working as an assistant until he could direct.
+
+His first feature, [Diva](film:diva-1981) (1981), which he wrote with Jean Van Hamme, won Césars and is counted as the first film of the cinéma du look. He then wrote and directed [The Moon in the Gutter](film:the-moon-in-the-gutter-1983) (1983), with [Gérard Depardieu](person:gerard-depardieu) and [Nastassja Kinski](person:nastassja-kinski). [Dominique Pinon](person:dominique-pinon) acts in both films.
+
+[Betty Blue](film:betty-blue-1986) (1986), which he wrote, produced and directed, was the first film made by his company Cargo, and he was executive producer of all its later projects. It brought him the directing award at Seattle in 1992, which he shared with a later film. He died in Paris on 13 January 2022.

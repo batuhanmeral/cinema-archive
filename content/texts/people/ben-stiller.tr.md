@@ -1,0 +1,5 @@
+Ben Stiller 30 Kasım 1965'te New York'ta, komedyenler Jerry Stiller ile Anne Meara'nın oğlu olarak doğdu. İşe kurmaca belgeseller yazarak başladı, ardından skeç programı The Ben Stiller Show'un on üç bölümünü hazırlayıp sundu. Yönettiği ilk uzun metraj Reality Bites (1994) oldu.
+
+[Baş Belası](film:the-cable-guy-1996) (1996) filmini yönetti ve küçük bir rolde oynadı. 1998'de yönetmenliğe ara verip Farrelly kardeşlerin [Ah Mary Vah Mary](film:there-s-something-about-mary-1998) filminde başrolü üstlendi. Ardından [Şapşal Kahramanlar](film:mystery-men-1999) (1999), Jay Roach'un [Zor Baba](film:meet-the-parents-2000)'sı (2000) ve [Wes Anderson](person:wes-anderson)'ın [Tenenbaum Ailesi](film:the-royal-tenenbaums-2001) (2001) filmlerinde oynadı.
+
+[Zırtapoz](film:zoolander-2001) (2001), Drake Sather'la bir erkek model üzerine hazırladığı kısa bir skeçten doğdu. Uzun metrajını yazdı, yönetti, yapımcılığını üstlendi ve başrolünü oynadı. [Tropik Fırtına](film:tropic-thunder-2008)'da (2008) da aynı görevleri üstlendi. [Owen Wilson](person:owen-wilson) arşivdeki filmlerinden dördünde oynuyor.

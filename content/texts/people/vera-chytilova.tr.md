@@ -1,0 +1,5 @@
+Věra Chytilová 2 Şubat 1929'da Kunčice'de doğdu. Brno'da önce felsefe, sonra mimarlık okumayı denedi. Sinemaya yönelmeden önce plan çizerek, mankenlik yaparak ve fotoğraf rötuşlayarak geçindi.
+
+Arşivdeki üç filmi de [Çekoslovak Yeni Dalgası](movement:czechoslovak-new-wave) seçkisinde ve hepsini kendisi yazıp yönetti. İlk uzun metrajı [O něčem jiném](film:something-different-1963) (1963) oldu. [Küçük Papatyalar](film:daisies-1966) (1966) kesintisiz bir hikâye anlatmaz, kahramanları sevimsizdir, görsel üslubu keskin geçişlerle ilerler. Chytilová filmi seyirciyi mesafede tutup temeldeki fikre yöneltmek için böyle kurduğunu söyledi. Film, kıtlık döneminde yemek israfını göstermesi yüzünden ülkesinde bir yıldan uzun süre yasaklandı.
+
+Aynı yıl [Jiří Menzel](person:jiri-menzel), [Jan Němec](person:jan-nemec) ve başkalarının da bölüm çektiği [Perličky na dně](film:pearls-of-the-deep-1966) için, Bohumil Hrabal ve [Jaromil Jireš](person:jaromil-jires)'le yazdığı bir bölümü yönetti. 1960'larda hükümet onu çalışmaktan men etti. Wolf's Hole (1987) ve A Hoof Here, a Hoof There (1989) çok sonra geldi. 12 Mart 2014'te Prag'da öldü.

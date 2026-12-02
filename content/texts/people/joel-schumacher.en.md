@@ -1,0 +1,5 @@
+Joel Schumacher was born in New York City on 29 August 1939. He worked as a fashion designer before he went into film, and his first credits were as a screenwriter: Car Wash and [Sidney Lumet](person:sidney-lumet)'s [The Wiz](film:the-wiz-1978) (1978), which the archive includes in its [Blaxploitation](collection:blaxploitation) collection.
+
+He directed his first feature, the science fiction comedy The Incredible Shrinking Woman, in 1981. St. Elmo's Fire (1985) made his name, and two years later came the comedy horror film [The Lost Boys](film:the-lost-boys-1987) (1987).
+
+In the 1990s he had several box office hits, among them Flatliners, two John Grisham adaptations and [Falling Down](film:falling-down-1993) (1993), with [Michael Douglas](person:michael-douglas). [Batman & Robin](film:batman-robin-1997) (1997) did less well than expected and has often been listed among the worst films ever made. In four decades he directed more than twenty features. He died in New York City on 22 June 2020.

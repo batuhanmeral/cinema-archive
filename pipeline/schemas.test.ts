@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  collectionListsFileSchema,
   collectionRuleSchema,
   importReportSchema,
   lockEntrySchema,
@@ -117,5 +118,31 @@ describe('importReportSchema', () => {
     expect(importReportSchema.safeParse(report).success).toBe(false)
     const groups = { movements: [], collections: [] }
     expect(importReportSchema.safeParse({ ...report, groups }).success).toBe(true)
+  })
+})
+
+describe('collectionListsFileSchema', () => {
+  const list = {
+    collection: 'giallo',
+    source: 'owner',
+    films: [{ title: 'Deep Red', year: 1975 }],
+  }
+
+  it('defaults directors, accepts an optional tmdbId and requires films', () => {
+    const parsed = collectionListsFileSchema.parse([
+      { ...list, films: [{ title: 'Deep Red', year: 1975, tmdbId: 11 }] },
+    ])
+    expect(parsed[0]?.films[0]).toEqual({
+      title: 'Deep Red',
+      year: 1975,
+      directors: [],
+      tmdbId: 11,
+    })
+    expect(collectionListsFileSchema.safeParse([{ ...list, films: [] }]).success).toBe(false)
+    expect(collectionListsFileSchema.safeParse([{ ...list, source: 'bfi' }]).success).toBe(false)
+  })
+
+  it('rejects two lists for the same collection', () => {
+    expect(collectionListsFileSchema.safeParse([list, list]).success).toBe(false)
   })
 })

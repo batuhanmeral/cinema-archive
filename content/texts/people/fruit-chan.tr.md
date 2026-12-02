@@ -1,0 +1,5 @@
+Fruit Chan 15 Nisan 1959'da Guangzhou'da doğdu. Ailesi Temmuz 1971'de Hong Kong'a taşındı. Yoksul bir aileydi, o da bir elektronik fabrikasında çalışırken okulu gece bitirdi. Sonradan Hong Kong'un Jordan semtinde makinist olarak çalıştı ve dünya sinemasına orada ilgi duydu.
+
+[Made in Hong Kong](film:made-in-hong-kong-1997) filmine 1994'te 500 bin Hong Kong doları ve başka yapımlardan artan film stoğuyla başladı. Senaryoyu kendisi yazdı, başrole oyunculuk eğitimi olmayan Sam Lee'yi aldı. Profesyonel olmayan oyuncularla çalışmayı sonraki filmlerinde de sürdürdü. 1997'de gösterilen film yurt içinde ve dışında ödüller aldı ve onu tanınır yaptı. Arşiv filmi hem [Hong Kong Yeni Dalgası](movement:hong-kong-new-wave) seçkisinde hem [Kara komedi](collection:black-comedy) koleksiyonunda listeliyor.
+
+2004'te [Mantı](film:dumplings-2004) filmini hem uzun metraj olarak hem de [Park Chan-wook](person:park-chan-wook) ve [Takashi Miike](person:takashi-miike)'nin bölümleriyle birlikte [Three... Extremes](film:three-extremes-2004) içinde kısa bir bölüm olarak yazıp yönetti. [Bai Ling](person:bai-ling) ve [Tony Leung Ka-fai](person:tony-leung-ka-fai) iki versiyonda da oynuyor.

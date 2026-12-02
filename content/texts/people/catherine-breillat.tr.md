@@ -1,0 +1,5 @@
+Catherine Breillat 13 Temmuz 1948'de Bressuire'de doğdu, Niort'ta büyüdü ve şehir kütüphanesinde vakit geçirdi. On iki yaşında [Ingmar Bergman](person:ingmar-bergman)'ın Sawdust and Tinsel filmini izleyince yazmaya ve film yapmaya karar verdi.
+
+Sinemadaki ilk rolü, [Bernardo Bertolucci](person:bernardo-bertolucci)'nin [Paris'te Son Tango](film:last-tango-in-paris-1972) (1972) filminde genç bir terziydi. Başka yönetmenler için senaryo yazmayı sürdürdü. [Maurice Pialat](person:maurice-pialat)'ın [Police](film:police-1985) (1985) filminin senaryosunu ortak yazdı. Romanlar yayımladı, European Graduate School'da ders verdi.
+
+Arşivin [Yeni Fransız Aşırılığı](movement:new-french-extremity) seçkisindeki üç filmini kendisi yazıp yönetti. Görüntü yönetmenliğini Yorgos Arvanitis'in yaptığı [Romance](film:romance-1999) (1999), porno oyuncusu Rocco Siffredi'yle çekilen gerçek seks sahneleri yüzünden skandal yarattı. Ardından [Kız Kardeşim](film:fat-girl-2001) (2001) ve anlatıcılığını da yaptığı [Anatomie de l'enfer](film:anatomy-of-hell-2004) (2004) geldi.

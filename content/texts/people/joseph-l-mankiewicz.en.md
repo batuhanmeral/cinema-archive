@@ -1,0 +1,5 @@
+Joseph L. Mankiewicz was born in Wilkes-Barre on 11 February 1909. After graduating from Columbia University in 1928 he went to Europe, where he translated German title cards for silent films into English and filed stories for the Chicago Tribune.
+
+As a director he favoured voice-over narration and flashbacks, and he directed [Gene Tierney](person:gene-tierney) in [The Ghost and Mrs. Muir](film:the-ghost-and-mrs-muir-1947) (1947). In 1950 and 1951 he won the Oscars for both writing and directing two years running, first for A Letter to Three Wives and then for [All About Eve](film:all-about-eve-1950) (1950).
+
+He adapted All About Eve from Mary Orr's story "The Wisdom of Eve" and shot part of it at the Curran Theatre in San Francisco, which stood in for a Broadway theatre. It received a record fourteen nominations and won best picture. [George Sanders](person:george-sanders) acts in it and in The Ghost and Mrs. Muir. He later directed [Elizabeth Taylor](person:elizabeth-taylor) and [Katharine Hepburn](person:katharine-hepburn) in [Suddenly, Last Summer](film:suddenly-last-summer-1959) (1959). He died in Bedford on 5 February 1993.

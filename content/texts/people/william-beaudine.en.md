@@ -1,0 +1,5 @@
+William Beaudine was born in the Bronx on 15 January 1892. He was one of Hollywood's most prolific directors, with 179 features in many genres. In the silent era he directed Mary Pickford twice, in Little Annie Rooney and Sparrows, and later he made the W. C. Fields comedy The Old Fashioned Way, Charlie Chan films and the Bowery Boys comedies.
+
+He also made several thrillers with [Bela Lugosi](person:bela-lugosi), among them [Bela Lugosi Meets a Brooklyn Gorilla](film:bela-lugosi-meets-a-brooklyn-gorilla-1952) (1952), which the archive includes in its [1950s B-Movie Science Fiction](collection:1950s-b-movie-science-fiction) collection. Another of his best-known films is Mom and Dad.
+
+In 1966 he directed two films that crossed the western with horror: [Billy the Kid Versus Dracula](film:billy-the-kid-versus-dracula-1966), with [John Carradine](person:john-carradine) as Dracula, and [Jesse James Meets Frankenstein's Daughter](film:jesse-james-meets-frankenstein-s-daughter-1966). He died in Canoga Park on 18 March 1970.

@@ -1,0 +1,5 @@
+Ruy Guerra 22 Ağustos 1931'de, o zaman Portekiz sömürgesi olan Mozambik'in Lourenço Marques (bugün Maputo) kentinde doğdu. Paris'te IDHEC'te okudu, Brezilya'ya taşınmadan önce Fransız filmlerinde asistan olarak çalıştı.
+
+Arşivdeki ilk üç filmi [Cinema Novo](movement:cinema-novo) seçkisinde ve hepsinin senaryosunu ortak yazdı. İlk uzun metrajı [Os Cafajestes](film:the-unscrupulous-ones-1962) (1962) Berlin'de yarıştı. [Os Fuzis](film:the-guns-1964) (1964) orada Gümüş Ayı kazandı ve onu akımın ön saflarına taşıdı. Sterling Hayden'lı uluslararası yapım Tendres Chasseurs'den (1969) sonra [Os Deuses e os Mortos](film:of-gods-and-the-undead-1970) (1970) filmini çekti. [Norma Bengell](person:norma-bengell) bu filmde ve ilk filminde oynar.
+
+Oyunculuk da yaptı. Uluslararası seyirci onu en çok [Werner Herzog](person:werner-herzog)'un arşivin [Yeni Alman Sineması](movement:new-german-cinema) seçkisindeki [Aguirre, Tanrı'nın Gazabı](film:aguirre-the-wrath-of-god-1972) (1972) filminde oynadığı Don Pedro de Ursúa rolüyle tanır.

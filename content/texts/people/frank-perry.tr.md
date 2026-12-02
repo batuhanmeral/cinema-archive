@@ -1,0 +1,5 @@
+Frank Perry 21 Ağustos 1930'da New York'ta doğdu. O dönemki eşi Eleanor Perry'nin yazdığı bağımsız filmi David and Lisa (1962), onun yönetmenliğine ve Eleanor'un uyarlama senaryosuna Oscar adaylıkları getirdi. Birlikte beş film daha yaptılar.
+
+John Cheever'ın öyküsünden uyarlanan, başrolünde [Burt Lancaster](person:burt-lancaster)'ın oynadığı [Yüzücü](film:the-swimmer-1968) (1968) ile [Last Summer](film:last-summer-1969) (1969) filmlerinin senaryosunu Eleanor yazdı. Perry ilkinin yapımcısı ve yönetmeni, ikincisinin yönetmeniydi. Daha sonra United Artists Theatres'ın özel finansmanıyla Corsair Pictures'ı kurdu.
+
+Joan Crawford'un evlatlık kızının anı kitabından uyarlanan [Canım Annem](film:mommie-dearest-1981) (1981) filminin senaryosunu ortak yazıp yönetti. Crawford'u [Faye Dunaway](person:faye-dunaway) oynadı. En çok bu filmle hatırlanır, arşiv onu [Gece Yarısı Filmleri](collection:midnight-movies) koleksiyonuna alıyor. Belgeseli On the Bridge, kendi prostat kanseri tedavisini izler. 29 Ağustos 1995'te Manhattan'da öldü.

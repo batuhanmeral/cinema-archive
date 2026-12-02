@@ -1,0 +1,5 @@
+Richard Donner was born Richard Donald Schwartzberg in the Bronx on 24 April 1930. His grandfather's cinema in Brooklyn was his first contact with films. He began directing for television in 1957, on series including The Rifleman, The Twilight Zone and The Fugitive, and made his first feature, the low-budget aviation drama X-15, in 1961.
+
+His breakthrough came with the horror film [The Omen](film:the-omen-1976) (1976), with [Gregory Peck](person:gregory-peck) and [Lee Remick](person:lee-remick), which won an Oscar and is in the archive's [New Hollywood](movement:new-hollywood) selection. Two years later he directed [Superman](film:superman-1978) (1978), with Christopher Reeve in the title role.
+
+He produced and directed [The Goonies](film:the-goonies-1985) (1985) and went on to make Scrooged and the Lethal Weapon films. He also produced the series Tales from the Crypt and co-wrote comic books for DC. His career lasted more than six decades, and he died in West Hollywood on 5 July 2021.

@@ -142,15 +142,14 @@ describe('buildFilmView', () => {
     ])
   })
 
-  it('prefetches archive links and keeps prefetch off for person links', () => {
+  it('carries no prefetch flag on archive or person links', () => {
     const view = buildFilmView(makeFilm(fullFilm), 'tr', ctx)
     const items = [...view.tags, ...view.index.flatMap((r) => r.items)]
     const archive = items.filter((i) => i.href?.startsWith('/archive'))
     const people = items.filter((i) => i.href?.startsWith('/person'))
     expect(archive.length).toBeGreaterThan(5)
     expect(people.length).toBeGreaterThan(0)
-    expect(archive.every((i) => i.prefetch === undefined)).toBe(true)
-    expect(people.every((i) => i.prefetch === false)).toBe(true)
+    expect(items.every((i) => !('prefetch' in i))).toBe(true)
   })
 
   it('links country and language to the archive with localized names', () => {
@@ -184,11 +183,11 @@ describe('buildFilmView', () => {
   it('links people only when they have a page', () => {
     const view = buildFilmView(makeFilm(fullFilm), 'tr', ctx)
     expect(row(view, 'director').items).toEqual([
-      { text: 'Andrei Tarkovsky', href: '/person/andrei-tarkovsky', prefetch: false },
+      { text: 'Andrei Tarkovsky', href: '/person/andrei-tarkovsky' },
     ])
     expect(row(view, 'producer').items).toEqual([{ text: 'Aleksandra Demidova' }])
     expect(row(view, 'composer').items).toEqual([
-      { text: 'Eduard Artemyev', href: '/person/eduard-artemyev', prefetch: false },
+      { text: 'Eduard Artemyev', href: '/person/eduard-artemyev' },
     ])
     expect(view.directors).toEqual([
       {

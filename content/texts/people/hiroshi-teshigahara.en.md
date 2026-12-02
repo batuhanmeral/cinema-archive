@@ -1,0 +1,5 @@
+Hiroshi Teshigahara was born in Tokyo on 28 January 1927. His father founded a school of ikebana, the Japanese art of flower arrangement. After art school in Tokyo he worked on documentaries and joined a group of artists around the writer Kōbō Abe. He worked as a visual artist throughout his life.
+
+Abe wrote all three of his films in the archive and the composer Toru Takemitsu worked on each, starting with his first feature, [Pitfall](film:pitfall-1962) (1962). All three belong to the archive's [Japanese New Wave](movement:japanese-new-wave) selection, and [Hideo Kanze](person:hideo-kanze) acts in each.
+
+[Woman in the Dunes](film:woman-in-the-dunes-1964) (1964) won the Special Jury Prize at Cannes, for which he cut it from 147 to 124 minutes. It was nominated for the foreign-language Oscar, and Teshigahara became the first person of Asian descent nominated for directing. [The Face of Another](film:the-face-of-another-1966) (1966) followed, with [Tatsuya Nakadai](person:tatsuya-nakadai) in the lead. He died in Tokyo on 14 April 2001.

@@ -1,0 +1,5 @@
+Carl Theodor Dreyer 3 Şubat 1889'da Kopenhag'da doğdu. Yazıp yönettiği filmler toplumsal hoşgörüsüzlüğe ve ölüme tekrar tekrar döner, çoğu ağır bir tempoyla ilerler.
+
+[Jeanne d'Arc'ın Tutkusu](film:the-passion-of-joan-of-arc-1928) (1928) filmini Fransa'da, Joseph Delteil'le birlikte yazdığı senaryodan çekti. Filmin dramı büyük ölçüde yüzlere yakın çekimlerle, en çok da Jeanne'ı oynayan Maria Falconetti'nin yüzüyle taşınır. Film arşivin [Sessiz Sinema Başyapıtları](collection:silent-cinema-masterpieces) koleksiyonunda. Danimarka sinema sektörü mali sıkıntıdayken [Vampir](film:vampyr-1932)'i (1932) Baron Nicolas de Gunzburg'un parasıyla çekti. Baron filmin başrolünü de oynadı. Arşiv Vampir'i [Alman Dışavurumculuğu](movement:german-expressionism) seçkisine alıyor. İki filmin görüntü yönetmeni de [Rudolph Maté](person:rudolph-mate)'ydi.
+
+Sonraki uzun metrajından önceki yıllarda iki belgesel çekti. Kaj Munk'un oyunundan uyarlayıp yapımcılığını da üstlendiği [Söz](film:ordet-1955) (1955) Venedik'te ödül aldı. 20 Mart 1968'de Kopenhag'da öldü.

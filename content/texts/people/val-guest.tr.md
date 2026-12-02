@@ -1,0 +1,5 @@
+Val Guest 11 Aralık 1911'de Londra'da Valmond Maurice Grossman adıyla doğdu. 1930'ların başında sinemaya komedi yazarı olarak girdi, daha sonra bu komedileri yönetmeye de başladı. Kariyeri 1980'lerin başına kadar sürdü. Hammer için on dört film yönetti, en çok bunlarla ve bilimkurgu filmleriyle tanınır.
+
+[The Quatermass Deneyi](film:the-quatermass-xperiment-1955) (1955) filminin senaryosunu Richard Landau'yla yazdı ve filmi bir televizyon belgeseli gibi çekti. Quatermass'ı [Brian Donlevy](person:brian-donlevy) oynar. [Laurence Harvey](person:laurence-harvey)'li [Expresso Bongo](film:expresso-bongo-1959) (1959) filminin yapımcısı ve yönetmeni oldu. Film Cliff Richard'a ilk rollerinden birini verdi.
+
+[The Day the Earth Caught Fire](film:the-day-the-earth-caught-fire-1961) (1961) filmini Wolf Mankowitz'le yazdı, yapımcılığını ve yönetmenliğini de üstlendi. Senaryo ikisine BAFTA kazandırdı. James Bond parodisi [Casino Royale](film:casino-royale-1967) (1967) filminde, aralarında [John Huston](person:john-huston)'ın da bulunduğu beş yönetmenden biri olarak anılır. 10 Mayıs 2006'da Palm Springs'te öldü.

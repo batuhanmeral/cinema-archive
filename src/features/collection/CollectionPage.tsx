@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { TmdbCredit } from '@/components/TmdbCredit'
 import { store } from '@/lib/data'
 import type { Locale } from '@/lib/i18n/locale'
+import { texts } from '@/lib/texts/store'
 import { CollectionHero } from './components/CollectionHero'
 import { CollectionList } from './components/CollectionList'
 import { CollectionOthers } from './components/CollectionOthers'
@@ -19,6 +20,7 @@ export async function CollectionPage({ slug, locale }: { slug: string; locale: L
     genres: store.genres(),
     themes: store.themes(),
     collections: store.collections(),
+    description: texts.collectionDescription(slug, locale),
   })
 
   return (

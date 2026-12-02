@@ -1,0 +1,5 @@
+Mervyn LeRoy 15 Ekim 1900'de San Francisco'da doğdu. 1930'larda Warner Bros.'un hızlı ve verimli çalışmasına güvendiği iki yönetmen o ve Michael Curtiz'di. Little Caesar'ı (1931) bu stüdyoda çekti.
+
+[Paul Muni](person:paul-muni)'nin kaçak James Allen'ı oynadığı [Ben Bir Pranga Kaçağıyım](film:i-am-a-fugitive-from-a-chain-gang-1932) (1932), Georgia'nın ceza sistemini hedef aldı. [Joan Blondell](person:joan-blondell)'lı müzikal [Gold Diggers of 1933](film:gold-diggers-of-1933-1933) (1933), Birinci Dünya Savaşı gazilerinin işsizliğini gösterir ve Washington'daki Bonus Ordusu protestolarına göndermede bulunur.
+
+1939'da yönetmen ve yapımcı olarak MGM'ye geçti. Orada [Victor Fleming](person:victor-fleming)'in yönettiği [Oz Büyücüsü](film:the-wizard-of-oz-1939) (1939) filminin yapımcılığını üstlendi. [Vivien Leigh](person:vivien-leigh) ve [Robert Taylor](person:robert-taylor)'lı [Waterloo Köprüsü](film:waterloo-bridge-1940) (1940) filmini, daha sonra Quo Vadis'i (1951) yönetti. 13 Eylül 1987'de Beverly Hills'te öldü.

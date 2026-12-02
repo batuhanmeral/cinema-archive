@@ -1,0 +1,5 @@
+Bob Rafelson 21 Şubat 1933'te New York'ta doğdu. Önce Raybert, sonra BBS adını alan yapım şirketinin kurucularındandı. Bu şirkette kendi filmlerini yönetti, başkalarının filmlerini de yaptı. Yapımcısı olduğu [Easy Rider](film:easy-rider-1969) (1969) ve [Son Gösteri](film:the-last-picture-show-1971) (1971) arşivin [Yeni Hollywood](movement:new-hollywood) seçkisinde yer alıyor.
+
+İlk uzun metrajı [Head](film:head-1968) (1968), Monkees grubunun başrolde olduğu bir filmdi. Senaryosunu [Jack Nicholson](person:jack-nicholson)'la birlikte yazdı. Ardından yapımcısı ve yönetmeni olduğu [Beş Kolay Parça](film:five-easy-pieces-1970) (1970) geldi. Başrolde Nicholson vardı, yapım tasarımını eşi Toby Rafelson üstlendi. Easy Rider, Beş Kolay Parça ve Son Gösteri sonradan ABD Ulusal Film Arşivi'ne alındı.
+
+Nicholson onunla üçüncü kez, Rafelson'ın yapımcısı ve yönetmeni olduğu [Postacı Kapıyı İki Kere Çalar](film:the-postman-always-rings-twice-1981) (1981) filminde çalıştı. Film arşivin [Neo-Noir](collection:neo-noir) koleksiyonunda. 23 Temmuz 2022'de Aspen'de öldü.

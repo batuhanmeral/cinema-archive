@@ -1,0 +1,207 @@
+{
+  "tmdbId": 27431,
+  "slug": "the-cat-o-nine-tails-1971",
+  "year": 1971,
+  "runtime": 112,
+  "originalTitle": "Il gatto a nove code",
+  "title": {
+    "en": "The Cat o' Nine Tails",
+    "tr": "Il gatto a nove code"
+  },
+  "overview": {
+    "en": "A newsman works with a blind puzzle-solver to uncover a deadly conspiracy linked to a genetic research facility.",
+    "tr": null
+  },
+  "poster": {
+    "tr": "/vVfylUKX9Lz3Idpu0J3ds7vGXoF.jpg",
+    "en": "/zn8sMd8yonDEYUnNuApIhIvHJhP.jpg"
+  },
+  "backdrops": [
+    "/k4karTCefJZuMrCmDN16UTGyj5T.jpg",
+    "/8UmdJpjtENVKLdYhyD25AkqG1YA.jpg",
+    "/lzH4a8ROLD5kfA2M6tdePzINPnk.jpg",
+    "/2AmZaMwUZHVrf4FlDzlAwOUtYgy.jpg",
+    "/5yunPf3vpOMYon7HBJtrwZNs1YG.jpg",
+    "/iVuOcazUZ2ntKlW4mE5fvM8InvV.jpg",
+    "/di28wJYoM62ZDlk5SMm8RdRmBVM.jpg",
+    "/fNUe4HO9vK8KSsm90JgrkBDUUDb.jpg",
+    "/orNdz0Phrf0dVKxqSuMcDCXFixt.jpg",
+    "/fdaEq4W9fCOBa4veUnyY4KQPaBo.jpg"
+  ],
+  "trailerKey": "0-DW3saLTSI",
+  "genreIds": [
+    27,
+    9648,
+    53
+  ],
+  "keywordIds": [
+    6259,
+    2393,
+    4058,
+    6844,
+    10124,
+    10376,
+    10714,
+    12339,
+    12570,
+    14805,
+    15106,
+    33699,
+    41329,
+    161814,
+    170865,
+    173224,
+    178649,
+    183953,
+    207556,
+    251762,
+    273865,
+    301129
+  ],
+  "countries": [
+    "DE",
+    "FR",
+    "IT"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "Labrador Films",
+    "Seda Spettacoli",
+    "Terra-Filmkunst"
+  ],
+  "crew": [
+    {
+      "personId": 4955,
+      "job": "director"
+    },
+    {
+      "personId": 4955,
+      "job": "writer"
+    },
+    {
+      "personId": 70886,
+      "job": "producer"
+    },
+    {
+      "personId": 240922,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 1259,
+      "job": "composer"
+    },
+    {
+      "personId": 141752,
+      "job": "writer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 18643,
+      "character": "Carlo Giordani",
+      "order": 0
+    },
+    {
+      "personId": 9857,
+      "character": "Franco Arnò",
+      "order": 1
+    },
+    {
+      "personId": 70119,
+      "character": "Anna Terzi",
+      "order": 2
+    },
+    {
+      "personId": 33815,
+      "character": "Police Supt. Spini",
+      "order": 3
+    },
+    {
+      "personId": 18966,
+      "character": "Dr. Braun",
+      "order": 4
+    },
+    {
+      "personId": 5815,
+      "character": "Bianca Merusi",
+      "order": 5
+    },
+    {
+      "personId": 1079970,
+      "character": "Dr. Casoni",
+      "order": 6
+    },
+    {
+      "personId": 24689,
+      "character": "Dr. Calabresi",
+      "order": 7
+    },
+    {
+      "personId": 33809,
+      "character": "Righetto (cameraman)",
+      "order": 8
+    },
+    {
+      "personId": 994436,
+      "character": "Gigi the Loser",
+      "order": 9
+    },
+    {
+      "personId": 39432,
+      "character": "Dr. Esson",
+      "order": 10
+    },
+    {
+      "personId": 1139940,
+      "character": "Dr. Mombelli",
+      "order": 11
+    },
+    {
+      "personId": 98774,
+      "character": "Spimi's man",
+      "order": 12
+    },
+    {
+      "personId": 234392,
+      "character": "Morsella",
+      "order": 13
+    },
+    {
+      "personId": 1166735,
+      "character": "Barber",
+      "order": 14
+    },
+    {
+      "personId": 25816,
+      "character": "Manuel's ex-lover",
+      "order": 15
+    },
+    {
+      "personId": 93126,
+      "character": "Prof. Manera",
+      "order": 16
+    },
+    {
+      "personId": 539963,
+      "character": "Taxi driver",
+      "order": 17
+    },
+    {
+      "personId": 147144,
+      "character": "Telephone operator",
+      "order": 18
+    },
+    {
+      "personId": 2549410,
+      "character": "",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 474,
+  "sources": [
+    "collection:giallo"
+  ]
+}

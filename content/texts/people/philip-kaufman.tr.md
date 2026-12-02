@@ -1,0 +1,5 @@
+Philip Kaufman 23 Ekim 1936'da Chicago'da doğdu. Çocukluğu ikili film gösterimleriyle geçti, [William Friedkin](person:william-friedkin) okul arkadaşıydı. Seyahatlerinde yazar Anaïs Nin'le tanıştı, onun Henry Miller'la ilişkisini sonradan filme aldı.
+
+[Kanunsuz Josey Wales](film:the-outlaw-josey-wales-1976) (1976) filminin senaryosunu yazdı ve 1975'te çekimine başladı. Ancak filmin yıldızı [Clint Eastwood](person:clint-eastwood)'la anlaşmazlık yaşayınca kovuldu, filmi Eastwood kendisi yönetti. [Donald Sutherland](person:donald-sutherland)'lı yeniden çevrim [Beden Kemiricilerin İstılası](film:invasion-of-the-body-snatchers-1978) (1978) ilk gişe başarısı oldu ve arşivin [Siberpunk ve Distopya](collection:cyberpunk-and-dystopia) koleksiyonunda yer alıyor. [The Wanderers](film:the-wanderers-1979) (1979) filmini ortak yazıp yönetti.
+
+The Unbearable Lightness of Being'den (1988) sonra Henry Miller, June Miller ve Nin'in 1931 Paris'indeki ilişkilerini anlatan [Henry ve June](film:henry-june-1990) (1990) filmini Rose Kaufman'la yazdı. Film NC-17 derecesi alan ilk film oldu. Yaklaşık elli yılda aralarında Quills'in (2000) de bulunduğu on beş film yönetti.

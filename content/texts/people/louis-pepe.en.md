@@ -1,0 +1,3 @@
+Louis Pepe was born on 7 August 1966. All three of his films in the archive were made with [Keith Fulton](person:keith-fulton), and the first two follow the work of [Terry Gilliam](person:terry-gilliam).
+
+They directed [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996) (1996), a documentary on the making of Gilliam's Twelve Monkeys; Pepe also wrote, produced and shot it. In 2002 they wrote and directed [Lost in La Mancha](film:lost-in-la-mancha-2002), in which [Johnny Depp](person:johnny-depp) and [Jeff Bridges](person:jeff-bridges) appear. Four years later they co-directed the British feature [Brothers of the Head](film:brothers-of-the-head-2006) (2006).

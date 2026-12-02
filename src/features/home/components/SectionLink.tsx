@@ -6,18 +6,15 @@ export function SectionLink({
   label,
   shortLabel,
   sectionName,
-  prefetch,
 }: {
   href: string
   label: string
   shortLabel: string
   sectionName: string
-  prefetch?: boolean
 }) {
   return (
     <Link
       href={href}
-      prefetch={prefetch}
       className="inline-flex shrink-0 items-center gap-2 text-[13px] text-muted transition-colors hover:text-accent"
     >
       <span className="hidden md:inline">{label}</span>

@@ -1,0 +1,5 @@
+John Frankenheimer 19 Şubat 1930'da New York'un Queens semtinde doğdu. Kariyerine CBS'le sözleşmeli olarak canlı yayın televizyonunda başladı, 50'den fazla televizyon oyunu yönetti. İlk uzun filmi The Young Stranger'ı (1957) bu sözleşme sürerken çekti. 1961'de The Young Savages geldi.
+
+1962'de [Alkatraz Kuşçusu](film:birdman-of-alcatraz-1962) ve [Mançuryalı Aday](film:the-manchurian-candidate-1962) gösterime girdi. Seven Days in May ile [Tren](film:the-train-1964) 1964'te çıktı. [İki Yüzlü Adam](film:seconds-1966) (1966) onun ısrarıyla Cannes'a gönderildi. Aynı yılın Grand Prix'si renkli çektiği ilk filmdi; MGM için 70 mm Cinerama ile çekildi. 1970'lerde The Iceman Cometh (1973), French Connection II (1975), Black Sunday (1977) ve [Prophecy](film:prophecy-1979) (1979) filmlerini yaptı.
+
+1980'lerde, 52 Pick-Up'ın (1986) çekildiği yıllarda kariyeri geriledi. 1994'te HBO için çektiği Against the Wall ve The Burning Season ile yeniden başarı yakaladı. 1990'larda dört Emmy kazandı. [Ronin](film:ronin-1998) 1998'de gösterildi. Toplam 40'a yakın uzun film yönetti. 2002'de Televizyon Onur Listesi'ne girdi, aynı yıl 6 Temmuz'da Los Angeles'ta öldü.

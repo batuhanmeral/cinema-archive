@@ -1,0 +1,5 @@
+Robert Hamer was born in Kidderminster on 31 March 1911. A scholarship took him to Corpus Christi College, Cambridge, where he studied economics and graduated in 1933. At Ealing he gained directing experience by filling in for colleagues, and he wrote as well as directed.
+
+He directed the haunted mirror episode of [Dead of Night](film:dead-of-night-1945) (1945), whose other episodes were directed by [Charles Crichton](person:charles-crichton), [Basil Dearden](person:basil-dearden) and [Alberto Cavalcanti](person:alberto-cavalcanti). [Googie Withers](person:googie-withers) acts in it and led his next two films, Pink String and Sealing Wax (1946) and [It Always Rains on Sunday](film:it-always-rains-on-sunday-1947) (1947), which he co-wrote.
+
+He wrote the black comedy [Kind Hearts and Coronets](film:kind-hearts-and-coronets-1949) (1949) with John Dighton and directed it, with [Dennis Price](person:dennis-price) and [Alec Guinness](person:alec-guinness). These three Ealing films of his own are the ones he is best remembered for. He died in London on 4 December 1963.

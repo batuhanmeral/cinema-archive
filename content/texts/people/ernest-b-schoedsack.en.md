@@ -1,0 +1,5 @@
+Ernest B. Schoedsack was born in Council Bluffs on 8 June 1893. He left home at fourteen, worked on road crews and later earned his living surveying land in San Francisco. In 1914 his brother Felix helped him into camera work. In the First World War he was a cameraman with the US Army Signal Corps, and he stayed on in Europe afterwards.
+
+With [Merian C. Cooper](person:merian-c-cooper) he made Chang (1927) and a run of later films. He co-directed [The Most Dangerous Game](film:the-most-dangerous-game-1932) (1932) with [Irving Pichel](person:irving-pichel) and then joined Cooper to produce and direct [King Kong](film:king-kong-1933) (1933). In the finale the two directors play the crew of the plane that shoots Kong down, Cooper as pilot and Schoedsack as gunner. [Fay Wray](person:fay-wray) acts in both films.
+
+Cooper produced [Dr. Cyclops](film:dr-cyclops-1940) (1940), which Schoedsack directed. His wife, Ruth Rose, wrote screenplays for several of his films. He died in Los Angeles on 23 December 1979.

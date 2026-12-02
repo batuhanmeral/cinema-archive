@@ -1,0 +1,5 @@
+Agnès Varda was born Arlette Varda in Ixelles, Belgium, on 30 May 1928. In 1940 her family left Belgium for Sète, the French port her mother came from, and spent part of the war living on a boat there. At eighteen she made Agnès her legal name.
+
+She went to Paris meaning to work in a museum, studied art history at the École du Louvre and then chose photography. Her first feature, La Pointe Courte, came out in 1955. For the rest of her career she moved between documentary and fiction.
+
+She wrote and directed both of her films in the archive's [French New Wave](movement:french-new-wave) selection, [Cléo from 5 to 7](film:cleo-from-5-to-7-1962) (1962) and [Happiness](film:happiness-1965) (1965). Antoine Bourseiller, the father of her daughter Rosalie, acted in Cléo. Her son Mathieu Demy appears in [Kung-Fu Master!](film:kung-fu-master-1988) (1988), which she also wrote. In 2015 Cannes gave her an honorary Palme d'Or, the first a woman director received. She died in Paris on 29 March 2019.

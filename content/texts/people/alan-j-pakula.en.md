@@ -1,0 +1,5 @@
+Alan J. Pakula was born in the Bronx on 7 April 1928. He studied drama at Yale, and his first job in Hollywood was as an assistant in the animation department at Warner Bros.
+
+He started out as a producer. [Robert Mulligan](person:robert-mulligan) directed both [Fear Strikes Out](film:fear-strikes-out-1957) (1957) and [To Kill a Mockingbird](film:to-kill-a-mockingbird-1962) (1962) for him, and the second brought Pakula a best picture nomination; the film won three Oscars.
+
+He also produced two of the thrillers he directed, [Klute](film:klute-1971) (1971) and [The Parallax View](film:the-parallax-view-1974) (1974). Klute won [Jane Fonda](person:jane-fonda) an Oscar and is in the archive's [Neo-Noir](collection:neo-noir) collection. [All the President's Men](film:all-the-president-s-men-1976) (1976), about the Watergate scandal, completed what came to be called his paranoia trilogy. It won four Oscars and gave him a nomination for directing. His adaptation of Sophie's Choice later brought him a screenplay nomination. He died in Melville on 19 November 1998.

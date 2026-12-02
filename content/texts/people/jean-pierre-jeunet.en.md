@@ -1,0 +1,5 @@
+Jean-Pierre Jeunet was born in Le Coteau on 3 September 1953. He bought a camera at seventeen and studied animation while making shorts. In the 1970s he met [Marc Caro](person:marc-caro) at the Annecy festival, and their work together began with animated films.
+
+Jeunet and Caro wrote and directed their first feature, [Delicatessen](film:delicatessen-1991) (1991), a black comedy set in a starving world after some unnamed catastrophe. They did the same four years later with [The City of Lost Children](film:the-city-of-lost-children-1995) (1995), a fantasy about a scientist who steals the dreams of children. Both are in the archive's [Cyberpunk and Dystopia](collection:cyberpunk-and-dystopia) collection.
+
+The City of Lost Children led to his only American film, Alien Resurrection (1997), the fourth in the Alien series. Back in France he wrote [Amélie](film:amelie-2001) (2001) with Guillaume Laurant and directed it alone; it became his greatest success. [Dominique Pinon](person:dominique-pinon) acts in all three of these films.

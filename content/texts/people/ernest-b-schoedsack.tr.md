@@ -1,0 +1,5 @@
+Ernest B. Schoedsack 8 Haziran 1893'te Council Bluffs'ta doğdu. On dört yaşında evden ayrıldı, yol yapımında çalıştı, sonra San Francisco'da arazi ölçümcülüğü yaparak geçindi. 1914'te ağabeyi Felix onun kamera işine girmesine yardım etti. Birinci Dünya Savaşı'nda ABD Ordusu Muhabere Birliği'nde kameramandı. Savaştan sonra Avrupa'da kaldı.
+
+[Merian C. Cooper](person:merian-c-cooper)'la Chang'i (1927) ve sonraki birçok filmi yaptı. [En Tehlikeli Oyun](film:the-most-dangerous-game-1932) (1932) filmini [Irving Pichel](person:irving-pichel)'le birlikte yönetti, ardından Cooper'la birlikte [King Kong](film:king-kong-1933)'un (1933) yapımcısı ve yönetmeni oldu. Filmin sonunda Kong'u vuran uçağın ekibini iki yönetmen oynar: Cooper pilotu, Schoedsack makineli tüfekçiyi. [Fay Wray](person:fay-wray) iki filmde de oynuyor.
+
+Schoedsack'ın yönettiği [Doktor Kiklops](film:dr-cyclops-1940) (1940) filminin yapımcısı yine Cooper'dı. Eşi Ruth Rose, filmlerinin birçoğunun senaryosunu yazdı. 23 Aralık 1979'da Los Angeles'ta öldü.

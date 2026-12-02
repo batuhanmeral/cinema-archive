@@ -1,0 +1,5 @@
+Radu Muntean was born in Bucharest on 8 June 1971 and grew up in the centre of the city, finishing secondary school in 1989. His military service was cut short by the Romanian Revolution at the end of that year. He then studied at the Theatre and Film Academy, made three shorts and graduated in 1994, and from 1996 he also directed commercials. His first feature, The Rage, came out in 2002.
+
+All three of his films in the archive are part of its [Romanian New Wave](movement:romanian-new-wave) selection, and he co-wrote each with Răzvan Rădulescu and Alexandru Baciu. [The Paper Will Be Blue](film:the-paper-will-be-blue-2006) (2006) was his second feature, followed by [Boogie](film:boogie-2008) (2008) and [Tuesday, After Christmas](film:tuesday-after-christmas-2010) (2010).
+
+He kept a regular company of actors across the three films: [Dragoș Bucur](person:dragos-bucur), [Mimi Brănescu](person:mimi-branescu) and [Adrian Văncică](person:adrian-vancica) appear in each of them. His later films include One Floor Below (2015).

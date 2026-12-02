@@ -1,0 +1,5 @@
+Norifumi Suzuki was born in Shizuoka on 26 November 1933. He left his economics studies in 1956 to work as an assistant at Toei's Kyoto studio, shared his first screenplay credit, with Takaharu Sawada, in 1963 and directed his first film in 1965. He stayed at Toei until 1984 and then worked independently.
+
+He wrote and directed three films in 1972 and 1974 in which [Ryoko Ema](person:ryoko-ema) acts: [Girl Boss Guerilla](film:girl-boss-guerilla-1972) and [The Erotomaniac Daimyo](film:the-erotomaniac-daimyo-1972), both from 1972, and [The Transgressor](film:the-transgressor-1974) (1974), with [Yumi Takigawa](person:yumi-takigawa).
+
+His 1975 trucker film with [Bunta Sugawara](person:bunta-sugawara) began the Torakku Yarō series, which ran to nine sequels and is what he is best known for. The same year he wrote [Karate Bullfighter](film:karate-bullfighter-1975), directed by Kazuhiko Yamaguchi, with [Sonny Chiba](person:sonny-chiba) and Takigawa. Chiba also leads [Roaring Fire](film:roaring-fire-1981) (1981), which Suzuki wrote and directed. He died in Musashino on 15 May 2014.

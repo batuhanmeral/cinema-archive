@@ -1,0 +1,204 @@
+{
+  "tmdbId": 28055,
+  "slug": "blood-and-black-lace-1964",
+  "year": 1964,
+  "runtime": 88,
+  "originalTitle": "Sei donne per l'assassino",
+  "title": {
+    "en": "Blood and Black Lace",
+    "tr": "Kan ve Siyah Dantel"
+  },
+  "overview": {
+    "en": "Isabella, a young model, is murdered by a mysterious masked figure at a fashion house in Rome. When her diary, which details the house employees' many vices, disappears, the masked killer begins killing off all the models in and around the house to find it.",
+    "tr": null
+  },
+  "poster": {
+    "tr": "/zYCQjsdktEvlWTRap836iI5paEL.jpg",
+    "en": "/2a209qWhEaDt0WxzaUjZOJejnvU.jpg"
+  },
+  "backdrops": [
+    "/6eW84lUWSJ09OuWTCNOmTY1i2Cm.jpg",
+    "/vJHemnJoKkeU2dbUMkfmRffjUQT.jpg",
+    "/xqiENeJPRF3ykXAJBHE6qXumkhp.jpg",
+    "/xY9SIMOEN81tBbkwnXl34AtfWqW.jpg",
+    "/sZ6hGFzzPydRWV0XSyjBx7dXyOG.jpg",
+    "/sENFqpaQn8M4rLEspVd1oLtOr0h.jpg",
+    "/7eif6M2T5ukmiZS103ztfj3of8I.jpg",
+    "/mb83ljJEQnddzCqCNoG0Ee8vC7v.jpg",
+    "/vTfi8Gzy1ZJro3UjOQbjAJGf2gh.jpg",
+    "/jMcX8ui3yok1TpkXGEBPmtUAdO8.jpg"
+  ],
+  "trailerKey": "WCb-GiEj5xw",
+  "genreIds": [
+    80,
+    27,
+    9648
+  ],
+  "keywordIds": [
+    1936,
+    9826,
+    12570,
+    14818,
+    15127,
+    15479,
+    167198
+  ],
+  "countries": [
+    "DE",
+    "FR",
+    "IT"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "Emmepi Cinematografica",
+    "Monachia Film",
+    "Les Productions Georges de Beauregard"
+  ],
+  "crew": [
+    {
+      "personId": 99494,
+      "job": "writer"
+    },
+    {
+      "personId": 25826,
+      "job": "writer"
+    },
+    {
+      "personId": 98483,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 29500,
+      "job": "composer"
+    },
+    {
+      "personId": 25826,
+      "job": "director"
+    },
+    {
+      "personId": 51421,
+      "job": "writer"
+    },
+    {
+      "personId": 938562,
+      "job": "producer"
+    },
+    {
+      "personId": 1932320,
+      "job": "producer"
+    },
+    {
+      "personId": 25826,
+      "job": "cinematographer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 44728,
+      "character": "Massimo Morlacchi",
+      "order": 0
+    },
+    {
+      "personId": 69935,
+      "character": "Contessa Cristiana Cuomo",
+      "order": 1
+    },
+    {
+      "personId": 99503,
+      "character": "Inspector Silvestri",
+      "order": 2
+    },
+    {
+      "personId": 99505,
+      "character": "Nicole",
+      "order": 3
+    },
+    {
+      "personId": 99443,
+      "character": "Franco Scalo",
+      "order": 4
+    },
+    {
+      "personId": 99507,
+      "character": "Peggy Peyton",
+      "order": 5
+    },
+    {
+      "personId": 51741,
+      "character": "Marchese Riccardo Morelli",
+      "order": 6
+    },
+    {
+      "personId": 99509,
+      "character": "Tao-Li",
+      "order": 7
+    },
+    {
+      "personId": 30900,
+      "character": "Cesare Lazzarini",
+      "order": 8
+    },
+    {
+      "personId": 44968,
+      "character": "Greta",
+      "order": 9
+    },
+    {
+      "personId": 98494,
+      "character": "Marco",
+      "order": 10
+    },
+    {
+      "personId": 2503533,
+      "character": "Isabella",
+      "order": 11
+    },
+    {
+      "personId": 38125,
+      "character": "Zanchin",
+      "order": 12
+    },
+    {
+      "personId": 54941,
+      "character": "Clarissa",
+      "order": 13
+    },
+    {
+      "personId": 2503536,
+      "character": "Model",
+      "order": 14
+    },
+    {
+      "personId": 23935,
+      "character": "Bleach Blond Model",
+      "order": 15
+    },
+    {
+      "personId": 83146,
+      "character": "Gas Station Attendant",
+      "order": 16
+    },
+    {
+      "personId": 2503539,
+      "character": "Model",
+      "order": 17
+    },
+    {
+      "personId": 1072166,
+      "character": "Butler (uncredited)",
+      "order": 18
+    },
+    {
+      "personId": 3776526,
+      "character": "Suspect at Police Station (uncredited)",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 502,
+  "sources": [
+    "collection:giallo"
+  ]
+}

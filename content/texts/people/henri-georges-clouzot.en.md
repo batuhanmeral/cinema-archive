@@ -1,0 +1,5 @@
+Henri-Georges Clouzot was born in Niort on 20 November 1907 and went to Paris meaning to be a writer. An early job took him to Berlin, where the producer Adolphe Osso needed French dialogue for films made in German.
+
+His second film, [Le Corbeau](film:le-corbeau-1943) (1943), which he co-wrote, was based on a real case of poison pen letters from 1922. It was a success in France, but its harsh picture of provincial life caused controversy and the studio Continental fired him before its release. It is in the archive's [Film Noir](collection:film-noir) collection, as is [Diabolique](film:diabolique-1955) (1955).
+
+He wrote, produced and directed [The Wages of Fear](film:the-wages-of-fear-1953) (1953), which won prizes at Cannes and Berlin and a BAFTA, and then Diabolique; both were remade decades later, and [Charles Vanel](person:charles-vanel) acts in both. He also made documentaries, among them The Mystery of Picasso (1956). He died in Paris on 12 January 1977. The documentary [Henri-Georges Clouzot's Inferno](film:henri-georges-clouzot-s-inferno-2009) (2009) uses footage from his unfinished L'Enfer.

@@ -1,0 +1,5 @@
+James Whale was born in Dudley, Worcestershire, on 22 July 1889, into a large family. He studied art, served as an officer in the British Army in the First World War, and worked in the theatre as actor and director before spending most of his film career in Hollywood.
+
+At Universal he chose [Frankenstein](film:frankenstein-1931) (1931) largely because the studio's other properties did not interest him and he wanted to make something other than a war film. The studio owned the rights to Peggy Webling's stage version of Mary Shelley's novel. Whale cast [Colin Clive](person:colin-clive) as Henry Frankenstein, and the film was an immediate hit.
+
+[Boris Karloff](person:boris-karloff) acts in all three of his films in the archive: Frankenstein, [The Old Dark House](film:the-old-dark-house-1932) (1932) and [Bride of Frankenstein](film:bride-of-frankenstein-1935) (1935). The two Frankenstein films are in the archive's [Classic Hollywood](collection:classic-hollywood) collection. Whale also made The Invisible Man (1933) and the musical Show Boat (1936). He died in Hollywood on 29 May 1957.

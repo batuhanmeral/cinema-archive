@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { store } from '@/lib/data'
 import { normalizeText } from '@/lib/normalize-text'
-import { buildArchiveIndex } from '@/features/archive/archive-data'
+import { buildArchiveIndex, buildPeopleIndex } from '@/features/archive/archive-data'
 import { createMatcher } from './matcher'
 
 const ctx = {
@@ -12,8 +12,9 @@ const ctx = {
   collections: store.collections(),
   filmById: (id: number) => store.filmById(id),
 }
-const tr = createMatcher(buildArchiveIndex('tr', ctx))
-const en = createMatcher(buildArchiveIndex('en', ctx))
+const people = buildPeopleIndex()
+const tr = createMatcher(buildArchiveIndex('tr', ctx), people)
+const en = createMatcher(buildArchiveIndex('en', ctx), people)
 const slugs = (m: typeof tr, q: string) => m.films(q).map((h) => h.film.slug)
 
 describe('createMatcher', () => {
@@ -60,5 +61,19 @@ describe('createMatcher', () => {
     expect(tr.films('a')).toEqual([])
     expect(tr.films('')).toEqual([])
     expect(tr.groups('a')).toEqual([])
+  })
+
+  it('finds people on the real index', () => {
+    expect(tr.people('godard')[0]?.person.name).toBe('Jean-Luc Godard')
+    expect(tr.people('tarkovski').map((h) => h.person.name)).toContain('Andrei Tarkovsky')
+    expect(tr.people('a')).toEqual([])
+  })
+
+  it('orders equal scores by film count', () => {
+    const m = createMatcher({ films: [], groups: [] }, [
+      { slug: 'a-one', name: 'Same Name', role: 'actor', films: 3, image: null },
+      { slug: 'b-two', name: 'Same Name', role: 'actor', films: 9, image: null },
+    ])
+    expect(m.people('same name').map((h) => h.person.slug)).toEqual(['b-two', 'a-one'])
   })
 })

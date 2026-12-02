@@ -1,0 +1,5 @@
+Lindsay Anderson 17 Nisan 1923'te Bengaluru'da doğdu. Sinema eleştirisi yazdı, oyunculuk yaptı, Royal Court'ta ve West End'de oyunlar sahneledi. Free Cinema akımının, İngiliz Yeni Dalgası'nın ve sahnede de perdede de "mutfak lavabosu" gerçekçiliğinin öncülerindendi.
+
+[Richard Harris](person:richard-harris)'li ilk uzun metrajı [Sporcunun Hayatı](film:this-sporting-life-1963) (1963), Karel Reisz'ın yapımcılığında çekildi. Ardından [Malcolm McDowell](person:malcolm-mcdowell)'ın Mick Travis'i oynadığı hiciv üçlemesi geldi. Üçlemenin ilk filmi, yapımcılığını da Anderson'ın üstlendiği [Eğer](film:if-1968) (1968) oldu. 1968 protestolarından kısa süre sonra gösterilen film ertesi yıl Altın Palmiye'yi kazandı.
+
+Üçüncü film [Britannia Hospital](film:britannia-hospital-1982) (1982), Hammer korku filmlerinden ve Carry On komedilerinden yararlandı. Film Falkland Savaşı'nın ardından gelen muhafazakâr havada gösterildi. Cannes'daki gösteriminde İngiliz heyeti salonu terk etti, eleştirmenler ve seyirci nezdindeki başarısızlığı Anderson'ın kendine güvenini sarstı. 30 Ağustos 1994'te Angoulême'de öldü.

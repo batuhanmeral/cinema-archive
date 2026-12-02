@@ -1,0 +1,5 @@
+George Miller was born in Brisbane on 3 March 1945; his parents were Greek refugees from Anatolia. He studied medicine at the University of New South Wales with his twin brother John, and in his final year there, in 1971, he made a one-minute short with his younger brother Chris. He worked as a physician for several years.
+
+He wrote [Mad Max](film:mad-max-1979) (1979) with James McCausland in 1975. His friend Byron Kennedy produced it, and their company Kennedy Miller financed it independently. Miller wrote and directed [Mad Max 2](film:mad-max-2-1981) (1981), released in some countries as The Road Warrior, again with [Mel Gibson](person:mel-gibson); both films are in the archive's [Cyberpunk and Dystopia](collection:cyberpunk-and-dystopia) collection. The third film followed in 1985.
+
+In between he directed a segment of Twilight Zone: The Movie (1983). [The Witches of Eastwick](film:the-witches-of-eastwick-1987) (1987) was his first Hollywood film. Happy Feet (2006) brought him the Oscar for animated feature, and he returned to the series with Mad Max: Fury Road (2015), which won six Oscars.

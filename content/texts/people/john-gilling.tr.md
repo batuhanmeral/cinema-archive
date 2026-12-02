@@ -1,0 +1,5 @@
+John Gilling 29 Mayıs 1912'de Londra'da doğdu. Gençken bir petrol şirketindeki işini bırakıp Hollywood'da şansını denedi. 1933'te İngiltere'ye dönünce Father O'Flynn filminde çalıştı, kurguyu ve yönetmen yardımcılığını öğrendi. Sonraki yıllarda film yönetmenin yanında televizyon için yazdı ve yapımcılık yaptı.
+
+[The Gamma People](film:the-gamma-people-1956) (1956) filminin senaryosunu John W. Gossage'la yazıp yönetti. Yazıp yönettiği [The Flesh and the Fiends](film:the-flesh-and-the-fiends-1960) (1960) filminde [Peter Cushing](person:peter-cushing), Edinburghlu anatomist Dr. Robert Knox'u oynar. [Donald Pleasence](person:donald-pleasence) de filmde yer alır.
+
+En bilinen korku filmlerinin çoğunu Hammer için çekti. İlki The Shadow of the Cat (1961) oldu. Aynı stüdyo için The Pirates of Blood River ve The Scarlet Blade adlı macera filmlerini yaptı. 1966'da hem The Plague of the Zombies'i hem [The Reptile](film:the-reptile-1966)'ı yönetti. The Mummy's Shroud 1967'de geldi. 22 Kasım 1984'te Madrid'de öldü.

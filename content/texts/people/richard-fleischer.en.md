@@ -1,0 +1,5 @@
+Richard Fleischer was born in Brooklyn on 8 December 1916, the son of the animation pioneer Max Fleischer, and he later chaired Fleischer Studios. At RKO he worked on shorts and documentaries and assembled footage from old silent features for a series called Flicker Flashbacks.
+
+He began directing in RKO's B unit, mostly film noir and crime dramas. [The Narrow Margin](film:the-narrow-margin-1952) (1952), now in the archive's [Film Noir](collection:film-noir) collection, so impressed the studio's owner, Howard Hughes, that he hired Fleischer to rewrite and reshoot most of His Kind of Woman. Big studio films followed, from 20,000 Leagues Under the Sea (1954) onwards.
+
+Richard Zanuck, then head of production at Fox, offered him [Fantastic Voyage](film:fantastic-voyage-1966) (1966), which won two Oscars. He directed [Charlton Heston](person:charlton-heston) in [Soylent Green](film:soylent-green-1973) (1973), part of the archive's [Cyberpunk and Dystopia](collection:cyberpunk-and-dystopia) collection, and made [Amityville 3-D](film:amityville-3-d-1983) (1983) near the end of a career that ran into the late 1980s. He died in Woodland Hills on 25 March 2006.

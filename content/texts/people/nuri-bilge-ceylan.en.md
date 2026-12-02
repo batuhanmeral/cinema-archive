@@ -1,0 +1,5 @@
+Nuri Bilge Ceylan was born in Istanbul on 26 January 1959 and grew up in Yenice, where his father, an agricultural engineer, came from. He studied chemistry in Istanbul and then electrical engineering at Boğaziçi University, where his photography began to attract notice.
+
+All four of his films in the archive belong to its [New Turkish Cinema](movement:new-turkish-cinema) selection. He wrote, shot and directed his first feature, [The Small Town](film:the-small-town-1997) (1997), which was shown at Berlin and opened what is called his provincial trilogy. In [Clouds of May](film:clouds-of-may-1999) (1999), which competed at Berlin, his own father Emin Ceylan plays a lead.
+
+The trilogy closed with [Distant](film:distant-2002) (2002), which he also produced. It won the Grand Prix at Cannes, and its two leads, Muzaffer Özdemir and [Mehmet Emin Toprak](person:mehmet-emin-toprak), shared the best actor prize; Toprak had died shortly after filming. In [Climates](film:climates-2006) (2006), which won the FIPRESCI prize at Cannes, he acts opposite his wife Ebru Ceylan. Winter Sleep won him the Palme d'Or in 2014.

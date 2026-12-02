@@ -1,0 +1,5 @@
+Jules Dassin 18 Aralık 1911'de Middletown'da doğdu. Darryl Zanuck ona Gerald Kersh'in [Gece ve Şehir](film:night-and-the-city-1950) romanını verip filmi Kongre soruşturmalarından uzakta çekmesi için Londra'ya gönderdiğinde Dassin gayriresmî olarak kara listedeydi. Film 1949'da tamamen Londra'da gerçek mekânlarda çekildi. Dassin'in kurgu ve müzik için stüdyoya dönmesine izin verilmedi.
+
+Bir sonraki filmi, beş yıl sonra çektiği Fransız yapımı [Rififi](film:rififi-1955) (1955) oldu. Hırsızlardan César'ı da kendisi oynadı. Film ona Cannes'da yönetmenlik ödülü kazandırdı ve soygun filmi türünün biçimlenmesine katkı yaptı. İki film de arşivin [Film Noir (Kara Film)](collection:film-noir) koleksiyonunda.
+
+Rififi'nin ardından kendi soygun filmi [Topkapı](film:topkapi-1964) (1964) geldi. Yapımcısı ve yönetmeni olduğu filmi Fransa'da ve İstanbul'da, sonradan ikinci eşi olacak Melina Mercouri ve [Peter Ustinov](person:peter-ustinov)'la çekti. Kendisi de filmde kısa bir an Türk polisi olarak görünür. Daha önce Never on Sunday ile Oscar adaylıkları almıştı. 31 Mart 2008'de Atina'da öldü.

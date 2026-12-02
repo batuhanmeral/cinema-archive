@@ -1,0 +1,5 @@
+Percy Adlon was born in Munich on 1 June 1935. He read and edited literary programmes for radio, and in 1970 Bavarian television broadcast his first short. He made more than 150 documentaries, and his fiction films often centre on strong women.
+
+His first three features belong to the archive's [New German Cinema](movement:new-german-cinema) selection, and he wrote and directed each. [Céleste](film:celeste-1981) (1981), with [Eva Mattes](person:eva-mattes), follows Marcel Proust's last years through his relationship with his cook, Céleste Albaret. In [Last Five Days](film:last-five-days-1982) (1982) Lena Stolze plays Sophie Scholl; [Irm Hermann](person:irm-hermann) acts in it and in [The Swing](film:the-swing-1983) (1983).
+
+He co-wrote with Eleonore Adlon, produced and directed [Bagdad Cafe](film:bagdad-cafe-1987) (1987), in which Marianne Sägebrecht plays a German tourist stranded at CCH Pounder's motel in the Mojave Desert, with [Jack Palance](person:jack-palance). Akira Kurosawa named it among his hundred favourite films. Rosalie Goes Shopping and Salmonberries followed. He died in Los Angeles on 10 March 2024.

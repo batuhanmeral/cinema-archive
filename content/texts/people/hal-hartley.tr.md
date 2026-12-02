@@ -1,0 +1,5 @@
+Hal Hartley 3 Kasım 1959'da Lindenhurst'te doğdu. Resim okumak için Boston'da sanat okuluna gitti. 1980'e gelindiğinde New York'taki Purchase'ta sinema bölümüne geçmişti. Birlikte çalışmayı sürdürdüğü bazı oyuncu ve teknisyenlerle orada tanıştı.
+
+1980'lerin sonu ve 1990'larda çektiği bağımsız filmler, kuru bir mizahı felsefe konuşan karakterlerle birleştirir. Kendi senaryosundan çektiği ilk uzun metrajı [The Unbelievable Truth](film:the-unbelievable-truth-1990) (1990) filmini 1988'de çekti. Başrolde [Adrienne Shelly](person:adrienne-shelly) vardı, Shelly Trust'ta da başrolü oynadı. Filmlerinin müziğini çoğu zaman kendisi yapar, bazen Ned Rifle adını kullanır. Sonic Youth ve Yo La Tengo şarkılarına yer verir.
+
+İsa'nın milenyum eşiğinde geri dönüp Şeytan'la tartıştığı kara komedi [The Book of Life](film:the-book-of-life-1998) (1998), New York'ta baştan sona dijital videoyla çekildi. [Sarah Polley](person:sarah-polley)'nin İzlanda'da bir canavarla karşılaşan bir gazeteciyi oynadığı [No Such Thing](film:no-such-thing-2002) (2002) filminde senarist, yönetmen, yapımcı ve besteciydi. [James Urbaniak](person:james-urbaniak) iki filmde de oynuyor.

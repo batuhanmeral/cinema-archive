@@ -1,0 +1,5 @@
+Roger Vadim was born Roger Vadim Plemiannikov in Paris on 26 January 1928. He wrote and produced as well as directed, and he also wrote books, painted and acted from time to time. His best-known films are visually lavish and often erotic.
+
+He co-wrote and directed his first feature, [...And God Created Woman](film:and-god-created-woman-1956) (1956), with [Brigitte Bardot](person:brigitte-bardot), and he appears in it briefly as a friend on a bus. Blood and Roses (1960) and The Game Is Over (1966) followed.
+
+The producer Dino De Laurentiis wanted [Jane Fonda](person:jane-fonda) for [Barbarella](film:barbarella-1968) (1968), and she agreed on condition that Vadim direct it. He then directed her, with her brother Peter Fonda, in his segment of [Spirits of the Dead](film:spirits-of-the-dead-1968) (1968), alongside episodes by [Federico Fellini](person:federico-fellini) and [Louis Malle](person:louis-malle); Bardot has a part in it as well. In front of the camera he played Dr. Braun in [Ciao! Manhattan](film:ciao-manhattan-1973) (1973). He died in Paris on 11 February 2000.

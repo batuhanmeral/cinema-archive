@@ -16,7 +16,20 @@ type FilmIndexKey =
   | 'cinematographer'
   | 'composer'
 
-type MovementIndexKey = 'years' | 'country' | 'pioneers' | 'faces' | 'cinematography'
+export type PersonRoleKey =
+  'director' | 'writer' | 'producer' | 'cinematographer' | 'composer' | 'actor'
+
+type PersonIndexKey = 'born' | 'died' | 'country' | 'roles' | 'movements'
+
+type MovementIndexKey =
+  | 'years'
+  | 'country'
+  | 'pioneers'
+  | 'faces'
+  | 'cinematography'
+  | 'signature'
+  | 'influencedBy'
+  | 'influenced'
 
 export type SimilarReasonKey =
   'same-director' | 'same-movement' | 'same-collection' | 'shared-tag' | 'genre-decade'
@@ -48,7 +61,7 @@ export type Messages = {
   movement: {
     listTitle: string
     index: Record<MovementIndexKey, string>
-    sections: { directors: string; films: string }
+    sections: { story: string; directors: string; films: string }
     previous: string
     next: string
     filmCount: (n: number) => string
@@ -61,6 +74,28 @@ export type Messages = {
     all: string
     filmCount: (n: number) => string
   }
+  person: {
+    roles: Record<PersonRoleKey, string>
+    index: Record<PersonIndexKey, string>
+    about: string
+    films: string
+    columns: { number: string; film: string; role: string; genre: string; theme: string }
+    filmCount: (n: number) => string
+    born: (year: string) => string
+    similar: {
+      directors: string
+      actors: string
+      filmCount: (n: number) => string
+      reasons: {
+        movement: string
+        actor: (name: string) => string
+        composer: (name: string) => string
+        cinematographer: (name: string) => string
+        film: (title: string) => string
+        director: (name: string) => string
+      }
+    }
+  }
   home: {
     sections: { movements: string; collections: string; archive: string; directors: string }
     all: { movements: string; collections: string; archive: string; directors: string }
@@ -71,6 +106,12 @@ export type Messages = {
     nextFilm: string
   }
   rail: { previous: string; next: string }
+  directors: {
+    title: string
+    description: string
+    count: (n: number) => string
+    showMore: string
+  }
   archive: {
     title: string
     description: string
@@ -87,6 +128,8 @@ export type Messages = {
     close: string
   }
   search: {
+    directorLine: (films: number) => string
+    actorLine: (films: number) => string
     movementLine: (films: number) => string
     collectionLine: (films: number) => string
     filmLine: (year: number) => string
@@ -158,8 +201,11 @@ export const messages: Record<Locale, Messages> = {
         pioneers: 'Öncüler',
         faces: 'Yüzleri',
         cinematography: 'Görüntü',
+        signature: 'İmzası',
+        influencedBy: 'Etkilendikleri',
+        influenced: 'Etkiledikleri',
       },
-      sections: { directors: 'Yönetmenler', films: 'Filmler' },
+      sections: { story: 'Akımın hikâyesi', directors: 'Yönetmenler', films: 'Filmler' },
       previous: 'Önceki salon',
       next: 'Sonraki salon',
       filmCount: (n) => `${n} film`,
@@ -171,6 +217,41 @@ export const messages: Record<Locale, Messages> = {
       others: 'Diğer koleksiyonlar',
       all: 'Tüm koleksiyonlar',
       filmCount: (n) => `${n} film`,
+    },
+    person: {
+      roles: {
+        director: 'Yönetmen',
+        writer: 'Senaryo',
+        producer: 'Yapımcı',
+        cinematographer: 'Görüntü',
+        composer: 'Müzik',
+        actor: 'Oyuncu',
+      },
+      index: {
+        born: 'Doğum',
+        died: 'Ölüm',
+        country: 'Ülke',
+        roles: 'Görevleri',
+        movements: 'Akımlar',
+      },
+      about: 'Hakkında',
+      films: 'Filmleri',
+      columns: { number: 'Sıra', film: 'Film', role: 'Görevi', genre: 'Tür', theme: 'Tema' },
+      filmCount: (n) => `Arşivde ${count('tr', n)} film`,
+      born: (year) => `${year} doğumlu`,
+      similar: {
+        directors: 'Benzer yönetmenler',
+        actors: 'Benzer oyuncular',
+        filmCount: (n) => `${n} film`,
+        reasons: {
+          movement: 'Aynı akım',
+          actor: (name) => `Ortak oyuncu: ${name}`,
+          composer: (name) => `Ortak müzisyen: ${name}`,
+          cinematographer: (name) => `Ortak görüntü yönetmeni: ${name}`,
+          film: (title) => `Aynı film: ${title}`,
+          director: (name) => `Ortak yönetmen: ${name}`,
+        },
+      },
     },
     home: {
       sections: {
@@ -192,6 +273,12 @@ export const messages: Record<Locale, Messages> = {
       nextFilm: 'Sonraki film',
     },
     rail: { previous: 'Önceki', next: 'Sonraki' },
+    directors: {
+      title: 'Yönetmenler',
+      description: 'Sitedeki filmlerin bütün yönetmenleri, en çok filmi olandan başlayarak.',
+      count: (n) => `${count('tr', n)} yönetmen`,
+      showMore: 'Daha fazla göster',
+    },
     archive: {
       title: 'Arşiv',
       description: 'Sitedeki bütün filmler. Türe, temaya, ülkeye, yıla ve dile göre süzebilirsin.',
@@ -214,6 +301,8 @@ export const messages: Record<Locale, Messages> = {
       close: 'Kapat',
     },
     search: {
+      directorLine: (n) => `Yönetmen · ${count('tr', n)} film`,
+      actorLine: (n) => `Oyuncu · ${count('tr', n)} film`,
       movementLine: (n) => `Akım · ${count('tr', n)} film`,
       collectionLine: (n) => `Koleksiyon · ${count('tr', n)} film`,
       filmLine: (year) => `Film · ${year}`,
@@ -278,8 +367,11 @@ export const messages: Record<Locale, Messages> = {
         pioneers: 'Pioneers',
         faces: 'Faces',
         cinematography: 'Cinematography',
+        signature: 'Signature',
+        influencedBy: 'Influenced by',
+        influenced: 'Influenced',
       },
-      sections: { directors: 'Directors', films: 'Films' },
+      sections: { story: 'The story', directors: 'Directors', films: 'Films' },
       previous: 'Previous hall',
       next: 'Next hall',
       filmCount: (n) => (n === 1 ? '1 film' : `${n} films`),
@@ -297,6 +389,41 @@ export const messages: Record<Locale, Messages> = {
       others: 'Other collections',
       all: 'All collections',
       filmCount: (n) => (n === 1 ? '1 film' : `${n} films`),
+    },
+    person: {
+      roles: {
+        director: 'Director',
+        writer: 'Writer',
+        producer: 'Producer',
+        cinematographer: 'Cinematography',
+        composer: 'Music',
+        actor: 'Actor',
+      },
+      index: {
+        born: 'Born',
+        died: 'Died',
+        country: 'Country',
+        roles: 'Roles',
+        movements: 'Movements',
+      },
+      about: 'About',
+      films: 'Films',
+      columns: { number: 'No.', film: 'Film', role: 'Role', genre: 'Genre', theme: 'Theme' },
+      filmCount: (n) => `${count('en', n)} ${n === 1 ? 'film' : 'films'} in the archive`,
+      born: (year) => `born ${year}`,
+      similar: {
+        directors: 'Similar directors',
+        actors: 'Similar actors',
+        filmCount: (n) => (n === 1 ? '1 film' : `${n} films`),
+        reasons: {
+          movement: 'Same movement',
+          actor: (name) => `Shared actor: ${name}`,
+          composer: (name) => `Shared composer: ${name}`,
+          cinematographer: (name) => `Shared cinematographer: ${name}`,
+          film: (title) => `Same film: ${title}`,
+          director: (name) => `Shared director: ${name}`,
+        },
+      },
     },
     home: {
       sections: {
@@ -318,6 +445,12 @@ export const messages: Record<Locale, Messages> = {
       nextFilm: 'Next film',
     },
     rail: { previous: 'Previous', next: 'Next' },
+    directors: {
+      title: 'Directors',
+      description: 'Every director of the films on the site, starting with the most films.',
+      count: (n) => `${count('en', n)} ${n === 1 ? 'director' : 'directors'}`,
+      showMore: 'Show more',
+    },
     archive: {
       title: 'Archive',
       description: 'Every film on the site. Filter by genre, theme, country, year and language.',
@@ -347,6 +480,8 @@ export const messages: Record<Locale, Messages> = {
       close: 'Close',
     },
     search: {
+      directorLine: (n) => `Director · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
+      actorLine: (n) => `Actor · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
       movementLine: (n) => `Movement · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
       collectionLine: (n) => `Collection · ${count('en', n)} ${n === 1 ? 'film' : 'films'}`,
       filmLine: (year) => `Film · ${year}`,

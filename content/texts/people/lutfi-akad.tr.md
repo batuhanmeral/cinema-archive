@@ -1,0 +1,5 @@
+Lütfi Akad 2 Eylül 1916'da İstanbul'da doğdu. Jeanne d'Arc okulunda ve Galatasaray Lisesi'nde okudu, İstanbul İktisat ve Ticaret Yüksek Okulu'nda maliye eğitimi aldı. Sema Film şirketinde mali danışman olarak çalışırken tiyatro ve sinema üzerine yazılar yazdı.
+
+İlk filmi Vurun Kahpeye'yi 1949'da Halide Edib Adıvar'ın romanından uyarlayarak çekti ve "Yönetmenler Kuşağı"nın öncülerinden biri oldu. Arşivdeki üç filmi de [Yeşilçam Klasikleri](collection:yesilcam-classics) koleksiyonunda. [Vesikalı Yarim](film:my-prostitute-love-1968) (1968) filminde [Türkan Şoray](person:turkan-soray)'ı yönetti.
+
+Yazıp yönettiği 1970'ler üçlemesi [Gelin](film:the-bride-1973) (1973) ve [Düğün](film:the-wedding-1973) (1973) ile başladı, Diyet ile tamamlandı. İlk iki filmde [Hülya Koçyiğit](person:hulya-kocyigit) ve [Kamran Usluer](person:kamran-usluer) oynar. Ardından sinemadan çekilip televizyon için uyarlamalar yönetti, yirmi yıl Mimar Sinan Güzel Sanatlar Üniversitesi'nde ders verdi. 19 Kasım 2011'de, 95 yaşında İstanbul'da öldü.

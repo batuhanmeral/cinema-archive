@@ -1,0 +1,5 @@
+Lindsay Anderson was born in Bengaluru on 17 April 1923. He wrote film criticism, acted, and directed plays at the Royal Court and in the West End. He was one of the leading figures of the Free Cinema movement and the British New Wave, and of kitchen sink realism on stage and screen.
+
+His first feature, [This Sporting Life](film:this-sporting-life-1963) (1963), with [Richard Harris](person:richard-harris), was produced by Karel Reisz. [Malcolm McDowell](person:malcolm-mcdowell) then played Mick Travis in a satirical trilogy that began with [if....](film:if-1968) (1968), which Anderson also produced. Released soon after the protests of 1968, it won the Palme d'Or the following year.
+
+The third film, [Britannia Hospital](film:britannia-hospital-1982) (1982), borrowed from Hammer horror and the Carry On comedies. It came out during the conservative mood that followed the Falklands War, the British delegation walked out of its Cannes screening, and its failure with critics and audiences shook Anderson's confidence. He died in Angoulême on 30 August 1994.

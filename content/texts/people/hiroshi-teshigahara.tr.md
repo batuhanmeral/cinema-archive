@@ -1,0 +1,5 @@
+Hiroshi Teshigahara 28 Ocak 1927'de Tokyo'da doğdu. Babası, Japon çiçek düzenleme sanatı ikebananın bir okulunu kurmuştu. Tokyo'da sanat okulunu bitirdikten sonra belgesellerde çalıştı ve yazar Kōbō Abe'nin çevresindeki sanatçılara katıldı. Hayatı boyunca görsel sanatçı olarak da çalıştı.
+
+İlk uzun metrajı [Pitfall](film:pitfall-1962) (1962) dahil arşivdeki üç filminin de senaryosunu Abe yazdı, müziğinde besteci Toru Takemitsu çalıştı. Üçü de [Japon Yeni Dalgası](movement:japanese-new-wave) seçkisinde ve hepsinde [Hideo Kanze](person:hideo-kanze) oynuyor.
+
+[Kumların Kadını](film:woman-in-the-dunes-1964) (1964) Cannes'da Jüri Özel Ödülü'nü kazandı. Teshigahara festival için filmi 147 dakikadan 124 dakikaya indirmişti. Film yabancı dilde film Oscar'ına aday oldu, Teshigahara da yönetmenlik dalında aday gösterilen Asya kökenli ilk kişi oldu. Ardından başrolünde [Tatsuya Nakadai](person:tatsuya-nakadai)'nin oynadığı [Bir Başkasının Yüzü](film:the-face-of-another-1966) (1966) geldi. 14 Nisan 2001'de Tokyo'da öldü.

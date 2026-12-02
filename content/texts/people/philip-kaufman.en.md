@@ -1,0 +1,5 @@
+Philip Kaufman was born in Chicago on 23 October 1936. Double features were part of his childhood, and [William Friedkin](person:william-friedkin) was a school friend. On his travels he met the writer Anaïs Nin, whose affair with Henry Miller he later filmed.
+
+He wrote [The Outlaw Josey Wales](film:the-outlaw-josey-wales-1976) (1976) and began directing it in 1975, but after differences with its star, [Clint Eastwood](person:clint-eastwood), he was fired and Eastwood directed it himself. His remake of [Invasion of the Body Snatchers](film:invasion-of-the-body-snatchers-1978) (1978), with [Donald Sutherland](person:donald-sutherland), became his first box office hit and is in the archive's [Cyberpunk and Dystopia](collection:cyberpunk-and-dystopia) collection. He co-wrote and directed [The Wanderers](film:the-wanderers-1979) (1979).
+
+After The Unbearable Lightness of Being (1988) he wrote [Henry & June](film:henry-june-1990) (1990) with Rose Kaufman, about Henry Miller, June Miller and Nin in Paris in 1931; it was the first film to receive the NC-17 rating. He has directed fifteen films over nearly five decades, Quills (2000) among them.

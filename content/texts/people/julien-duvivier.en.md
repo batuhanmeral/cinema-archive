@@ -1,0 +1,5 @@
+Julien Duvivier was born in Lille on 8 October 1896. He began as an actor at the Théâtre de l'Odéon in 1916, and two years later at Gaumont he wrote and assisted directors including [Louis Feuillade](person:louis-feuillade). He directed his first film in 1919, and several of his films in the 1920s dealt with religious subjects.
+
+He first worked with [Jean Gabin](person:jean-gabin) on Maria Chapdelaine (1934), and Gabin leads all three of his films in the archive's [French Poetic Realism](movement:french-poetic-realism) selection. For [La Bandera](film:la-bandera-1935) (1935) he wrote the script with Charles Spaak, and he co-wrote [La Belle Équipe](film:la-belle-equipe-1936) (1936), in which [Charles Vanel](person:charles-vanel) also acts.
+
+[Pépé le Moko](film:pepe-le-moko-1937) (1937), written with Henri La Barthe and set among gangsters in the Casbah of Algiers, made Gabin an international star. The same year he made Un Carnet de Bal. His later films include The Little World of Don Camillo and Panique. He died in Paris on 29 October 1967.

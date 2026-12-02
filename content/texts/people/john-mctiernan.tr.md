@@ -1,0 +1,5 @@
+John McTiernan 8 Ocak 1951'de Albany'de doğdu. [Arnold Schwarzenegger](person:arnold-schwarzenegger), McTiernan'ın ilk uzun metrajında düşük bütçeyle kurduğu gerilimden etkilendi ve onu [Av](film:predator-1987) (1987) için tuttu. Film yaklaşık 15 milyon dolara mal oldu, ilk eleştiriler çoğunlukla olumsuzdu.
+
+28 milyon dolara çekilen [Zor Ölüm](film:die-hard-1988) (1988) dünya genelinde sinemalarda 140 milyon dolardan fazla hasılat yaptı ve dört devam filmi olan bir seriyi başlattı. İki film de arşivin [80'ler Aksiyon Klasikleri](collection:1980s-action-classics) koleksiyonunda. 1990'da The Hunt for Red October geldi.
+
+Schwarzenegger'le ikinci filmi olan [Son Muhteşem Kahraman](film:last-action-hero-1993) (1993) filminin yapımcısı ve yönetmeni oldu. [Shane Black](person:shane-black), Av'da oynadı ve Son Muhteşem Kahraman'ın senaryosunu ortak yazdı. 1999'da hem The Thomas Crown Affair hem The 13th Warrior gösterime girdi. 2000'lerin ortasında bir FBI müfettişine yalan söylediğini, ardından yalan yere tanıklığı kabul edince kariyeri durma noktasına geldi.

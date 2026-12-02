@@ -1,0 +1,5 @@
+Lilly Wachowski 29 Aralık 1967'de Chicago'da doğdu. Ablası [Lana Wachowski](person:lana-wachowski)'yle, ikisi de trans kadın olan kardeşler, kariyerlerinin büyük kısmında birlikte yazıp yönettiler. Ortak çalışmaları yapımcılığa ve Sense8 dizisi gibi televizyon işlerine de uzandı.
+
+Kardeşler ilk uzun metrajları [Tuhaf İlişkiler](film:bound-1996) (1996) filmini yazıp yönetti. Bu neo-noir arşivin [90'lar Bağımsız Suç Filmleri](collection:1990s-independent-crime) koleksiyonunda. [Matrix](film:the-matrix-1999) (1999) dört Oscar ve iki BAFTA kazandı, kardeşlere de yönetmenlik dalında Saturn Ödülü getirdi. 2003'te gösterime giren The Matrix Reloaded ve The Matrix Revolutions ile aynı dünyaya döndüler.
+
+Animasyon seçkisi [Animatrix](film:the-animatrix-2003) (2003) ile James McTeigue'nin yönettiği [V for Vendetta](film:v-for-vendetta-2006) (2006) filmlerini yazıp yapımcılığını üstlendiler. [Hugo Weaving](person:hugo-weaving) hem V for Vendetta'da hem Matrix'te oynar. [Hızlı Yarışcı](film:speed-racer-2008) (2008) filmini yazıp yönettiler ve yapımcılığını üstlendiler. Lilly daha sonra tek başına Work in Progress (2019) dizisinin bölümlerini yazıp yönetti.

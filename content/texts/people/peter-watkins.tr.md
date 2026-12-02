@@ -1,0 +1,5 @@
+Peter Watkins 29 Ekim 1935'te Norbiton'da doğdu. İlk oyunculuk denemesini Brecon'daki okulunun drama kulübünde yaptı, askerlikten sonra Kraliyet Dramatik Sanatlar Akademisi'nde okudu. İlk işleri arasında televizyon için kısa filmler ve reklamlar vardı.
+
+Culloden'da 1745 Jakobit ayaklanmasını oradaymış gibi çeken bir belgesel ekibinin gözünden anlattı. Bu filmin başarısı üzerine BBC ondan The Wednesday Play için [Savaş Oyunu](film:the-war-game-1966) (1966) filmini istedi. Britanya'ya varsayımsal bir nükleer saldırıyı anlatan filmi yazdı, yönetti ve yapımcılığını üstlendi. Film en iyi belgesel Oscar'ını kazandı.
+
+ABD'deki şiddetli siyasi çatışmayı anlatan ve Kent State katliamıyla aynı döneme denk gelen [Namlunun Ucunda: Ceza Parkı](film:punishment-park-1971) (1971) ile ressamı anlatan ve anlatıcılığını da yaptığı [Edvard Munch](film:edvard-munch-1974) (1974) filmlerini yazıp yönetti. Nükleer silahsızlanma üzerine on dört saatlik The Journey'yi çekti. [Komün (Paris, 1871)](film:la-commune-paris-1871-2003) (2003) filmini Agathe Bluysen'le yazdı. Ekim 2025'te Bourganeuf'te öldü.

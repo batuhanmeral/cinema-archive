@@ -1,0 +1,3 @@
+Tulsi Ramsay 1944'te Karaçi'de doğdu. Babası F. U. Ramsay'di. Hindistan sinemasında çalışan yedi Ramsay kardeşten biri olan Tulsi, Mumbai'nin Andheri semtinde kendi yapım şirketini yönetti. 1980'ler ve 1990'lar boyunca korku filmleri çekti.
+
+Arşivdeki en erken yönetmenlik kaydı 1972 yapımı [Do Gaz Zameen Ke Neeche](film:do-gaz-zameen-ke-neeche-1972). 1984'te [Purana Mandir](film:purana-mandir-1984) ve 1988'de [Veerana](film:veerana-1988) gösterime girdi. Ramsay televizyonda da korku türünde çalıştı. 1993'te The Zee Horror Show'u yönetti. Sinema için çektiği diğer filmler arasında Hotel, Tahkhana ve Bandh Darwaza da bulunuyor. Ramsay 2018'de Mumbai'de hayatını kaybetti.

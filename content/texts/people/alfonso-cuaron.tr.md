@@ -1,0 +1,5 @@
+Alfonso Cuarón 28 Kasım 1961'de Meksiko'da doğdu. Ulusal üniversitede felsefe ve sinema okudu. Görüntü yönetmeni Emmanuel Lubezki okul arkadaşıydı. Kardeşi Carlos da sinemacı oldu.
+
+Sinemalarda gösterilen ilk uzun metrajı romantik komedi Sólo con tu pareja'ydı (1991). Ardından A Little Princess ile Great Expectations'ı uyarladı. Carlos'la birlikte yazdığı ve yapımcılığını da üstlendiği [Ananı Da!](film:y-tu-mama-tambien-2001) (2001), Venedik'te senaryo ödülü aldı ve özgün senaryo dalında Oscar'a aday gösterildi.
+
+Serinin üçüncü filmi olan [Harry Potter ve Azkaban Tutsağı](film:harry-potter-and-the-prisoner-of-azkaban-2004) (2004), J. K. Rowling'in o güne kadarki filmler arasında en sevdiği oldu. P. D. James'in romanından uyarlanan [Son Umut](film:children-of-men-2006)'un (2006) senaryosunu da yazdı. Arşiv bu filmi [Siberpunk ve Distopya](collection:cyberpunk-and-dystopia) koleksiyonuna alıyor. Aynı yıl şirketi Esperanto Filmoj, [Guillermo del Toro](person:guillermo-del-toro)'nun üç Oscar kazanan [Pan'ın Labirenti](film:pan-s-labyrinth-2006) filminin yapımcıları arasındaydı.

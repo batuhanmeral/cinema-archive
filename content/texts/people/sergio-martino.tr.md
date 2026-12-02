@@ -1,0 +1,5 @@
+Sergio Martino 19 Temmuz 1938'de Roma'da doğdu. Yapımcı ağabeyi Luciano ilk işverenlerinden biriydi. Yönetmenliğe geçmeden önce The Whip and the Body'de [Mario Bava](person:mario-bava)'ya asistanlık yaptı. Sinemanın yanında televizyonda da çalıştı, yönetmenliğin yanında senaryo yazdı ve yapımcılık yaptı.
+
+En çok 1970'lerin başında, bazen yılda birden fazla çektiği giallolarla tanınır. Arşivdeki dört filmi de [Giallo](collection:giallo) koleksiyonunda. [Edwige Fenech](person:edwige-fenech) ve [Ivan Rassimov](person:ivan-rassimov) ilk üçünde oynar: [Yılan Ruhlu Kadın](film:the-strange-vice-of-mrs-wardh-1971) (1971), Martino'nun da kısa bir an göründüğü [Yılan Ruhlu Kadının Kâbusu](film:all-the-colours-of-the-dark-1972) (1972) ve [Gece Ziyaretçisi](film:your-vice-is-a-locked-room-and-only-i-have-the-key-1972) (1972).
+
+Başrolünde [Suzy Kendall](person:suzy-kendall)'ın oynadığı [I corpi presentano tracce di violenza carnale](film:torso-1973) (1973) filminin senaryosunu Ernesto Gastaldi'yle yazıp yönetti.

@@ -1,0 +1,5 @@
+Raoul Walsh 11 Mart 1887'de Manhattan'da Albert Edward Walsh adıyla doğdu. Kardeşi George sessiz sinema oyuncusu oldu. Raoul da oyunculuk yaptı, The Birth of a Nation'da (1915) John Wilkes Booth'u oynadı. Daha sonra Sinema Sanatları ve Bilimleri Akademisi'nin kurucu üyeleri arasında yer aldı.
+
+Douglas Fairbanks ve Anna May Wong'un oynadığı sessiz fantastik film [Bağdat Hırsızı](film:the-thief-of-bagdad-1924) (1924), arşivin [Sessiz Sinema Başyapıtları](collection:silent-cinema-masterpieces) koleksiyonunda. 1930'da geniş perde western The Big Trail'de [John Wayne](person:john-wayne)'e ilk başrolünü verdi, daha sonra James Cagney'li The Roaring Twenties'i çekti.
+
+[Robert Mitchum](person:robert-mitchum) ve [Teresa Wright](person:teresa-wright)'lı [Pursued](film:pursued-1947) (1947) ile Cagney ve [Virginia Mayo](person:virginia-mayo)'lu gangster filmi [Cehennem Alevi](film:white-heat-1949) (1949), arşivin [Film Noir (Kara Film)](collection:film-noir) koleksiyonunda yer alıyor. 31 Aralık 1980'de Simi Valley'de öldü.

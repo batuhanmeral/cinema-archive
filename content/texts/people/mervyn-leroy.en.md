@@ -1,0 +1,5 @@
+Mervyn LeRoy was born in San Francisco on 15 October 1900. In the 1930s he and Michael Curtiz were the two directors Warner Bros. relied on for quick, efficient work, and he made Little Caesar (1931) there.
+
+[I Am a Fugitive from a Chain Gang](film:i-am-a-fugitive-from-a-chain-gang-1932) (1932), with [Paul Muni](person:paul-muni) as the hunted James Allen, attacked the penal system of Georgia. The musical [Gold Diggers of 1933](film:gold-diggers-of-1933-1933) (1933), with [Joan Blondell](person:joan-blondell), shows the unemployment of First World War veterans and refers to the recent Bonus Army protests in Washington.
+
+In 1939 he moved to MGM as director and producer, and there he produced [The Wizard of Oz](film:the-wizard-of-oz-1939) (1939), directed by [Victor Fleming](person:victor-fleming). He directed [Waterloo Bridge](film:waterloo-bridge-1940) (1940), with [Vivien Leigh](person:vivien-leigh) and [Robert Taylor](person:robert-taylor), and later Quo Vadis (1951). He died in Beverly Hills on 13 September 1987.

@@ -1,0 +1,5 @@
+Patrice Chéreau was born in Lézigné on 2 November 1944. From 1966 he ran a public theatre in Sartrouville, and from 1982 the Théâtre Nanterre-Amandiers. In 1976 he staged the centenary Ring cycle at Bayreuth, and he went on directing opera to the end of his life. In France he was known above all for his theatre work.
+
+As an actor he played Camille Desmoulins in [Andrzej Wajda](person:andrzej-wajda)'s [Danton](film:danton-1983) (1983). The same year he co-wrote with Hervé Guibert and directed [The Wounded Man](film:the-wounded-man-1983), with [Jean-Hugues Anglade](person:jean-hugues-anglade), who also acts in [Queen Margot](film:queen-margot-1994) (1994). Chéreau co-wrote Queen Margot as well, and it won two Césars.
+
+[Intimacy](film:intimacy-2001) (2001), made in English and written with Anne-Louise Trividic, won the Golden Bear in Berlin and is in the archive's [New French Extremity](movement:new-french-extremity) selection. Over his career he won almost twenty film awards, the Cannes Jury Prize among them. He chaired the Cannes jury in 2003 and died in Clichy on 7 October 2013.

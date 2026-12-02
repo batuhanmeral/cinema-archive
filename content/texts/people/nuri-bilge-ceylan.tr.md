@@ -1,0 +1,5 @@
+Nuri Bilge Ceylan 26 Ocak 1959'da İstanbul'da doğdu, ziraat mühendisi babasının memleketi Yenice'de büyüdü. İstanbul'da kimya okudu, ardından Boğaziçi Üniversitesi'nde elektrik mühendisliğine geçti. Fotoğrafları orada dikkat çekmeye başladı.
+
+Arşivdeki dört filmi de [Yeni Türk Sineması](movement:new-turkish-cinema) seçkisinde. İlk uzun metrajı [Kasaba](film:the-small-town-1997) (1997) filmini yazdı, çekti ve yönetti. Berlin'de gösterilen film, taşra üçlemesi denen dizinin ilki oldu. Berlin'de yarışan [Mayıs Sıkıntısı](film:clouds-of-may-1999) (1999) filminde başrollerden birini babası Emin Ceylan oynar.
+
+Üçleme, yapımcılığını da üstlendiği [Uzak](film:distant-2002) (2002) ile kapandı. Film Cannes'da Büyük Ödül'ü kazandı, iki başrol oyuncusu Muzaffer Özdemir ve [Mehmet Emin Toprak](person:mehmet-emin-toprak) en iyi erkek oyuncu ödülünü paylaştı. Toprak çekimlerden kısa süre sonra ölmüştü. Cannes'da FIPRESCI ödülü alan [İklimler](film:climates-2006) (2006) filminde eşi Ebru Ceylan'la birlikte oynar. 2014'te Kış Uykusu ile Altın Palmiye'yi kazandı.

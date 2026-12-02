@@ -1,0 +1,5 @@
+Michelangelo Antonioni was born in Ferrara on 29 September 1912. He worked as an editor and wrote short stories, and in 1943 he went to France to assist [Marcel Carné](person:marcel-carne) on Les Visiteurs du soir. The same year he began a series of short films with [People of the Po Valley](film:people-of-the-po-valley-1947), about poor fishermen on the river; it came out in 1947 and is in the archive's [Italian Neorealism](movement:italian-neorealism) selection.
+
+He co-wrote and directed [L'Avventura](film:l-avventura-1960) (1960), his first international success and the first of three films about estrangement, followed by La Notte and L'Eclisse.
+
+He wrote [Blow-Up](film:blow-up-1966) (1966) with Tonino Guerra and made it in English; it won the top prize at Cannes. A project in the Amazon collapsed when Carlo Ponti withdrew, and its leads, [Jack Nicholson](person:jack-nicholson) and [Maria Schneider](person:maria-schneider), went on to make [The Passenger](film:the-passenger-1975) (1975), written with Mark Peploe and Peter Wollen. Critics praised it, but it did poorly at the box office. He died in Rome on 30 July 2007.

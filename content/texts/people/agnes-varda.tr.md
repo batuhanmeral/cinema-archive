@@ -1,0 +1,5 @@
+Agnès Varda 30 Mayıs 1928'de Brüksel'in Ixelles semtinde Arlette adıyla doğdu. Ailesi 1940'ta Belçika'dan ayrılıp annesinin memleketi olan Fransız liman kenti Sète'e yerleşti. Savaş yıllarının bir bölümünü orada bir teknede geçirdi. On sekiz yaşında adını resmen Agnès olarak değiştirdi.
+
+Paris'e bir müzede çalışmak niyetiyle gitti. École du Louvre'da sanat tarihi okuduktan sonra fotoğrafçılığı seçti. İlk uzun metraj filmi La Pointe Courte 1955'te gösterime girdi. Kariyeri boyunca belgesel ile kurmaca arasında gidip geldi.
+
+Arşivin [Fransız Yeni Dalgası](movement:french-new-wave) seçkisindeki iki filminin, [Beşten Yediye Cléo](film:cleo-from-5-to-7-1962) (1962) ve [Mutluluk](film:happiness-1965) (1965), hem senaryosunu yazdı hem de yönetti. Kızı Rosalie'nin babası Antoine Bourseiller, Cléo'da oynadı. Yine kendi yazdığı [Kung-Fu Master!](film:kung-fu-master-1988) (1988) filminde oğlu Mathieu Demy rol aldı. 2015'te Cannes'da onursal Altın Palmiye'yi alan ilk kadın yönetmen oldu. 29 Mart 2019'da Paris'te öldü.

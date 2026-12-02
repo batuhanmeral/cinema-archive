@@ -1,0 +1,5 @@
+Bernardo Bertolucci was born in Parma on 16 March 1941. His father Attilio was a poet and film critic. Bernardo began writing in his teens, and his first book won the Viareggio prize before he turned to film.
+
+He learned his trade under [Pier Paolo Pasolini](person:pier-paolo-pasolini) and directed his first film at twenty-two. Before the Revolution followed. He co-wrote and directed [The Spider's Stratagem](film:the-spider-s-stratagem-1970) (1970) and [The Conformist](film:the-conformist-1971) (1971), an adaptation of Alberto Moravia's novel set around a fascist plot to kill a leftist professor in Paris. The Conformist brought him an Oscar nomination for its screenplay and is in the archive's [Neo-Noir](collection:neo-noir) collection.
+
+[Last Tango in Paris](film:last-tango-in-paris-1972) (1972), with [Marlon Brando](person:marlon-brando), drew controversy for its rape scene; [Maria Schneider](person:maria-schneider) later said she had not been told about it until just before it was shot. With The Last Emperor (1987) he became the first Italian to win the Oscar for directing. He died in Rome in November 2018.

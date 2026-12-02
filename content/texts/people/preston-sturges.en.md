@@ -1,0 +1,5 @@
+Preston Sturges was born Edmund Preston Biden in Chicago on 29 August 1898. He wrote plays and worked as an inventor, and he was already making a living as a screenwriter when, in 1939, he sold Paramount his script for [The Great McGinty](film:the-great-mcginty-1940) for ten dollars on condition that he direct it. The film brought him the first Oscar ever given for original screenplay.
+
+He is counted as the first Hollywood screenwriter to succeed as the director of his own scripts. He wrote and directed [The Lady Eve](film:the-lady-eve-1941) and [Sullivan's Travels](film:sullivan-s-travels-1941), both from 1941; the second is in the archive's [Classic Hollywood](collection:classic-hollywood) collection. In 1942 he produced [René Clair](person:rene-clair)'s [I Married a Witch](film:i-married-a-witch-1942).
+
+He wrote, produced and directed [Hail the Conquering Hero](film:hail-the-conquering-hero-1944) (1944), which with The Miracle of Morgan's Creek brought him two screenplay nominations in the same year. [William Demarest](person:william-demarest) acts in four of his films in the archive. Sturges died in New York City on 6 August 1959.

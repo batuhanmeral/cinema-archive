@@ -1,0 +1,5 @@
+Stephen Frears 20 Haziran 1941'de Leicester'da doğdu. Sinemanın yanında İngiliz televizyonunda da çalıştı. Filmleri çoğunlukla gerçek hikâyeleri anlatır ya da toplumsal sınıfın belirli insanları nasıl biçimlendirdiğini izler.
+
+[Anjelica Huston](person:anjelica-huston), [John Cusack](person:john-cusack) ve Annette Bening'li neo-noir [Yasak İlişkiler](film:the-grifters-1990) (1990), ona ilk yönetmenlik Oscar adaylığını getirdi. Film arşivin [Neo-Noir](collection:neo-noir) ve [Gangster ve Soygun Destanları](collection:gangster-and-heist-epics) koleksiyonlarında. Cusack on yıl sonra [Sensiz Olmaz](film:high-fidelity-2000) (2000) filminde başrolü oynadı.
+
+[Kirli Tatlı Şeyler](film:dirty-pretty-things-2002) (2002), Londra'da yaşayan iki göçmeni anlatır. The Queen (2006) ona ikinci Oscar adaylığını getirdi. 2008'de The Daily Telegraph onu İngiliz kültüründeki en etkili yüz kişi arasında saydı. Fransa 2009'da ona Sanat ve Edebiyat Nişanı'nın komutan rütbesini verdi, 2023'te şövalye unvanı aldı.

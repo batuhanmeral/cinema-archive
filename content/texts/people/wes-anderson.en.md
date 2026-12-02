@@ -1,0 +1,5 @@
+Wes Anderson was born in Houston on 1 May 1969, the second of three brothers; the youngest, Eric Chase Anderson, later made paintings and designs for his films. He went to St. John's School in Houston, which he later used as a main location in [Rushmore](film:rushmore-1998).
+
+His first feature, [Bottle Rocket](film:bottle-rocket-1996) (1996), grew out of a short of the same name that he made with Luke and [Owen Wilson](person:owen-wilson), and he wrote both features with Owen. [Luke Wilson](person:luke-wilson) and Owen Wilson act in all three of his films in the archive. Rushmore (1998), with [Bill Murray](person:bill-murray), was later added to the National Film Registry.
+
+He wrote [The Royal Tenenbaums](film:the-royal-tenenbaums-2001) (2001) with Owen Wilson and produced and directed it, with [Gene Hackman](person:gene-hackman) and [Anjelica Huston](person:anjelica-huston); the script was nominated for an Oscar. His films often deal with grief, the end of innocence and troubled families, played by large ensembles.

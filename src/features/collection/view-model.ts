@@ -31,6 +31,7 @@ export type CollectionView = {
   meta: string
   heroImage: string | null
   tileImage: string | null
+  description: string | null
   rows: CollectionRow[]
   others: OtherCollection[]
 }
@@ -41,6 +42,8 @@ export type CollectionViewContext = {
   genres: Map<number, Genre>
   themes: Map<number, Theme>
   collections: Collection[]
+  // content/texts/collections.json'daki kısa açıklama; yoksa hero yalnızca künyeyi gösterir.
+  description?: string | null
 }
 
 const META_SEPARATOR = ' · '
@@ -160,6 +163,7 @@ export function buildCollectionView(
     meta: collectionMeta(collection, films, locale),
     heroImage: heroPoster(films, locale),
     tileImage: tileBackdrop(films),
+    description: ctx.description ?? null,
     rows: films.map((film, i) => row(film, i + 1, locale, ctx)),
     others: nextCollections(collection, ctx.collections).map((c) => otherTile(c, locale, ctx)),
   }

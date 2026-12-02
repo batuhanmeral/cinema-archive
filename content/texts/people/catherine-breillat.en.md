@@ -1,0 +1,5 @@
+Catherine Breillat was born in Bressuire on 13 July 1948 and grew up in Niort, where she spent time in the town library. At twelve she saw [Ingmar Bergman](person:ingmar-bergman)'s Sawdust and Tinsel and decided to write and make films.
+
+Her first screen role was a young dressmaker in [Bernardo Bertolucci](person:bernardo-bertolucci)'s [Last Tango in Paris](film:last-tango-in-paris-1972) (1972). She kept writing for other directors, among them [Maurice Pialat](person:maurice-pialat), for whom she co-wrote [Police](film:police-1985) (1985). She has also published novels and taught at the European Graduate School.
+
+She wrote and directed the three films the archive places in its [New French Extremity](movement:new-french-extremity) selection. [Romance](film:romance-1999) (1999), shot by Yorgos Arvanitis, caused a scandal for its unsimulated sex scenes with the pornographic actor Rocco Siffredi. [Fat Girl](film:fat-girl-2001) (2001) followed, then [Anatomy of Hell](film:anatomy-of-hell-2004) (2004), which she also narrates.

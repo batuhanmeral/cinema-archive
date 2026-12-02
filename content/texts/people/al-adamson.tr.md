@@ -1,0 +1,5 @@
+Al Adamson 25 Temmuz 1929'da Hollywood'da, sessiz sinema oyuncuları Victor Adamson ile Dolores Booth'un oğlu olarak doğdu. Babası Denver Dixon ve Art Mix adlarıyla oynuyordu. Adamson çocukken babasının Desert Mesa filminde rol aldı, daha sonra Halfway to Hell'in çekiminde ona yardım etti.
+
+Sam Sherman'la birlikte Independent-International Pictures şirketini kurdu. Yönettiği 33 uzun metrajın çoğu bu şirketten çıktı. [Horror of the Blood Monsters](film:horror-of-the-blood-monsters-1970) (1970), çizer Neal Adams'ın hazırladığı afişle açık hava sinemalarına satıldı. Adamson bu filmde adı geçmeyen bir vampir rolünde de göründü. 1971'de [Brain of Blood](film:brain-of-blood-1971) ve [Dracula vs. Frankenstein](film:dracula-vs-frankenstein-1971) filmlerinin hem yapımcısı hem yönetmeni oldu. İşlettiği gece kulübü Psycho-A-Go-Go'da çekim mekânı olarak kullanıldı. Eşi, şarkıcı ve oyuncu Regina Carrol, filmlerinin çoğunda yer aldı.
+
+1980'lerin başında sinemayı bırakıp emlak işine geçti. 1995'te Indio'daki evinde çalışması için tuttuğu bir müteahhit tarafından öldürüldü.

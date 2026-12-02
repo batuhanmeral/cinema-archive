@@ -1,0 +1,5 @@
+Volker Schlöndorff 31 Mart 1939'da Wiesbaden'da doğdu. 1956'da Paris'e taşındı, sinema okuluna giderken Sorbonne'da siyaset bilimi okudu. [Louis Malle](person:louis-malle) onu 1960'ta Zazie in the Metro'da asistan olarak çalıştırdı.
+
+İlk uzun metrajı için Almanya'ya döndü. Robert Musil'in romanından uyarladığı ve yapımcılığını Malle'ın üstlendiği [Der junge Törless](film:young-torless-1966) (1966) ilk gösterimini Cannes'da yaptı. Arşivdeki dört filmi de [Yeni Alman Sineması](movement:new-german-cinema) seçkisinde. [Die verlorene Ehre der Katharina Blum](film:the-lost-honor-of-katharina-blum-1975) (1975) filmini o dönem eşi olan [Margarethe von Trotta](person:margarethe-von-trotta)'yla birlikte yazıp yönetti. Film akımın ilk gişe başarısı oldu.
+
+Ortak film [Deutschland im Herbst](film:germany-in-autumn-1978) (1978) yönetmenleri arasında yer aldı. Günter Grass'ın romanından uyarladığı [Teneke Trampet](film:the-tin-drum-1979) (1979), Altın Palmiye'yi ve yabancı dilde film Oscar'ını kazandı. [Angela Winkler](person:angela-winkler), [Mario Adorf](person:mario-adorf) ve [Heinz Bennent](person:heinz-bennent) buradaki son üç filminde oynar.

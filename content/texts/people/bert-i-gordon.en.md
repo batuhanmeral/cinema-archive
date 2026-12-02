@@ -1,0 +1,5 @@
+Bert I. Gordon was born in Kenosha on 24 September 1922. His aunt gave him a camera for his thirteenth birthday, and he shot home movies on 16 mm. After the war he and his wife made television commercials. His first feature, King Dinosaur, came out in 1955.
+
+Most of his films are about giant creatures, and he made the effects himself, using rear projection to put actors and monsters in one shot. Forrest J Ackerman nicknamed him Mr. B.I.G., after his initials and the size of his animals.
+
+In 1957 he began a long run of work for American International Pictures with [The Amazing Colossal Man](film:the-amazing-colossal-man-1957), which he co-wrote, produced and directed. Its sequel, [War of the Colossal Beast](film:war-of-the-colossal-beast-1958), followed in 1958; both are in the archive's [1950s B-Movie Science Fiction](collection:1950s-b-movie-science-fiction) collection and were later shown on Mystery Science Theater 3000. He produced and directed [Empire of the Ants](film:empire-of-the-ants-1977) (1977). He died in Los Angeles on 8 March 2023, aged 100.

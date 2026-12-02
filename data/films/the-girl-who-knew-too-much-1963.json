@@ -1,0 +1,201 @@
+{
+  "tmdbId": 28041,
+  "slug": "the-girl-who-knew-too-much-1963",
+  "year": 1963,
+  "runtime": 86,
+  "originalTitle": "La ragazza che sapeva troppo",
+  "title": {
+    "en": "The Girl Who Knew Too Much",
+    "tr": "La ragazza che sapeva troppo"
+  },
+  "overview": {
+    "en": "A tourist witnesses a murder and finds herself caught up in a series of bloody killings.",
+    "tr": null
+  },
+  "poster": {
+    "tr": "/9vYcrXLAnD04FE3E4tGn8eDJeHG.jpg",
+    "en": "/14z6WFMEoFdVEKhEGJQuGk9vU8q.jpg"
+  },
+  "backdrops": [
+    "/xrlPtKkfDjgQcL8CCOZkh56mosz.jpg",
+    "/ucXVixF6xE4IsJQPC6PfVn3rolJ.jpg",
+    "/x94w01e9g5mdePRSarVs42qNJrD.jpg",
+    "/d7T4H4j68JOQEChO3CA9o2IeF38.jpg",
+    "/3vzBrlYwrA8tHN192BzblMAuFUx.jpg",
+    "/iFTgwLjQMhH0VttGO6eDx6nFogy.jpg",
+    "/jlpDRlYgPtBQoHohPdFS8vpH4gQ.jpg",
+    "/y2prqWCLC8392nHQT6rHCvzsZ6O.jpg",
+    "/pFSxc0lSg5nahGIu8EA2lHQJc0w.jpg"
+  ],
+  "trailerKey": "YdD1JreD4H8",
+  "genreIds": [
+    27,
+    53,
+    9648
+  ],
+  "keywordIds": [
+    588,
+    131,
+    5340,
+    5159,
+    9826,
+    10776,
+    10714,
+    361094
+  ],
+  "countries": [
+    "IT"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "Galatea Film",
+    "Coronet s.r.l."
+  ],
+  "crew": [
+    {
+      "personId": 25826,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 25826,
+      "job": "director"
+    },
+    {
+      "personId": 50788,
+      "job": "composer"
+    },
+    {
+      "personId": 25316,
+      "job": "writer"
+    },
+    {
+      "personId": 49450,
+      "job": "writer"
+    },
+    {
+      "personId": 99439,
+      "job": "writer"
+    },
+    {
+      "personId": 99440,
+      "job": "writer"
+    },
+    {
+      "personId": 99437,
+      "job": "writer"
+    },
+    {
+      "personId": 25826,
+      "job": "writer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 11163,
+      "character": "Dr. Marcello Bassi",
+      "order": 0
+    },
+    {
+      "personId": 45283,
+      "character": "Nora Davis",
+      "order": 1
+    },
+    {
+      "personId": 24499,
+      "character": "Laura Craven-Torrani",
+      "order": 2
+    },
+    {
+      "personId": 99443,
+      "character": "Andrea Landini",
+      "order": 3
+    },
+    {
+      "personId": 99444,
+      "character": "Inspector",
+      "order": 4
+    },
+    {
+      "personId": 32675,
+      "character": "Albergo Stelletta",
+      "order": 5
+    },
+    {
+      "personId": 99445,
+      "character": "De Vico / Paccini",
+      "order": 6
+    },
+    {
+      "personId": 98509,
+      "character": "Dr. Facchetti",
+      "order": 7
+    },
+    {
+      "personId": 99446,
+      "character": "Professor Torrani",
+      "order": 8
+    },
+    {
+      "personId": 98791,
+      "character": "Priest (uncredited)",
+      "order": 9
+    },
+    {
+      "personId": 51741,
+      "character": "Arresting Officer at Airport (uncredited)",
+      "order": 10
+    },
+    {
+      "personId": 1575396,
+      "character": "Dr Alessi",
+      "order": 11
+    },
+    {
+      "personId": 2503517,
+      "character": "Murder Victim",
+      "order": 12
+    },
+    {
+      "personId": 49897,
+      "character": "Nurse",
+      "order": 13
+    },
+    {
+      "personId": 1770961,
+      "character": "Policeman",
+      "order": 14
+    },
+    {
+      "personId": 2503519,
+      "character": "Torrani's Maid",
+      "order": 15
+    },
+    {
+      "personId": 25826,
+      "character": "Uncle Augusto",
+      "order": 16
+    },
+    {
+      "personId": 2503521,
+      "character": "Ethel Windell Batocci",
+      "order": 17
+    },
+    {
+      "personId": 592632,
+      "character": "Woman in Sguattera Restaurant",
+      "order": 18
+    },
+    {
+      "personId": 1173409,
+      "character": "",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 201,
+  "sources": [
+    "collection:giallo"
+  ]
+}

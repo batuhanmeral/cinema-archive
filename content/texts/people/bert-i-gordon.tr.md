@@ -1,0 +1,5 @@
+Bert I. Gordon 24 Eylül 1922'de Kenosha'da doğdu. On üçüncü doğum gününde teyzesi ona bir kamera hediye etti, o da 16 milimetrelik ev filmleri çekti. Savaştan sonra eşiyle birlikte televizyon reklamları yaptı. İlk uzun metrajı King Dinosaur 1955'te gösterildi.
+
+Filmlerinin çoğu dev yaratıklar üzerinedir. Efektleri kendisi yaptı, oyuncularla canavarları arka projeksiyonla aynı karede buluşturdu. Forrest J Ackerman, baş harflerine ve hayvanlarının boyutuna gönderme yaparak ona Mr. B.I.G. lakabını taktı.
+
+1957'de American International Pictures için uzun sürecek çalışmasına, senaryosunu ortak yazdığı, yapımcısı ve yönetmeni olduğu [The Amazing Colossal Man](film:the-amazing-colossal-man-1957) ile başladı. Devam filmi [War of the Colossal Beast](film:war-of-the-colossal-beast-1958) 1958'de geldi. İki film de arşivin [50'lerin "B-Tipi" Bilimkurguları](collection:1950s-b-movie-science-fiction) koleksiyonunda yer alıyor ve sonradan Mystery Science Theater 3000'de gösterildi. [Empire of the Ants](film:empire-of-the-ants-1977) (1977) filminin yapımcısı ve yönetmeni oldu. 8 Mart 2023'te, 100 yaşında Los Angeles'ta öldü.

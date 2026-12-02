@@ -1,0 +1,5 @@
+Park Chan-wook 23 Ağustos 1963'te Seul'de doğdu, yönetmenlikten önce sinema eleştirmenliği yaptı. 1990'larda çektiği ilk iki uzun metrajı büyük ölçüde reddeder. Üçüncü filmi Joint Security Area (2000), o güne kadar Güney Kore'nin en çok hasılat yapan filmi oldu. Park bu filmi ilk filmi saymayı tercih eder.
+
+Bu başarı ona İntikam üçlemesi diye anılan filmleri yapma özgürlüğü verdi. Senaryosunu ortak yazıp yönettiği [Haklı İntikam](film:sympathy-for-mr-vengeance-2002) (2002) para kaybettirdi ve eleştirmenleri ikiye böldü. Yine ortak yazdığı [İhtiyar Delikanlı](film:oldboy-2003) (2003) eleştirmenlerden ve seyirciden ilgi gördü ve onu Kore dışında tanınır yaptı. Lady Vengeance (2005) üçlemeyi kapattı.
+
+Arada [Fruit Chan](person:fruit-chan) ve [Takashi Miike](person:takashi-miike)'nin bölümleriyle birlikte [Three... Extremes](film:three-extremes-2004) (2004) için bir bölüm yazıp yönetti. Sonraki filmleri arasında BAFTA kazanan The Handmaiden (2016) ve ona Cannes'da yönetmenlik ödülü getiren Decision to Leave (2022) var.

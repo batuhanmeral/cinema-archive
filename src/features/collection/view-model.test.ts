@@ -130,10 +130,8 @@ describe('buildCollectionView', () => {
     expect(view.rows[1]?.overview).toBe('Bir rehber iki adamı Bölge’nin içine götürür.')
   })
 
-  it('links directors without prefetch and genres and themes with it', () => {
-    expect(view.rows[0]?.directors).toEqual([
-      { text: 'Mario Bava', href: '/person/mario-bava', prefetch: false },
-    ])
+  it('links directors, genres and themes', () => {
+    expect(view.rows[0]?.directors).toEqual([{ text: 'Mario Bava', href: '/person/mario-bava' }])
     expect(view.rows[2]?.directors).toEqual([{ text: 'Dario Argento' }])
     expect(view.rows[2]?.genres).toEqual([{ text: 'Gerilim', href: '/archive?genre=53' }])
     expect(view.rows[2]?.themes).toEqual([{ text: 'tanık', href: '/archive?theme=10' }])
@@ -183,5 +181,16 @@ describe('buildCollectionView', () => {
   it('never lists the collection itself', () => {
     const two = [GIALLO, OTHERS[0]!]
     expect(buildCollectionView(GIALLO, 'tr', context(two)).others).toHaveLength(1)
+  })
+})
+
+describe('buildCollectionView description', () => {
+  it('passes the description text through', () => {
+    const view = buildCollectionView(GIALLO, 'tr', { ...context(), description: 'Kısa açıklama.' })
+    expect(view.description).toBe('Kısa açıklama.')
+  })
+
+  it('is null without a description', () => {
+    expect(buildCollectionView(GIALLO, 'tr', context()).description).toBeNull()
   })
 })

@@ -1,0 +1,5 @@
+Derek Jarman 31 Ocak 1942'de Londra'da doğdu. King's College London'da İngiliz edebiyatı, tarih ve sanat tarihi okudu, ardından Slade'de dört yıl resim eğitimi aldı. 1960'ların sonunda sahne ve sinema tasarımına geçti. 1971'de [Ken Russell](person:ken-russell)'ın [The Devils](film:the-devils-1971) filminde çalıştı.
+
+[Paul Humfress](person:paul-humfress)'le birlikte yönettiği ilk uzun metrajı [Sebastiane](film:sebastiane-1976) (1976), Aziz Sebastian'ın şehitliğini Latince anlatır. Film ilk gösterimini Locarno'da yaptı, ardından Londra'daki Gate Cinema'da kalabalık seyirciyle gösterildi. Punk figürü Jordan'la tanışması [Jubilee](film:jubilee-1978) (1978) filmine yol açtı. Filmde I. Elizabeth zamanda ileri giderek harabeye dönmüş bir İngiltere'ye düşer. Adam and the Ants ve the Slits de filmde görünür.
+
+Aynı yıl Ron Peck'in [Nighthawks](film:nighthawks-1978) filminde oynadı. İtalyan ressamın hayatını anlatan [Caravaggio](film:caravaggio-1986) (1986) filmini yazıp yönetti, sonra Edward II'yi (1991) çekti. 19 Şubat 1994'te Londra'daki St Bartholomew's Hastanesi'nde öldü.

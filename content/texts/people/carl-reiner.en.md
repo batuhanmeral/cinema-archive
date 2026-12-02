@@ -1,0 +1,5 @@
+Carl Reiner was born in the Bronx on 20 March 1922. At sixteen he was repairing sewing machines for a living when his brother Charles told him about a free drama workshop, and he later traced his change of career to that tip.
+
+In the 1950s he wrote sketches for Sid Caesar's television shows and performed in them, alongside the writers [Mel Brooks](person:mel-brooks) and Neil Simon. With Brooks he went on to record a series of comedy albums. His work brought him eleven Emmys and the Mark Twain Prize. He directed [Where's Poppa?](film:where-s-poppa-1970) in 1970.
+
+He directed [Steve Martin](person:steve-martin)'s first film, The Jerk (1979), and then wrote with him and directed [Dead Men Don't Wear Plaid](film:dead-men-don-t-wear-plaid-1982) (1982), in which Reiner also plays two parts, and [The Man with Two Brains](film:the-man-with-two-brains-1983) (1983). He acted for [Burt Reynolds](person:burt-reynolds) in [The End](film:the-end-1978) (1978) and played Saul Bloom in [Steven Soderbergh](person:steven-soderbergh)'s [Ocean's Eleven](film:ocean-s-eleven-2001) (2001). He died in Beverly Hills on 29 June 2020.

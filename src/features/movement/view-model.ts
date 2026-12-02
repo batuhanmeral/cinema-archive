@@ -5,11 +5,20 @@ import { countryName } from '@/lib/i18n/display-names'
 import type { Locale } from '@/lib/i18n/locale'
 import { messages, type Messages } from '@/lib/i18n/messages'
 import { filmHref, movementHref, personHref } from '@/lib/i18n/routes'
+import type { Block, Inline, MovementText } from '@/lib/texts/parse'
 import { archiveLink, personLink, type LinkItem } from '@/lib/link-items'
 
 export type MovementIndexKey = keyof Messages['movement']['index']
 
-export type MovementIndexRow = { key: MovementIndexKey; label: string; items: LinkItem[] }
+// Yazı satırları (İmzası, Etkilendikleri, Etkiledikleri) bağlantılı metin taşır; künye değerleri `items`.
+export type MovementIndexRow = {
+  key: MovementIndexKey
+  label: string
+  items: LinkItem[]
+  inlines?: Inline[]
+}
+
+export type MovementStoryView = { lead: Inline[]; blocks: Block[] }
 
 export type DirectorCard = { name: string; href?: string; profilePath: string | null; note: string }
 
@@ -34,6 +43,7 @@ export type MovementView = {
   meta: string
   heroImage: string | null
   stripImage: string | null
+  story: MovementStoryView | null
   index: MovementIndexRow[]
   directors: DirectorCard[]
   films: MovementFilmCard[]
@@ -45,6 +55,8 @@ export type MovementViewContext = {
   films: (id: number) => Film | undefined
   people: Map<number, Person>
   movements: Movement[]
+  // Yazılı tarih; yoksa sayfa yalnızca künye bandıyla çıkar.
+  text?: MovementText | null
 }
 
 const META_SEPARATOR = ' · '
@@ -162,9 +174,26 @@ function buildIndex(
     ['faces', toLinks(faces)],
     ['cinematography', toLinks(cinematographers)],
   ]
-  return rows
+  const computed = rows
     .filter(([, items]) => items.length > 0)
     .map(([key, items]) => ({ key, label: labels[key], items }))
+  return [...computed, ...textRows(ctx.text, labels)]
+}
+
+function textRows(
+  text: MovementText | null | undefined,
+  labels: Messages['movement']['index'],
+): MovementIndexRow[] {
+  if (!text) return []
+  // Etkilendikleri ve Etkiledikleri isteğe bağlıdır; yazılmamış satır künyede çıkmaz.
+  const rows: [MovementIndexKey, Inline[] | null][] = [
+    ['signature', text.signature],
+    ['influencedBy', text.influencedBy],
+    ['influenced', text.influenced],
+  ]
+  return rows
+    .filter((row): row is [MovementIndexKey, Inline[]] => (row[1]?.length ?? 0) > 0)
+    .map(([key, inlines]) => ({ key, label: labels[key], items: [], inlines }))
 }
 
 function directorCard({ person, films }: Ranked, locale: Locale): DirectorCard {
@@ -225,6 +254,7 @@ export function buildMovementView(
     meta: movementMeta(movement, locale, { films: films.length, directors: directors.length }),
     heroImage: hero,
     stripImage: strip,
+    story: ctx.text ? { lead: ctx.text.lead, blocks: ctx.text.body } : null,
     index: buildIndex(movement, films, locale, ctx),
     directors: directors.map((entry) => directorCard(entry, locale)),
     films: films.map((film) => filmCard(film, locale, ctx.people)),

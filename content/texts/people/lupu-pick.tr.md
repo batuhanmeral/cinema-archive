@@ -1,0 +1,5 @@
+Lupu Pick 2 Ocak 1886'da Yaş'ta, Avusturyalı Yahudi bir baba ile Rumen bir annenin oğlu olarak doğdu. 1910'dan önce Hamburg'da, Flensburg'da ve Berlin'de sahnede oynadı, 1910 ile 1928 arasında elli filmde rol aldı. 1917'de Rex-Film AG yapım şirketini kurdu. Daha sonra Alman sinema sanayicileri ve yönetmenleri derneklerinin yönetimlerinde görev aldı.
+
+Arşivdeki yönettiği üç film de [Alman Dışavurumculuğu](movement:german-expressionism) seçkisinde ve hepsinde [Edith Posca](person:edith-posca) oynar. [Grausige Nächte](film:nights-of-terror-1921) (1921) filminin yapımcısı ve yönetmeni oldu. Aynı yıl yazdığı, yönettiği ve yapımcılığını üstlendiği [Scherben](film:shattered-1921) filminde [Werner Krauss](person:werner-krauss) bir demiryolu bekçisini oynar, Pick de bir yolcu olarak görünür.
+
+[Eugen Klöpfer](person:eugen-klopfer)'in oynadığı [Sylvester](film:new-year-s-eve-1924) (1924) filminin yapımcısı ve yönetmeni oldu. Kamera önünde [Fritz Lang](person:fritz-lang)'ın [Spione](film:spies-1928) (1928) filminde Dr. Masimoto'yu oynadı. 7 Mart 1931'de Berlin'de öldü.

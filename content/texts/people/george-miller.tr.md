@@ -1,0 +1,5 @@
+George Miller 3 Mart 1945'te Brisbane'de doğdu. Anne ve babası Anadolu'dan gelen Rum mültecilerdi. İkiz kardeşi John'la birlikte New South Wales Üniversitesi'nde tıp okudu. Son sınıftayken, 1971'de, küçük kardeşi Chris'le bir dakikalık bir kısa film çekti. Birkaç yıl hekim olarak çalıştı.
+
+[Çılgın Maks](film:mad-max-1979) (1979) filminin senaryosunu 1975'te James McCausland'la yazdı. Filmin yapımcısı arkadaşı Byron Kennedy'ydi, ortak şirketleri Kennedy Miller filmi bağımsız olarak finanse etti. Bazı ülkelerde The Road Warrior adıyla gösterilen [Mad Max 2: Yol Savaşcısı](film:mad-max-2-1981) (1981) filmini de yazıp yönetti, başrolde yine [Mel Gibson](person:mel-gibson) vardı. İki film de arşivin [Siberpunk ve Distopya](collection:cyberpunk-and-dystopia) koleksiyonunda. Üçüncü film 1985'te geldi.
+
+Arada Twilight Zone: The Movie (1983) için bir bölüm yönetti. [Kasabanın Cadıları](film:the-witches-of-eastwick-1987) (1987), Hollywood'daki ilk filmi oldu. Happy Feet (2006) ile en iyi animasyon Oscar'ını kazandı. Seriye Mad Max: Fury Road (2015) ile döndü. Film altı Oscar aldı.

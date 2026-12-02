@@ -1,0 +1,5 @@
+Leon Hirszman was born in Lins de Vasconcelos, in Rio de Janeiro, on 22 November 1937. He was a member of the Brazilian Communist Party and one of the central figures of [Cinema Novo](movement:cinema-novo), and his films deal with working people and with the politics of Brazil under military rule.
+
+All three of his films in the archive belong to the movement. He wrote, produced and directed a segment of the collective film [Five Times Favela](film:five-times-favela-1962) (1962), alongside [Joaquim Pedro de Andrade](person:joaquim-pedro-de-andrade) and [Carlos Diegues](person:carlos-diegues). He wrote and directed [The Deceased](film:the-deceased-1965) (1965), Fernanda Montenegro's first film.
+
+His adaptation of Graciliano Ramos's novel [Saint Bernard](film:saint-bernard-1972) (1972) followed, with [Othon Bastos](person:othon-bastos) in the lead. They Don't Wear Black Tie (1981) won the Special Jury Prize at Venice, and he also made the strike documentary ABC da Greve. He died in Rio de Janeiro on 15 September 1987, of complications from AIDS.

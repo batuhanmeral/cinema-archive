@@ -1,0 +1,33 @@
+[
+  {
+    "collection": "giallo",
+    "source": "owner",
+    "films": [
+      { "title": "The Girl Who Knew Too Much", "year": 1963, "directors": ["Mario Bava"] },
+      { "title": "Blood and Black Lace", "year": 1964, "directors": ["Mario Bava"] },
+      { "title": "The Cat o' Nine Tails", "year": 1971, "directors": ["Dario Argento"] },
+      { "title": "Four Flies on Grey Velvet", "year": 1971, "directors": ["Dario Argento"] },
+      { "title": "The Strange Vice of Mrs. Wardh", "year": 1971, "directors": ["Sergio Martino"] },
+      { "title": "A Bay of Blood", "year": 1971, "directors": ["Mario Bava"] },
+      { "title": "Short Night of Glass Dolls", "year": 1971, "directors": ["Aldo Lado"] },
+      {
+        "title": "What Have You Done to Solange?",
+        "year": 1972,
+        "directors": ["Massimo Dallamano"]
+      },
+      {
+        "title": "Your Vice Is a Locked Room and Only I Have the Key",
+        "year": 1972,
+        "directors": ["Sergio Martino"]
+      },
+      { "title": "Who Saw Her Die?", "year": 1972, "directors": ["Aldo Lado"] },
+      {
+        "title": "The New York Ripper",
+        "year": 1982,
+        "directors": ["Lucio Fulci"],
+        "tmdbId": 30874
+      },
+      { "title": "Opera", "year": 1987, "directors": ["Dario Argento"] }
+    ]
+  }
+]

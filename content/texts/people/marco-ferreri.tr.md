@@ -1,0 +1,5 @@
+Marco Ferreri 11 Mayıs 1928'de Milano'da doğdu. Kariyerine İspanya'da başladı, 1950'lerde orada üç film yönetti, ardından İtalya'da yirmi dört film çekti. Sekiz filmi Cannes'da yarıştı, 1991'de Berlin'de Altın Ayı kazandı.
+
+Başrolünde [Michel Piccoli](person:michel-piccoli)'nin oynadığı [Dillinger è morto](film:dillinger-is-dead-1969) (1969) filmini ortak yazıp yönetti. Aynı yıl [Pier Paolo Pasolini](person:pier-paolo-pasolini)'nin [Domuz Ahırı](film:pigsty-1969) filminde [Ugo Tognazzi](person:ugo-tognazzi)'yle birlikte oynadı.
+
+Senaryosunu ortak yazdığı ve en çok bilinen filmi [La Grande Bouffe](film:la-grande-bouffe-1973) (1973), Piccoli ve Tognazzi'yi [Marcello Mastroianni](person:marcello-mastroianni) ve Philippe Noiret'yle bir araya getirdi. [Ben Gazzara](person:ben-gazzara)'lı [Storie di ordinaria follia](film:tales-of-ordinary-madness-1981) (1981) filminde Charles Bukowski'yi uyarladı. Üç filmi, İtalyan sinema mirasının parçası olarak korunmak üzere seçilen 100 filmlik listede yer alıyor. 9 Mayıs 1997'de Paris'te kalp krizinden öldü.

@@ -1,0 +1,5 @@
+Joseph H. Lewis 6 Nisan 1907'de Brooklyn'de doğdu. Ağabeyi Ben 1927'de Hollywood'a taşındı, Joseph de oyuncu olmak umuduyla peşinden gitti. Ben ona oyunculuk yerine kamera asistanlığı işi buldu. Lewis yönetmenliğe geçmeden önce kurgucu olarak çalıştı.
+
+Otuz yıl boyunca düşük bütçeli westernler, aksiyon filmleri, müzikaller, macera ve gerilim filmleri yönetti. The Jolson Story'de (1946) müzikli bölümleri yönetti. Arşivdeki üç filmi de [Film Noir (Kara Film)](collection:film-noir) koleksiyonunda. İlki, [Nina Foch](person:nina-foch) ve [May Whitty](person:may-whitty)'nin oynadığı [My Name Is Julia Ross](film:my-name-is-julia-ross-1945) (1945).
+
+Silahlara saplantılı bir çifti anlatan [Ölümcül Kadın](film:gun-crazy-1950) (1950) büyük ölçüde gerçek mekânlarda çekildi. Uzun bir planda kamera, bir banka soygunu sırasında kaçış arabasında yolculuk eder. Ardından [The Big Combo](film:the-big-combo-1955) (1955) geldi. 1966'da emekli oldu, B filmleri sonraki yıllarda eleştirmenlerin ilgisini çekti. 30 Ağustos 2000'de Santa Monica'da ölmeden beş hafta önce UCLA'de Ölümcül Kadın'ın bir gösterimini sundu.

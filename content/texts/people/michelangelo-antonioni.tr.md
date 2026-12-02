@@ -1,0 +1,5 @@
+Michelangelo Antonioni 29 Eylül 1912'de Ferrara'da doğdu. Kurgucu olarak çalıştı, öyküler yazdı. 1943'te Fransa'ya gidip Les Visiteurs du soir'da [Marcel Carné](person:marcel-carne)'ye asistanlık yaptı. Aynı yıl nehir kıyısındaki yoksul balıkçıları anlatan [Po Vadisi'nin İnsanları](film:people-of-the-po-valley-1947) ile bir dizi kısa filme başladı. Film 1947'de gösterildi ve arşivin [İtalyan Yeni Gerçekçiliği](movement:italian-neorealism) seçkisinde yer alıyor.
+
+Ortak yazıp yönettiği [Serüven](film:l-avventura-1960) (1960), ilk uluslararası başarısı ve yabancılaşma üzerine üç filmin ilki oldu. Onu La Notte ve L'Eclisse izledi.
+
+[Cinayeti Gördüm](film:blow-up-1966) (1966) filmini Tonino Guerra'yla yazdı. İngilizce çektiği film Cannes'da büyük ödülü kazandı. Amazon'da çekilecek bir proje Carlo Ponti desteğini çekince yarım kaldı. Projenin başrolleri [Jack Nicholson](person:jack-nicholson) ve [Maria Schneider](person:maria-schneider), Mark Peploe ve Peter Wollen'la yazdığı [Yolcu](film:the-passenger-1975) (1975) filminde oynadı. Film eleştirmenlerden övgü aldı ama gişede başarısız oldu. 30 Temmuz 2007'de Roma'da öldü.

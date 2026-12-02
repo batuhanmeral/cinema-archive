@@ -1,0 +1,5 @@
+Hal Hartley was born in Lindenhurst on 3 November 1959. He went to art school in Boston to study painting, and by 1980 he had switched to the film programme at Purchase in New York, where he met some of the actors and crew he kept working with.
+
+His independent films of the late 1980s and 1990s pair deadpan humour with characters who talk philosophy. He shot his first feature, [The Unbelievable Truth](film:the-unbelievable-truth-1990) (1990), in 1988, from his own script, with [Adrienne Shelly](person:adrienne-shelly) in the lead; she played the lead again in Trust. He often scores his films himself, sometimes as Ned Rifle, and uses songs by Sonic Youth and Yo La Tengo.
+
+[The Book of Life](film:the-book-of-life-1998) (1998), a black comedy in which Jesus comes back at the turn of the millennium and argues with the Devil, was shot entirely on digital video in New York. For [No Such Thing](film:no-such-thing-2002) (2002), in which a journalist played by [Sarah Polley](person:sarah-polley) meets a monster in Iceland, he was writer, director, producer and composer. [James Urbaniak](person:james-urbaniak) acts in both films.

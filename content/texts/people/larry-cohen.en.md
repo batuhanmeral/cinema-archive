@@ -1,0 +1,5 @@
+Larry Cohen was born in Washington Heights, Manhattan, on 15 July 1936 and grew up in a Jewish family in the Bronx. He studied film at City College of New York, worked as an NBC page in the 1950s and then wrote for television, creating the series Branded (1965) and The Invaders. In 1966 he wrote the western Return of the Seven.
+
+He wrote two Blaxploitation films in 1973 and directed one of them, [Black Caesar](film:black-caesar-1973) (1973). He wrote, produced and directed [It's Alive](film:it-s-alive-1974) (1974). It failed at first, then was re-released with new advertising and earned more than $7 million for Warner Bros. Bernard Herrmann wrote its score. [God Told Me To](film:god-told-me-to-1976) came out in 1976, and [It Lives Again](film:it-lives-again-1978) (1978) again had music by Herrmann. In the 1980s he made low-budget horror, often with Michael Moriarty, among it [Q](film:q-1982) (1982), set around the Chrysler Building.
+
+Later he worked mostly as a screenwriter, on [Maniac Cop](film:maniac-cop-1988) (1988) and its sequels, Phone Booth (2002), Cellular (2004) and [Captivity](film:captivity-2007) (2007). He died in Los Angeles on 23 March 2019.

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { HttpError } from './lib/http'
 import { type ImportDeps, runImport } from './run-import'
-import type { CollectionContent, MovementContent, MovementList } from './schemas'
+import type { CollectionContent, CollectionList, MovementContent, MovementList } from './schemas'
 import type { TmdbMovie } from './sources/tmdb'
 import type { CultListEntry } from './sources/wikipedia'
 
@@ -72,9 +72,11 @@ function fakeDeps(overrides: Partial<ImportDeps> = {}): ImportDeps {
     categoryMembers: async () => [],
     articleFilmLinks: async () => [],
     genreQids: async () => new Map(),
+    personFacts: async () => new Map(),
     movements: [],
     movementLists: [],
     collections: [],
+    collectionLists: [],
     yesilcam: [],
     prevLock: null,
     prevPeople: null,
@@ -95,6 +97,72 @@ describe('runImport', () => {
     expect(out.lock.films.map((e) => e.tmdbId)).toEqual([1398])
     expect(out.keywords).toEqual([{ id: 100, name: 'zone', films: 1 }])
     expect(out.report.counts).toMatchObject({ listRows: 1, films: 1, added: 1, review: 0 })
+  })
+
+  it('writes a person page for the director and the 3-film actor only', async () => {
+    const actor = (id: number) => ({
+      id,
+      name: `Actor ${id}`,
+      character: 'X',
+      order: 1,
+      profile_path: null,
+    })
+    const film = (id: number, extra: number[]) =>
+      movie(id, {
+        title: `F${id}`,
+        original_title: `F${id}`,
+        credits: {
+          cast: [actor(900), ...extra.map(actor)],
+          crew: [{ id: 800 + id, name: `Dir ${id}`, job: 'Director', profile_path: null }],
+        },
+      } as Partial<TmdbMovie>)
+    const movies = new Map([
+      [1, film(1, [901])],
+      [2, film(2, [901])],
+      [3, film(3, [])],
+    ])
+    const asked: number[][] = []
+    const out = await runImport(
+      fakeDeps({
+        loadCultList: async () =>
+          [1, 2, 3].map((n) =>
+            entry({ wikiTitle: `F${n}`, title: `F${n}`, directors: [`Dir ${n}`] }),
+          ),
+        resolveWikidataIds: async (titles) => new Map(titles.map((t) => [t, t])),
+        tmdbIdsForQids: async (qids) => new Map(qids.map((q) => [q, [Number(q.slice(1))]])),
+        fetchMovie: async (id) => movies.get(id) as TmdbMovie,
+        personFacts: async (ids) => {
+          asked.push(ids)
+          return new Map([
+            [
+              900,
+              {
+                born: '1930',
+                died: null,
+                birthPlace: null,
+                deathPlace: null,
+                countries: ['FR'],
+              },
+            ],
+          ])
+        },
+      }),
+    )
+    expect(out.personPages.map((p) => p.tmdbId)).toEqual([801, 802, 803, 900])
+    expect(asked).toEqual([[801, 802, 803, 900]])
+    expect(out.personPages.find((p) => p.tmdbId === 900)).toMatchObject({
+      born: '1930',
+      countries: ['FR'],
+    })
+    // Olgusu bulunamayan sayfa hak eden kişi boş kayıtla yer alır.
+    expect(out.personPages.find((p) => p.tmdbId === 801)).toEqual({
+      tmdbId: 801,
+      born: null,
+      died: null,
+      birthPlace: null,
+      deathPlace: null,
+      countries: [],
+    })
   })
 
   it('merges two list rows that resolve to the same TMDB id into one film', async () => {
@@ -872,6 +940,94 @@ describe('runImport movements, yesilcam and collections', () => {
       ['zone', 2],
       ['empty', 0],
       ['genre', 1],
+    ])
+  })
+})
+
+describe('runImport collection hand lists', () => {
+  const giallo = collection('giallo', { countries: ['IT'] })
+  const redList = (films: CollectionList['films']): CollectionList[] => [
+    { collection: 'giallo', source: 'owner', films },
+  ]
+  const deepRed = movie(700, {
+    title: 'Deep Red',
+    original_title: 'Profondo Rosso',
+    release_date: '1975-03-07',
+    production_countries: [{ iso_3166_1: 'IT' }],
+  })
+
+  it('throws when a collection list names an unknown collection', async () => {
+    const deps = fakeDeps({
+      collections: [giallo],
+      collectionLists: [
+        { collection: 'x', source: 'owner', films: [{ title: 'A', year: 1970, directors: [] }] },
+      ],
+    })
+    await expect(runImport(deps)).rejects.toThrow('Collection list for unknown collection "x"')
+  })
+
+  it('locks a search-matched row under collection:<slug> and adds it to the collection', async () => {
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, deepRed),
+        collections: [giallo],
+        collectionLists: redList([{ title: 'Deep Red', year: 1975, directors: [] }]),
+        searchMovies: async (query) => searchHit({ 'Deep Red': { id: 700, year: 1975 } }, query),
+      }),
+    )
+    expect(out.lock.films.find((e) => e.tmdbId === 700)?.sources).toEqual(['collection:giallo'])
+    expect(out.collections.find((c) => c.slug === 'giallo')?.filmIds).toEqual([700])
+    expect(out.report.groups.collections).toMatchObject([
+      { slug: 'giallo', films: 1, candidates: 1, added: [700] },
+    ])
+    expect(out.report.counts.listRows).toBe(2)
+  })
+
+  it('loads a tmdbId row directly without searching', async () => {
+    let searches = 0
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, deepRed),
+        collections: [giallo],
+        collectionLists: redList([{ title: 'Whatever', year: 1900, directors: [], tmdbId: 700 }]),
+        searchMovies: async () => {
+          searches += 1
+          return []
+        },
+      }),
+    )
+    expect(searches).toBe(0)
+    expect(out.collections[0]?.filmIds).toEqual([700])
+  })
+
+  it('reports an adult tmdbId row as excluded and fails on a missing one', async () => {
+    const adult = movie(701, { adult: true, release_date: '1975-01-01' })
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, adult),
+        collections: [giallo],
+        collectionLists: redList([{ title: 'X', year: 1975, directors: [], tmdbId: 701 }]),
+      }),
+    )
+    expect(out.report.adultExcluded.map((a) => a.tmdbId)).toEqual([701])
+    expect(out.films.some((f) => f.tmdbId === 701)).toBe(false)
+    const missing = fakeDeps({
+      collections: [giallo],
+      collectionLists: redList([{ title: 'X', year: 1975, directors: [], tmdbId: 9999 }]),
+    })
+    await expect(runImport(missing)).rejects.toThrow(/9999/)
+  })
+
+  it('puts an unmatched row in review and still succeeds', async () => {
+    const out = await runImport(
+      fakeDeps({
+        ...moviesById(stalker, deepRed),
+        collections: [giallo, collection('it', { countries: ['IT'] })],
+        collectionLists: redList([{ title: 'Nowhere', year: 1977, directors: [] }]),
+      }),
+    )
+    expect(out.report.review).toMatchObject([
+      { wikiTitle: 'owner:giallo:Nowhere (1977)', reason: 'unmatched' },
     ])
   })
 })

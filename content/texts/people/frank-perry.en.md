@@ -1,0 +1,5 @@
+Frank Perry was born in New York City on 21 August 1930. His independent film David and Lisa (1962), written by his then wife Eleanor Perry, brought Oscar nominations for his direction and for her adapted screenplay. They made five more films together.
+
+Eleanor wrote both [The Swimmer](film:the-swimmer-1968) (1968), from a John Cheever story, with [Burt Lancaster](person:burt-lancaster) in the lead, and [Last Summer](film:last-summer-1969) (1969). Perry produced and directed the first and directed the second. He later set up Corsair Pictures with private money from United Artists Theatres.
+
+He co-wrote and directed [Mommie Dearest](film:mommie-dearest-1981) (1981), adapted from the memoir by Joan Crawford's adopted daughter, with [Faye Dunaway](person:faye-dunaway) as Crawford. It is the film he is best remembered for, and the archive includes it in its [Midnight Movies](collection:midnight-movies) collection. His documentary On the Bridge followed his own treatment for prostate cancer. He died in Manhattan on 29 August 1995.

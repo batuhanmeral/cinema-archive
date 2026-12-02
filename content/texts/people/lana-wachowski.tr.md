@@ -1,0 +1,5 @@
+Lana Wachowski 21 Haziran 1965'te Chicago'da doğdu. İşlerinin çoğunu kız kardeşi [Lilly Wachowski](person:lilly-wachowski)'yle birlikte yazıp yönetti. İkisi Wachowskiler olarak anılır, ikisi de trans kadındır.
+
+Yönetmen olarak ilk filmleri, senaryosunu da yazdıkları neo-noir gerilim [Tuhaf İlişkiler](film:bound-1996) (1996) oldu. Ardından [Matrix](film:the-matrix-1999) (1999) geldi. Film gişede büyük başarı kazandı, dört Oscar aldı ve kardeşlere yönetmenlik dalında Saturn Ödülü getirdi. [Joe Pantoliano](person:joe-pantoliano) iki filmde de oynar. 2003'te gösterime giren iki devam filmini de yazıp yönettiler.
+
+Shinichiro Watanabe gibi yönetmenlerin kısa animasyonlarından oluşan [Animatrix](film:the-animatrix-2003) (2003) ile James McTeigue'nin Alan Moore ve David Lloyd'un çizgi romanından uyarladığı [V for Vendetta](film:v-for-vendetta-2006) (2006) filmlerini yazıp yapımcılığını üstlendiler. Üç film de arşivin [Siberpunk ve Distopya](collection:cyberpunk-and-dystopia) koleksiyonunda. [Hızlı Yarışcı](film:speed-racer-2008) (2008) bir Japon anime dizisini canlı çekimle uyarladı. Lana tek başına The Matrix Resurrections'ı (2021) yönetti.

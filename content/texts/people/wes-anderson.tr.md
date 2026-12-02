@@ -1,0 +1,5 @@
+Wes Anderson 1 Mayıs 1969'da Houston'da, üç erkek kardeşin ortancası olarak doğdu. En küçükleri Eric Chase Anderson sonradan filmleri için resimler ve tasarımlar yaptı. Houston'daki St. John's School'a gitti, okulu daha sonra [Çılgın Liseliler](film:rushmore-1998) filminin ana mekânlarından biri olarak kullandı.
+
+İlk uzun metrajı [Bottle Rocket](film:bottle-rocket-1996) (1996), Luke ve [Owen Wilson](person:owen-wilson)'la çektiği aynı adlı kısa filmden doğdu. İlk iki uzun metrajını Owen'la birlikte yazdı. [Luke Wilson](person:luke-wilson) ve Owen Wilson arşivdeki üç filminin hepsinde oynar. [Bill Murray](person:bill-murray)'li Çılgın Liseliler (1998) sonradan ABD Ulusal Film Arşivi'ne alındı.
+
+[Gene Hackman](person:gene-hackman) ve [Anjelica Huston](person:anjelica-huston)'lı [Tenenbaum Ailesi](film:the-royal-tenenbaums-2001) (2001) filmini Owen Wilson'la yazdı, yönetti ve yapımcılığını üstlendi. Senaryo Oscar'a aday gösterildi. Filmleri çoğunlukla yası, masumiyetin yitimini ve sorunlu aileleri kalabalık oyuncu kadrolarıyla anlatır.

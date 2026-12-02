@@ -1,0 +1,5 @@
+Krzysztof Kieślowski 27 Haziran 1941'de Varşova'da doğdu. On altı yaşında itfaiye okuluna girdi, üç ay sonra ayrıldı. 1957'de tiyatro teknisyenleri yetiştiren bir okula yazıldı, ardından tiyatroda terzi olarak çalıştı. Łódź Film Okulu onu iki kez reddetti, 1964'te yönetmenlik bölümüne kabul etti. 1968'e kadar orada okudu.
+
+Televizyon dizisi Dekalog'u (1989) yazıp yönetti. Dizinin beşinci bölümü yurt dışında daha uzun bir versiyonla [Öldürme Üzerine Kısa Bir Film](film:a-short-film-about-killing-1988) (1988) adıyla gösterildi. No End'den (1985) itibaren bütün filmlerinin senaryosunu Krzysztof Piesiewicz'le yazdı, müziklerinin çoğunu Zbigniew Preisner besteledi. 1991'de The Double Life of Véronique geldi.
+
+Üç Renk üçlemesini yazıp yönetti. [Juliette Binoche](person:juliette-binoche)'lu [Üç Renk: Mavi](film:three-colors-blue-1993) (1993) Venedik'te Altın Aslan kazandı. [Üç Renk: Beyaz](film:three-colors-white-1994) (1994) ona Berlin'de Gümüş Ayı getirdi, [Üç Renk: Kırmızı](film:three-colors-red-1994) (1994) üçlemeyi kapattı. 1995'te yönetmenlik ve senaryo dallarında Oscar'a aday gösterildi. Mart 1996'da Varşova'da öldü.

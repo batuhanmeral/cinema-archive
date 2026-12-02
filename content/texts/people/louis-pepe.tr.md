@@ -1,0 +1,3 @@
+Louis Pepe 7 Ağustos 1966'da doğdu. Arşivdeki üç filmini de [Keith Fulton](person:keith-fulton)'la birlikte yaptı. İlk ikisi [Terry Gilliam](person:terry-gilliam)'ın çalışmalarını izler.
+
+Gilliam'ın Twelve Monkeys filminin çekimini anlatan belgesel [The Hamster Factor and Other Tales of 'Twelve Monkeys'](film:the-hamster-factor-and-other-tales-of-twelve-monkeys-1996) (1996) filmini birlikte yönettiler. Pepe filmin yazarı, yapımcısı ve görüntü yönetmeniydi. 2002'de [Johnny Depp](person:johnny-depp) ve [Jeff Bridges](person:jeff-bridges)'in göründüğü [Lost in La Mancha](film:lost-in-la-mancha-2002) filmini yazıp yönettiler. Dört yıl sonra İngiliz filmi [Brothers of the Head](film:brothers-of-the-head-2006) (2006) geldi.

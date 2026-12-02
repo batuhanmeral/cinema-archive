@@ -1,0 +1,5 @@
+Giuseppe De Santis was born in Fondi on 11 February 1917. He studied philosophy and literature and then went to film school in Rome. Writing for the journal Cinema brought him into the debates about a new Italian cinema around Cesare Zavattini. His brother Pasqualino became a cinematographer, and his wife, Gordana Miletić, was a ballet dancer before she acted.
+
+All five of his films in the archive belong to its [Italian Neorealism](movement:italian-neorealism) selection. He began as a writer: he worked on the script of [Luchino Visconti](person:luchino-visconti)'s first film, [Obsession](film:obsession-1943) (1943), and on Aldo Vergano's [Outcry](film:outcry-1946) (1946).
+
+He co-wrote and directed his third film, [Bitter Rice](film:bitter-rice-1949) (1949), set among women working in the rice fields; it made a star of Silvana Mangano. [Under the Olive Tree](film:under-the-olive-tree-1950) (1950), which he also narrates, and [Rome 11:00](film:rome-11-00-1952) (1952) followed. [Raf Vallone](person:raf-vallone) acts in these last three, and [Carlo Lizzani](person:carlo-lizzani) shared writing credits with him from Outcry on. He died in Rome on 16 May 1997.

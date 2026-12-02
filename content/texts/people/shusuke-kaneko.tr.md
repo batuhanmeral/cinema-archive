@@ -1,0 +1,5 @@
+Shusuke Kaneko 8 Haziran 1955'te Shibuya'da doğdu, Gamera'nın çocukluk favorileri arasında olduğu Tokyo'da büyüdü. Gençken amatör filmler çekti, ama üniversitede eğitim bölümünü okudu. Nikkatsu'da senaryo yazarak ve yönetmenlere yardım ederek çıraklık yaptı. Stüdyo 1984'te Roman Porno serisi için ona ilk yönetmenlik işini verdi.
+
+On yıldan fazla sonra dev kaplumbağa Gamera'yı ele aldı. [Gamera: The Guardian of the Universe](film:gamera-the-guardian-of-the-universe-1995) (1995) ve [Gamera 2: Advent of Legion](film:gamera-2-advent-of-legion-1996) (1996) filmlerini yönetti, [Gamera 3: Revenge of Iris](film:gamera-3-revenge-of-iris-1999) (1999) filminin senaryosunu Kazunori Ito'yla yazıp yönetti. Üçleme kaiju türüne yeni bir hayat verdi. [Ayako Fujitani](person:ayako-fujitani) ve [Yukijiro Hotaru](person:yukijiro-hotaru) üç filmde de oynar.
+
+Ardından [Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack](film:godzilla-mothra-and-king-ghidorah-giant-monsters-all-out-attack-2001) (2001) filmini yazıp yönetti. Başka pek çok türde de çalıştı.

@@ -1,0 +1,5 @@
+Joseph H. Lewis was born in Brooklyn on 6 April 1907. His brother Ben moved to Hollywood in 1927, and Joseph followed, hoping to act. Ben found him work as a camera assistant instead, and he went on to edit films before he began directing.
+
+Over thirty years he directed low-budget westerns, action films, musicals, adventures and thrillers, and on The Jolson Story (1946) he directed the musical numbers. All three of his films in the archive are in its [Film Noir](collection:film-noir) collection, starting with [My Name Is Julia Ross](film:my-name-is-julia-ross-1945) (1945), with [Nina Foch](person:nina-foch) and [May Whitty](person:may-whitty).
+
+[Gun Crazy](film:gun-crazy-1950) (1950), about a couple obsessed with guns, was shot largely on location; in one long take the camera rides along in the getaway car during a bank robbery. [The Big Combo](film:the-big-combo-1955) (1955) followed. He retired in 1966, and critics took up his B films in the years after. Five weeks before his death in Santa Monica on 30 August 2000, he introduced a screening of Gun Crazy at UCLA.

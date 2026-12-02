@@ -1,0 +1,5 @@
+Yakov Protazanov was born in Moscow on 4 February 1881 and is counted among the founders of Russian cinema. He directed and wrote films before the revolution and went on working in the Soviet period. He was named Honoured Artist of the Russian SFSR in 1935 and of the Uzbek SSR in 1944.
+
+All four of his films in the archive belong to its [Soviet Montage](movement:soviet-montage) selection and its [Soviet Art Cinema](collection:soviet-art-cinema) collection. He directed the science fiction film [Aelita: Queen of Mars](film:aelita-queen-of-mars-1924) (1924), and in 1927 [The Forty-First](film:the-forty-first-1927) and [The Man from the Restaurant](film:the-man-from-the-restaurant-1927), which he wrote with Oleg Leonidov. [Ivan Koval-Samborskiy](person:ivan-koval-samborskiy) acts in both 1927 films.
+
+He wrote and directed [The White Eagle](film:the-white-eagle-1928) (1928), whose leads, the stage director Vsevolod Meyerhold and the actor Vasili Kachalov, rarely appeared on screen. [Mikhail Zharov](person:mikhail-zharov) acts in it, in Aelita and in The Man from the Restaurant. Protazanov died in Moscow on 8 August 1945.

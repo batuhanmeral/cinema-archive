@@ -1,0 +1,5 @@
+Buster Keaton was born in Piqua on 4 October 1895. As a child he performed in his family's touring vaudeville act. He kept his face still while his whole body worked the joke, and audiences came to call that look the Great Stone Face.
+
+In the early 1920s he made two-reel comedies with [Edward F. Cline](person:edward-f-cline). They co-directed [The Play House](film:the-play-house-1921) (1921), which Keaton also wrote, and in which he plays the orchestra, the minstrels, the dancers, the audience and a stagehand. All three of his silent films in the archive are in its [Silent Cinema Masterpieces](collection:silent-cinema-masterpieces) collection.
+
+He produced and directed the feature [Sherlock Jr.](film:sherlock-jr-1924) (1924), as a cinema projectionist who falls asleep and walks into the film on the screen; it is now in the National Film Registry. [College](film:college-1927) (1927) credits him alongside James W. Horne. Later in life he took small parts, among them an appearance as himself in [Billy Wilder](person:billy-wilder)'s [Sunset Boulevard](film:sunset-boulevard-1950) (1950). He died in Woodland Hills on 1 February 1966.

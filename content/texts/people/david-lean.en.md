@@ -1,0 +1,5 @@
+David Lean was born in Surrey on 25 March 1908. He started out as a film editor in the early 1930s. His first directing job, In Which We Serve (1942), began a partnership with Noël Coward that ran to four films.
+
+The last two of these were [Blithe Spirit](film:blithe-spirit-1945) (1945), which he adapted with Coward and [Ronald Neame](person:ronald-neame) and which won an Oscar, and [Brief Encounter](film:brief-encounter-1945) (1945), with Celia Johnson and [Trevor Howard](person:trevor-howard) as lovers who meet in secret. He then adapted two Charles Dickens novels, Great Expectations and Oliver Twist.
+
+His later films were large historical epics. [Lawrence of Arabia](film:lawrence-of-arabia-1962) (1962), which he produced as well as directed, was shot on location in the Middle East, North Africa and Spain. It won seven Oscars, among them his second for directing after The Bridge on the River Kwai. He received the AFI Life Achievement Award in 1990 and died in London on 16 April 1991.

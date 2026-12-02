@@ -1,0 +1,5 @@
+Ernst Marischka 2 Ocak 1893'te Viyana'da doğdu. Hubert Marischka'nın kardeşiydi. 1913 ile 1962 arasında doksandan fazla filmin senaryosunda çalıştı, 1915'ten itibaren yirmi dokuz film yönetti. A Song to Remember (1945) ona özgün senaryo dalında Oscar adaylığı getirdi.
+
+En çok bilinen işi, Avusturya İmparatoriçesi Elisabeth'in hayatını anlatan ve art arda üç yılda yazıp yönettiği, yapımcılığını da üstlendiği üçlemedir: [Sissi](film:sissi-1955) (1955), [Sissi - Genç İmparatoriçe](film:sissi-the-young-empress-1956) (1956) ve [Sissi - Schicksalsjahre einer Kaiserin](film:sissi-the-fateful-years-of-an-empress-1957) (1957).
+
+Üç filmde de aynı kadroyla çalıştı. Elisabeth'i [Romy Schneider](person:romy-schneider), İmparator Franz Joseph'i [Karlheinz Böhm](person:karlheinz-bohm) oynar. [Magda Schneider](person:magda-schneider), [Gustav Knuth](person:gustav-knuth), [Josef Meinrad](person:josef-meinrad) ve [Vilma Degischer](person:vilma-degischer) de her bölümde yeniden görünür. 12 Mayıs 1963'te Chur'da öldü.

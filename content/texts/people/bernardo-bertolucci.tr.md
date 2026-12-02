@@ -1,0 +1,5 @@
+Bernardo Bertolucci 16 Mart 1941'de Parma'da doğdu. Babası Attilio şair ve sinema eleştirmeniydi. Bernardo gençlik yıllarında yazmaya başladı. Sinemaya geçmeden önce ilk kitabıyla Viareggio ödülünü kazandı.
+
+Mesleği [Pier Paolo Pasolini](person:pier-paolo-pasolini)'nin yanında öğrendi ve ilk filmini yirmi iki yaşında çekti. Ardından Before the Revolution geldi. [Strategia del ragno](film:the-spider-s-stratagem-1970) (1970) ile [Konformist](film:the-conformist-1971) (1971) filmlerini ortak yazdı ve yönetti. Alberto Moravia'nın romanından uyarlanan Konformist, Paris'teki solcu bir profesörü öldürmeye yönelik faşist bir planın etrafında geçer. Film ona senaryo dalında Oscar adaylığı getirdi ve arşivin [Neo-Noir](collection:neo-noir) koleksiyonunda yer alıyor.
+
+[Marlon Brando](person:marlon-brando)'lu [Paris'te Son Tango](film:last-tango-in-paris-1972) (1972), tecavüz sahnesi yüzünden tartışma yarattı. [Maria Schneider](person:maria-schneider) sonradan bu sahneden çekimden hemen önceye kadar haberi olmadığını söyledi. The Last Emperor (1987) ile yönetmenlik Oscar'ını kazanan ilk İtalyan oldu. Kasım 2018'de Roma'da öldü.

@@ -1,0 +1,5 @@
+Barbet Schroeder was born in Tehran on 26 August 1941. He spent part of his childhood in Colombia, where his father worked as a geologist, and later studied at the Sorbonne. At twenty-three he founded the production company Les Films du Losange.
+
+He began as a producer for the [French New Wave](movement:french-new-wave). For [Éric Rohmer](person:eric-rohmer) he produced [The Bakery Girl of Monceau](film:the-bakery-girl-of-monceau-1963) (1963), in which he also plays the young man who narrates, then [La Collectionneuse](film:la-collectionneuse-1967) (1967), [My Night at Maud's](film:my-night-at-maud-s-1969) (1969) and [Claire's Knee](film:claire-s-knee-1970) (1970). He kept producing for others, including [Jacques Rivette](person:jacques-rivette)'s Celine and Julie Go Boating.
+
+His first film as director, [More](film:more-1969) (1969), was about heroin addiction; he co-wrote it with Paul Gégauff, Pink Floyd wrote the music, and it was a hit in Europe. He wrote and directed [Maîtresse](film:maitresse-1976) (1976), made a documentary about the gorilla Koko in 1978, and produced and directed [Barfly](film:barfly-1987) (1987), which competed for the Palme d'Or.

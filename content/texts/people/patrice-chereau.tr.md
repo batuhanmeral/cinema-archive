@@ -1,0 +1,5 @@
+Patrice Chéreau 2 Kasım 1944'te Lézigné'de doğdu. 1966'dan itibaren Sartrouville'deki bir halk tiyatrosunu, 1982'den itibaren Théâtre Nanterre-Amandiers'yi yönetti. 1976'da Bayreuth'ta Ring döngüsünün yüzüncü yıl sahnelemesini yaptı, opera yönetmeyi hayatının sonuna kadar sürdürdü. Fransa'da en çok tiyatro çalışmalarıyla tanınırdı.
+
+Oyuncu olarak [Andrzej Wajda](person:andrzej-wajda)'nın [Danton](film:danton-1983) (1983) filminde Camille Desmoulins'i oynadı. Aynı yıl Hervé Guibert'le yazdığı [L'Homme blessé](film:the-wounded-man-1983) filmini yönetti. Filmde oynayan [Jean-Hugues Anglade](person:jean-hugues-anglade), [Kraliçe Margot](film:queen-margot-1994) (1994) filminde de yer alır. Chéreau bu filmin senaryosunu da ortak yazdı, film iki César kazandı.
+
+İngilizce çektiği ve Anne-Louise Trividic'le yazdığı [Mahremiyet](film:intimacy-2001) (2001), Berlin'de Altın Ayı kazandı ve arşivin [Yeni Fransız Aşırılığı](movement:new-french-extremity) seçkisinde yer alıyor. Kariyeri boyunca aralarında Cannes Jüri Ödülü'nün de bulunduğu yirmiye yakın sinema ödülü aldı. 2003'te Cannes jürisine başkanlık etti, 7 Ekim 2013'te Clichy'de öldü.

@@ -1,0 +1,5 @@
+Herschell Gordon Lewis 15 Haziran 1926'da Pittsburgh'da doğdu. Babasının ölümünden sonra gençliğinin büyük kısmını Chicago'da geçirdi, Northwestern Üniversitesi'nde gazetecilik üzerine yüksek lisans yaptı. Korkunun yanında suçlu gençler üzerine filmler, erotik filmler, bir taşra komedisi ve iki çocuk filmi çekti.
+
+David F. Friedman'la birlikte erotik filmlerden [Blood Feast](film:blood-feast-1963) (1963) filmine geçti. Lewis bu filmin yönetmeni, yapımcısı, görüntü yönetmeni ve bestecisiydi, bir radyo spikerini de seslendirdi. Film genellikle ilk vahşet filmi sayılır ve ona Vahşetin Babası lakabını kazandırdı. Ertesi yıl [Two Thousand Maniacs!](film:two-thousand-maniacs-1964) filmini yazdı, çekti ve yönetti.
+
+Yapımcısı, yönetmeni ve bestecisi olduğu [The Gore Gore Girls](film:the-gore-gore-girls-1972) (1972) geldiğinde vahşet kendi parodisine dönüşmüştü. Bu filmle yarı emekliliğe çekildi. Otuz yıl sonra Blood Feast 2: All U Can Eat'i çekti, 2004'te [Chainsaw Sally](film:chainsaw-sally-2004) filminde kısa bir rolde göründü. 26 Eylül 2016'da Pompano Estates'te öldü.

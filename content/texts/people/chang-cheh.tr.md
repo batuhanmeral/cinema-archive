@@ -1,0 +1,5 @@
+Chang Cheh Şanghay'da doğup büyüdü. Chongqing'de siyaset okumak için üniversiteye yazıldı, ancak okulu bırakıp halk eğitimi için çalışan bir topluluğa katıldı.
+
+Hong Kong'da ana üssü Shaw Brothers stüdyosuydu. Hong Kong ve Tayvan'da çoğu şiddet dolu kung fu ve wuxia kılıç filmi olan doksandan fazla film yönetti. Senaryo ve şarkı sözü de yazdı, yapımcılık yaptı. Arşivdeki üç filmi de [Hong Kong Dövüş ve Aksiyon Sineması](collection:hong-kong-martial-arts-and-action) koleksiyonunda. [David Chiang Da-wei](person:david-chiang-da-wei) bunların ikisinde oynuyor.
+
+[Kolsuz Kahramanın İntikamı](film:the-new-one-armed-swordsman-1971) (1971) filmini yönetti. [The Legend of the 7 Golden Vampires](film:the-legend-of-the-7-golden-vampires-1974) (1974) filmini ise Shaw Brothers'ın İngiliz şirketi Hammer'la ortak yapımı olarak [Roy Ward Baker](person:roy-ward-baker)'la birlikte yönetti. [Beş Zehir](film:the-five-venoms-1978) (1978) için Ni Kuang'dan beş yeni oyuncuya dayanan bir senaryo istedi. Film Hong Kong ve Tayvan'da çok tuttu, beş oyuncu Batı'da Venom Mob adıyla tanındı. 22 Haziran 2002'de Hong Kong'da öldü.

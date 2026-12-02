@@ -1,0 +1,5 @@
+Jules Dassin was born in Middletown on 18 December 1911. He was already unofficially blacklisted when Darryl Zanuck handed him Gerald Kersh's novel [Night and the City](film:night-and-the-city-1950) and sent him to London to film it, out of reach of the congressional hearings. It was shot entirely on location in London in 1949, and Dassin was not allowed back on the studio lot to edit it or oversee the music.
+
+He did not direct again until [Rififi](film:rififi-1955) (1955), a French production in which he also plays one of the thieves, César. It won him the directing prize at Cannes and helped shape the heist film. Both films are in the archive's [Film Noir](collection:film-noir) collection.
+
+Rififi led to his own heist film [Topkapi](film:topkapi-1964) (1964), which he produced and directed in France and Istanbul with Melina Mercouri, later his second wife, and [Peter Ustinov](person:peter-ustinov); he appears in it briefly as a Turkish policeman. He had earlier been nominated for Oscars for Never on Sunday. He died in Athens on 31 March 2008.

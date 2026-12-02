@@ -1,0 +1,205 @@
+{
+  "tmdbId": 30874,
+  "slug": "the-new-york-ripper-1982",
+  "year": 1982,
+  "runtime": 93,
+  "originalTitle": "Lo squartatore di New York",
+  "title": {
+    "en": "The New York Ripper",
+    "tr": "New York Karın Deşeni"
+  },
+  "overview": {
+    "en": "A burned-out New York police detective teams up with a college psychoanalyst to track down a vicious serial killer randomly stalking and killing various young women around the city.",
+    "tr": "New York'taki Kadınları Korku Salan Gizemli Seri Katil! Tuhaf sesli ve esrarengiz bir seri katil, New York'taki kadınları dehşete düşürüyor. Toplumun her kesiminden rastgele seçtiği kurbanlarını korkunç şekilde sakat bırakıyor. Lieutenant Williams, olayı çözmek için Profesör Davis'ten bir zanlı profili çıkarmasını ister. Kısa sürede iki parmağı eksik olan bir şüpheliye odaklanırlar. Ancak operasyon beklenmedik bir şekilde sonuçsuz kalır: Zanlı intihar eder ve adli tıp raporları onun aradıkları katil olmadığını ortaya koyar. Katil yeniden saldırıya geçtiğinde, bu kez ölümcül bir hata yapar: Kurbanını öldüremeden yaralı halde kaçmasına izin verir!"
+  },
+  "poster": {
+    "tr": "/pi2Ft9zZWr6MCO4TmmxRzqJilSk.jpg",
+    "en": "/y8Sdx6ZKHRCwMunyBtzlJhnkxzj.jpg"
+  },
+  "backdrops": [
+    "/lk2QIxPrGmVmT5sQukydD1wa9Eb.jpg",
+    "/yWRNWbAAHQiZCz1btXaKY7rFpRv.jpg",
+    "/jXgpQCVNcHrMu6yrcYh4ICZKw43.jpg",
+    "/dG8yXpPEJGBO2CUpN8FadnqVqo2.jpg",
+    "/dQBDaw2afx2Cx7WuGC3bDE5s6w2.jpg",
+    "/1Y2FNpkicjAX7QOmU0v3RhIBRJK.jpg",
+    "/p0tFsKW1B6hVKPgLY5NOQ5S5cWG.jpg",
+    "/hmLJZzIDIgxW6tkc0rxzMlwWCCi.jpg",
+    "/odyeerl63Fkmfu3busFeogU27PR.jpg",
+    "/jbyjojQcPETU1sTk2CTvqyoTI9v.jpg"
+  ],
+  "trailerKey": "vbNSmZYwMbQ",
+  "genreIds": [
+    27,
+    80,
+    53,
+    9648
+  ],
+  "keywordIds": [
+    242,
+    703,
+    3125,
+    9826,
+    10714,
+    12570,
+    13006,
+    14901,
+    157714
+  ],
+  "countries": [
+    "IT"
+  ],
+  "languages": [
+    "es",
+    "en",
+    "it"
+  ],
+  "studios": [
+    "Fulvia Film"
+  ],
+  "crew": [
+    {
+      "personId": 29433,
+      "job": "director"
+    },
+    {
+      "personId": 29433,
+      "job": "writer"
+    },
+    {
+      "personId": 55647,
+      "job": "writer"
+    },
+    {
+      "personId": 56722,
+      "job": "writer"
+    },
+    {
+      "personId": 44957,
+      "job": "writer"
+    },
+    {
+      "personId": 53188,
+      "job": "producer"
+    },
+    {
+      "personId": 25322,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 37789,
+      "job": "composer"
+    },
+    {
+      "personId": 4204,
+      "job": "producer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 10507,
+      "character": "Lt. Fred Williams",
+      "order": 0
+    },
+    {
+      "personId": 1027788,
+      "character": "Fay Majors",
+      "order": 1
+    },
+    {
+      "personId": 27383,
+      "character": "Mickey Scellenda",
+      "order": 2
+    },
+    {
+      "personId": 31011,
+      "character": "Peter Bunch",
+      "order": 3
+    },
+    {
+      "personId": 52060,
+      "character": "Jane Forrester Lodge",
+      "order": 4
+    },
+    {
+      "personId": 27384,
+      "character": "Dr. Paul Davis",
+      "order": 5
+    },
+    {
+      "personId": 38592,
+      "character": "Rosie",
+      "order": 6
+    },
+    {
+      "personId": 78714,
+      "character": "Dr. Lodge",
+      "order": 7
+    },
+    {
+      "personId": 101333,
+      "character": "Kitty",
+      "order": 8
+    },
+    {
+      "personId": 107194,
+      "character": "Mrs. Weissburger",
+      "order": 9
+    },
+    {
+      "personId": 55659,
+      "character": "Eva",
+      "order": 10
+    },
+    {
+      "personId": 4204,
+      "character": "Morales",
+      "order": 11
+    },
+    {
+      "personId": 4665,
+      "character": "Chico",
+      "order": 12
+    },
+    {
+      "personId": 1148749,
+      "character": "Scellenda's Landlady",
+      "order": 13
+    },
+    {
+      "personId": 1765860,
+      "character": "Dr. Barry Jones",
+      "order": 14
+    },
+    {
+      "personId": 29433,
+      "character": "Chief of Police",
+      "order": 15
+    },
+    {
+      "personId": 101130,
+      "character": "Heather",
+      "order": 16
+    },
+    {
+      "personId": 101335,
+      "character": "Police Detective",
+      "order": 17
+    },
+    {
+      "personId": 87680,
+      "character": "Newspaper Buyer (uncredited)",
+      "order": 18
+    },
+    {
+      "personId": 1325672,
+      "character": "Dog Walker (uncredited)",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 349,
+  "sources": [
+    "collection:giallo"
+  ]
+}

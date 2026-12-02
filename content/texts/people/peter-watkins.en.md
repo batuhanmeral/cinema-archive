@@ -1,0 +1,5 @@
+Peter Watkins was born in Norbiton on 29 October 1935. He first acted in his school's drama society in Brecon, and after military service he studied at the Royal Academy of Dramatic Art. His early jobs included short films for television and commercials.
+
+In Culloden he filmed the Jacobite rising of 1745 as if a documentary crew were there, and its success led the BBC to commission [The War Game](film:the-war-game-1966) (1966) for The Wednesday Play. He wrote, produced and directed this account of a hypothetical nuclear attack on Britain, which won the Oscar for documentary.
+
+He wrote and directed [Punishment Park](film:punishment-park-1971) (1971), about violent political conflict in the United States, released around the time of the Kent State shootings, and [Edvard Munch](film:edvard-munch-1974) (1974), a film about the painter that he also narrates. He made the fourteen-hour film The Journey about nuclear disarmament, and wrote [La Commune (Paris, 1871)](film:la-commune-paris-1871-2003) (2003) with Agathe Bluysen. He died in Bourganeuf in October 2025.

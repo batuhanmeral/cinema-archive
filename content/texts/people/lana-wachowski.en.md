@@ -1,0 +1,5 @@
+Lana Wachowski was born in Chicago on 21 June 1965. With her sister [Lilly Wachowski](person:lilly-wachowski) she has written and directed most of her work; the two are known together as the Wachowskis, and both are trans women.
+
+Their first film as directors was the neo-noir thriller [Bound](film:bound-1996) (1996), which they also wrote. [The Matrix](film:the-matrix-1999) (1999) followed; it was a major box office success, won four Oscars and brought the sisters the Saturn Award for directing. [Joe Pantoliano](person:joe-pantoliano) acts in both films. They wrote and directed two sequels released in 2003.
+
+They also wrote and produced [The Animatrix](film:the-animatrix-2003) (2003), a set of animated shorts by directors including Shinichiro Watanabe, and [V for Vendetta](film:v-for-vendetta-2006) (2006), James McTeigue's adaptation of the graphic novel by Alan Moore and David Lloyd. All three are in the archive's [Cyberpunk and Dystopia](collection:cyberpunk-and-dystopia) collection. [Speed Racer](film:speed-racer-2008) (2008) adapted a Japanese anime series in live action. Working on her own, Lana directed The Matrix Resurrections (2021).

@@ -1,0 +1,5 @@
+Mike Hodges was born in Bristol on 29 July 1932. He qualified as an accountant and did his national service on a minesweeper. In television he started by operating a teleprompter, and watching the studio at work led him to write scripts and then to direct.
+
+His first feature, [Get Carter](film:get-carter-1971) (1971), which he adapted from Ted Lewis's novel, starred [Michael Caine](person:michael-caine). It did well with critics and audiences and was later voted into the BFI's list of the 100 best British films. He followed it with the comic thriller Pulp (1972) and the science fiction horror film The Terminal Man (1974).
+
+He directed the superhero film [Flash Gordon](film:flash-gordon-1980) (1980), now in the archive's [1980s Action Classics](collection:1980s-action-classics) collection, and later A Prayer for the Dying (1987). [Croupier](film:croupier-1998) (1998), with [Clive Owen](person:clive-owen), is in the archive's [Neo-Noir](collection:neo-noir) collection. I'll Sleep When I'm Dead (2003) was among his last films. He died in Dorset on 17 December 2022.

@@ -1,0 +1,5 @@
+Krzysztof Kieślowski was born in Warsaw on 27 June 1941. At sixteen he tried a fire-fighting school and left after three months. In 1957 he entered a college for theatre technicians, then worked as a theatre tailor. The Łódź Film School turned him down twice before accepting him to its directing course in 1964, and he studied there until 1968.
+
+He wrote and directed the television series Dekalog (1989). Its fifth episode was released abroad in a longer version as [A Short Film About Killing](film:a-short-film-about-killing-1988) (1988). From No End (1985) on, Krzysztof Piesiewicz co-wrote all his films and Zbigniew Preisner wrote most of his scores. The Double Life of Véronique followed in 1991.
+
+He wrote and directed the Three Colours trilogy: [Three Colors: Blue](film:three-colors-blue-1993) (1993), with [Juliette Binoche](person:juliette-binoche), won the Golden Lion at Venice, and [Three Colors: White](film:three-colors-white-1994) (1994) brought him the Silver Bear in Berlin; [Three Colors: Red](film:three-colors-red-1994) (1994) closed the series. In 1995 he was nominated for Oscars for directing and for screenplay. He died in Warsaw in March 1996.

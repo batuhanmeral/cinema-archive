@@ -1,0 +1,5 @@
+Lupu Pick was born in Iași on 2 January 1886, to a Jewish Austrian father and a Romanian mother. He acted on stage in Hamburg, Flensburg and Berlin before 1910, and between 1910 and 1928 he appeared in fifty films. In 1917 he founded the production company Rex-Film AG, and he later sat on the boards of German film industry and film directors' associations.
+
+All three films he directed in the archive belong to its [German Expressionism](movement:german-expressionism) selection, and [Edith Posca](person:edith-posca) acts in each. He produced and directed [Nights of Terror](film:nights-of-terror-1921) (1921), and in the same year wrote, produced and directed [Shattered](film:shattered-1921), in which [Werner Krauss](person:werner-krauss) plays a railway linesman and Pick himself appears as a traveller.
+
+He produced and directed [New Year's Eve](film:new-year-s-eve-1924) (1924), with [Eugen Klöpfer](person:eugen-klopfer). In front of the camera, he played Dr. Masimoto in [Fritz Lang](person:fritz-lang)'s [Spies](film:spies-1928) (1928). He died in Berlin on 7 March 1931.

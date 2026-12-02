@@ -1,0 +1,5 @@
+Val Guest was born Valmond Maurice Grossman in London on 11 December 1911. He entered the film industry in the early 1930s as a writer of comedies, later directing them too, and his career lasted until the early 1980s. He directed fourteen films for Hammer and is best known for those and for his science fiction.
+
+He co-wrote [The Quatermass Xperiment](film:the-quatermass-xperiment-1955) (1955) with Richard Landau and shot it as if it were a television documentary; [Brian Donlevy](person:brian-donlevy) plays Quatermass. He produced and directed [Expresso Bongo](film:expresso-bongo-1959) (1959), with [Laurence Harvey](person:laurence-harvey), which gave an early part to Cliff Richard.
+
+He wrote [The Day the Earth Caught Fire](film:the-day-the-earth-caught-fire-1961) (1961) with Wolf Mankowitz and also produced and directed it; the script won them a BAFTA. He was one of five credited directors on the James Bond spoof [Casino Royale](film:casino-royale-1967) (1967), alongside [John Huston](person:john-huston) among others. He died in Palm Springs on 10 May 2006.

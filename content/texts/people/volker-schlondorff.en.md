@@ -1,0 +1,5 @@
+Volker Schlöndorff was born in Wiesbaden on 31 March 1939 and moved to Paris in 1956, where he studied politics at the Sorbonne while attending film school. [Louis Malle](person:louis-malle) took him on as an assistant on Zazie in the Metro in 1960.
+
+He returned to Germany for his first feature, [Young Törless](film:young-torless-1966) (1966), which he adapted from Robert Musil's novel and which Malle produced; it premiered at Cannes. All four of his films in the archive belong to its [New German Cinema](movement:new-german-cinema) selection. He co-wrote and co-directed [The Lost Honor of Katharina Blum](film:the-lost-honor-of-katharina-blum-1975) (1975) with [Margarethe von Trotta](person:margarethe-von-trotta), then his wife; it was the movement's first financial hit.
+
+He was among the directors of the collective film [Germany in Autumn](film:germany-in-autumn-1978) (1978). His adaptation of Günter Grass's [The Tin Drum](film:the-tin-drum-1979) (1979) won the Palme d'Or and the Oscar for foreign-language film. [Angela Winkler](person:angela-winkler), [Mario Adorf](person:mario-adorf) and [Heinz Bennent](person:heinz-bennent) act in his last three films here.

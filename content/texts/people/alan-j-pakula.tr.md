@@ -1,0 +1,5 @@
+Alan J. Pakula 7 Nisan 1928'de New York'un Bronx semtinde doğdu. Yale'de tiyatro okudu. Hollywood'daki ilk işi Warner Bros.'un çizgi film bölümünde asistanlıktı.
+
+Sinemaya yapımcı olarak başladı. [Robert Mulligan](person:robert-mulligan), [Fear Strikes Out](film:fear-strikes-out-1957) (1957) ve [Bülbülü Öldürmek](film:to-kill-a-mockingbird-1962) (1962) filmlerini onun yapımcılığında çekti. İkinci film üç Oscar kazandı, Pakula da yapımcı olarak en iyi film dalında aday gösterildi.
+
+Yönettiği gerilim filmlerinden [Klute](film:klute-1971) (1971) ve [Parallax Esrarı](film:the-parallax-view-1974) (1974) filmlerinin yapımcılığını da üstlendi. Klute, [Jane Fonda](person:jane-fonda)'ya Oscar getirdi ve arşivin [Neo-Noir](collection:neo-noir) koleksiyonunda yer alıyor. Watergate skandalını anlatan [Başkanın Bütün Adamları](film:all-the-president-s-men-1976) (1976) sonradan paranoya üçlemesi diye anılan dizinin son filmi oldu. Film dört Oscar kazandı, Pakula yönetmenlik dalında aday gösterildi. Sophie's Choice uyarlaması ise ona senaryo dalında adaylık getirdi. 19 Kasım 1998'de Melville'de öldü.

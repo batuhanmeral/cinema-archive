@@ -35,9 +35,7 @@ describe('HomePage', () => {
       for (const [i, slug] of ['movements', 'collections', 'archive', 'directors'].entries()) {
         const link = screen.getByRole('link', { name: full[i] })
         expect(link).toHaveAttribute('href', `${english ? '/en' : ''}/${slug}`)
-        // Arşiv sayfası artık var; yalnızca yönetmenler bağlantısı prefetch kapalı kalır.
-        if (i === 3) expect(link).toHaveAttribute('data-prefetch', 'off')
-        else expect(link).not.toHaveAttribute('data-prefetch')
+        expect(link).not.toHaveAttribute('data-prefetch')
       }
       expect(
         within(screen.getByRole('region', { name: labels[2] })).getAllByRole('listitem'),
@@ -46,7 +44,7 @@ describe('HomePage', () => {
       expect(within(directorRail).getAllByRole('listitem')).toHaveLength(12)
       within(directorRail)
         .getAllByRole('link')
-        .forEach((link) => expect(link).toHaveAttribute('data-prefetch', 'off'))
+        .forEach((link) => expect(link).not.toHaveAttribute('data-prefetch'))
       expect(container.querySelector('main')?.lastElementChild).toHaveTextContent(
         english ? 'This product uses the TMDB API' : "Bu site TMDB API'sini kullanır",
       )

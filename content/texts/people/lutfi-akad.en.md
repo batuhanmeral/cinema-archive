@@ -1,0 +1,5 @@
+Lütfi Akad was born in Istanbul on 2 September 1916. He went to the Jeanne d'Arc school and Galatasaray High School and studied finance at the Istanbul Higher School of Economics and Commerce. While working as a financial adviser at the company Sema Film, he wrote articles on theatre and cinema.
+
+He directed his first film, Vurun Kahpeye, in 1949, adapting Halide Edib Adıvar's novel, and became one of the leading figures of the "Director Generation". All three of his films in the archive are in its [Yeşilçam Classics](collection:yesilcam-classics) collection. In [My Prostitute Love](film:my-prostitute-love-1968) (1968) he directed [Türkan Şoray](person:turkan-soray).
+
+His 1970s trilogy, which he wrote and directed, began with [The Bride](film:the-bride-1973) (1973) and [The Wedding](film:the-wedding-1973) (1973), both with [Hülya Koçyiğit](person:hulya-kocyigit) and [Kamran Usluer](person:kamran-usluer), and closed with The Sacrifice. He then left the cinema to direct adaptations for television and taught for twenty years at Mimar Sinan Fine Arts University. He died in Istanbul on 19 November 2011, aged 95.

@@ -85,7 +85,7 @@ describe('SearchBox', () => {
     await user.tab()
     await user.click(input())
     expect(loader.load).toHaveBeenCalledTimes(1)
-    expect(loader.load).toHaveBeenCalledWith('tr')
+    expect(loader.load).toHaveBeenCalledWith('tr', { people: true })
   })
 
   it('opens a listbox from two characters with combobox attributes', async () => {

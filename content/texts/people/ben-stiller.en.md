@@ -1,0 +1,5 @@
+Ben Stiller was born in New York City on 30 November 1965, the son of the comedians Jerry Stiller and Anne Meara. He started out writing mock documentaries, then produced and hosted thirteen episodes of the sketch series The Ben Stiller Show. His first feature as a director was Reality Bites (1994).
+
+He directed [The Cable Guy](film:the-cable-guy-1996) (1996) and played a small part in it. In 1998 he put directing aside to star in the Farrelly brothers' [There's Something About Mary](film:there-s-something-about-mary-1998), and he went on to act in [Mystery Men](film:mystery-men-1999) (1999), Jay Roach's [Meet the Parents](film:meet-the-parents-2000) (2000) and [Wes Anderson](person:wes-anderson)'s [The Royal Tenenbaums](film:the-royal-tenenbaums-2001) (2001).
+
+[Zoolander](film:zoolander-2001) (2001) grew out of a short sketch he developed with Drake Sather about a male model; he wrote, produced, directed and starred in the feature. He did the same on [Tropic Thunder](film:tropic-thunder-2008) (2008). [Owen Wilson](person:owen-wilson) appears in four of his films in the archive.

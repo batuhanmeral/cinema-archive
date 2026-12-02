@@ -1,0 +1,188 @@
+{
+  "tmdbId": 39993,
+  "slug": "short-night-of-glass-dolls-1971",
+  "year": 1971,
+  "runtime": 97,
+  "originalTitle": "La corta notte delle bambole di vetro",
+  "title": {
+    "en": "Short Night of Glass Dolls",
+    "tr": "La corta notte delle bambole di vetro"
+  },
+  "overview": {
+    "en": "An American journalist in Prague searches for his girlfriend who has suddenly disappeared.",
+    "tr": null
+  },
+  "poster": {
+    "tr": "/i9NVwOKd0qxq2IH5tWXo81bSth2.jpg",
+    "en": "/gL94F5S6ILqF2PAD5bgxIwjtStv.jpg"
+  },
+  "backdrops": [
+    "/pf1U1q3cdbFLCZyIBQZtkeCkUms.jpg",
+    "/kQybJzLFV3czMPR1RC4EZJldjxW.jpg",
+    "/8o4WKiaSSlG4CFS9VCeo7SczqDw.jpg",
+    "/aEN0pmozKxpK67sSDQOuY5rWUMn.jpg",
+    "/a4oY71swadyk06lPkCanMt2NIMZ.jpg",
+    "/9zBFYNJjefpHtEEx7IR2qvcih6f.jpg",
+    "/cU2iWkLanxXYhY6v1dj5tuUkloP.jpg",
+    "/bnYKsKWWvpIaErI1TiSrb2f44Ja.jpg",
+    "/cV4vsmotJYJQ8I5DnHB5lusXh5W.jpg",
+    "/hF3Bd2yA6v8TiCUTcIEOX46wK9f.jpg"
+  ],
+  "trailerKey": "zE4ef3Hk8bg",
+  "genreIds": [
+    27,
+    53,
+    9648
+  ],
+  "keywordIds": [
+    3530,
+    10941,
+    12570
+  ],
+  "countries": [
+    "DE",
+    "IT",
+    "YU"
+  ],
+  "languages": [
+    "it"
+  ],
+  "studios": [
+    "Jadran film",
+    "Dieter Geissler Filmproduktion",
+    "Doria G. Film"
+  ],
+  "crew": [
+    {
+      "personId": 41092,
+      "job": "director"
+    },
+    {
+      "personId": 4011491,
+      "job": "writer"
+    },
+    {
+      "personId": 41092,
+      "job": "writer"
+    },
+    {
+      "personId": 935976,
+      "job": "producer"
+    },
+    {
+      "personId": 5556,
+      "job": "cinematographer"
+    },
+    {
+      "personId": 1259,
+      "job": "composer"
+    }
+  ],
+  "cast": [
+    {
+      "personId": 8742,
+      "character": "Jessica",
+      "order": 0
+    },
+    {
+      "personId": 9762,
+      "character": "Gregory Moore",
+      "order": 1
+    },
+    {
+      "personId": 10254,
+      "character": "Jacques Versain",
+      "order": 2
+    },
+    {
+      "personId": 10458,
+      "character": "Mira Svoboda",
+      "order": 3
+    },
+    {
+      "personId": 260683,
+      "character": "Professor Karting",
+      "order": 4
+    },
+    {
+      "personId": 25815,
+      "character": "Valinski",
+      "order": 5
+    },
+    {
+      "personId": 1046833,
+      "character": "Ivan",
+      "order": 6
+    },
+    {
+      "personId": 146997,
+      "character": "Kommissar Kierkoff",
+      "order": 7
+    },
+    {
+      "personId": 919804,
+      "character": "Doctor",
+      "order": 8
+    },
+    {
+      "personId": 1321590,
+      "character": "Pravski - Blind Man",
+      "order": 9
+    },
+    {
+      "personId": 33810,
+      "character": "Morgue Employee",
+      "order": 10
+    },
+    {
+      "personId": 1905381,
+      "character": "Girl with Jacques",
+      "order": 11
+    },
+    {
+      "personId": 1142264,
+      "character": "Librarian",
+      "order": 12
+    },
+    {
+      "personId": 587452,
+      "character": "Street Singer",
+      "order": 13
+    },
+    {
+      "personId": 4644,
+      "character": "Nastassja - Gregory's Neighbor",
+      "order": 14
+    },
+    {
+      "personId": 587454,
+      "character": "Morgue Employee",
+      "order": 15
+    },
+    {
+      "personId": 1140948,
+      "character": "Nurse",
+      "order": 16
+    },
+    {
+      "personId": 1206360,
+      "character": "Pierre",
+      "order": 17
+    },
+    {
+      "personId": 1316572,
+      "character": "Walter",
+      "order": 18
+    },
+    {
+      "personId": 2557644,
+      "character": "Old Man",
+      "order": 19
+    }
+  ],
+  "awards": {},
+  "voteCount": 110,
+  "sources": [
+    "collection:giallo"
+  ]
+}

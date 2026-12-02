@@ -1,0 +1,5 @@
+Fruit Chan was born in Guangzhou on 15 April 1959. His family moved to Hong Kong in July 1971. They were poor, and he worked in an electronics factory while finishing school at night. A later job as a projectionist in Jordan, Hong Kong, drew him towards international cinema.
+
+He began [Made in Hong Kong](film:made-in-hong-kong-1997) in 1994 with HK$500,000 and film stock left over from other productions. He wrote it himself and cast the untrained Sam Lee in the lead, a habit he kept in later films. Released in 1997, it won awards at home and abroad and made his name; the archive lists it under both the [Hong Kong New Wave](movement:hong-kong-new-wave) and [Black Comedy](collection:black-comedy).
+
+In 2004 he wrote and directed [Dumplings](film:dumplings-2004) as a feature and also as his short segment of [Three... Extremes](film:three-extremes-2004), alongside segments by [Park Chan-wook](person:park-chan-wook) and [Takashi Miike](person:takashi-miike). [Bai Ling](person:bai-ling) and [Tony Leung Ka-fai](person:tony-leung-ka-fai) act in both versions.

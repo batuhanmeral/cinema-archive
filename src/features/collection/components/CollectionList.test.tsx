@@ -11,8 +11,8 @@ const rows = [
     year: 1963,
     originalTitle: 'Il primo',
     overview: 'Bir özet.',
-    directors: [{ text: 'Mario Bava', href: '/person/mario-bava', prefetch: false as const }],
-    genres: [{ text: 'Gerilim', href: '/archive?genre=53', prefetch: false as const }],
+    directors: [{ text: 'Mario Bava', href: '/person/mario-bava' }],
+    genres: [{ text: 'Gerilim', href: '/archive?genre=53' }],
     themes: [],
   },
 ]

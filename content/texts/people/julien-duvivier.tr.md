@@ -1,0 +1,5 @@
+Julien Duvivier 8 Ekim 1896'da Lille'de doğdu. 1916'da Théâtre de l'Odéon'da oyuncu olarak başladı. İki yıl sonra Gaumont'ta senaryo yazdı ve [Louis Feuillade](person:louis-feuillade) gibi yönetmenlere asistanlık yaptı. İlk filmini 1919'da yönetti. 1920'lerdeki filmlerinin birçoğu dinî konuları işler.
+
+[Jean Gabin](person:jean-gabin)'le ilk kez Maria Chapdelaine'de (1934) çalıştı. Gabin, arşivin [Fransız Şiirsel Gerçekçiliği](movement:french-poetic-realism) seçkisindeki üç filminin üçünde de başroldedir. [La Bandera](film:la-bandera-1935) (1935) senaryosunu Charles Spaak'la yazdı. [Charles Vanel](person:charles-vanel)'in de oynadığı [La Belle Équipe](film:la-belle-equipe-1936) (1936) filminin senaryosunu ortak yazdı.
+
+Henri La Barthe'la yazdığı ve Cezayir'in Kasbah'ındaki gangsterler arasında geçen [Pépé le Moko](film:pepe-le-moko-1937) (1937), Gabin'i uluslararası bir yıldız yaptı. Aynı yıl Un Carnet de Bal'ı çekti. Sonraki filmleri arasında The Little World of Don Camillo ve Panique var. 29 Ekim 1967'de Paris'te öldü.

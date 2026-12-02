@@ -1,0 +1,5 @@
+Christopher Nolan 30 Temmuz 1970'te Londra'nın Westminster bölgesinde doğdu. University College London'da İngiliz edebiyatı okudu, uzun metraja geçmeden önce kısa filmler çekti.
+
+İkinci filmi [Akıl Defteri](film:memento-2000) (2000), kardeşi Jonathan'ın "Memento Mori" adlı öyküye dönüştürdüğü bir fikirden çıktı. Christopher bu fikri tersten anlatılan bir senaryoya çevirdi. Film ilk gösterimini Venedik'te yaptı ve ona senaryo dalında Oscar adaylığı getirdi. Ardından [Steven Soderbergh](person:steven-soderbergh) onu Warner Bros.'a önerdi.
+
+[Prestij](film:the-prestige-2006) (2006) ile [Kara Şövalye](film:the-dark-knight-2008) (2008) filmlerini yazdı, yönetti ve yapımcılığını üstlendi. İkincisinin senaryosunu Jonathan'la yazdı. Kara Şövalye iki Oscar kazandı. [Christian Bale](person:christian-bale) ve [Michael Caine](person:michael-caine) iki filmde de oynuyor. Akıl Defteri ile Kara Şövalye arşivin [Neo-Noir](collection:neo-noir) koleksiyonunda. 2019'da CBE nişanı aldı, 2024'te şövalye unvanı verildi.

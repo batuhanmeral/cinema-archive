@@ -1,0 +1,5 @@
+Norifumi Suzuki 26 Kasım 1933'te Shizuoka'da doğdu. 1956'da iktisat eğitimini bırakıp Toei'nin Kyoto stüdyosunda asistan olarak çalışmaya başladı. İlk senaryo imzasını 1963'te Takaharu Sawada'yla paylaştı, ilk filmini 1965'te yönetti. 1984'e kadar Toei'de kaldı, sonra bağımsız çalıştı.
+
+1972 ve 1974'te [Ryoko Ema](person:ryoko-ema)'nın oynadığı üç film yazıp yönetti: 1972 yapımı [Girl Boss Guerilla](film:girl-boss-guerilla-1972) ve [The Erotomaniac Daimyo](film:the-erotomaniac-daimyo-1972) ile [Yumi Takigawa](person:yumi-takigawa)'nın da oynadığı [The Transgressor](film:the-transgressor-1974) (1974).
+
+[Bunta Sugawara](person:bunta-sugawara)'yla çektiği 1975 tarihli kamyoncu filmi, dokuz devam filmi olan Torakku Yarō serisini başlattı. En çok bu seriyle tanınır. Aynı yıl Kazuhiko Yamaguchi'nin yönettiği, [Sonny Chiba](person:sonny-chiba) ve Takigawa'nın oynadığı [Karate Bullfighter](film:karate-bullfighter-1975) filminin senaryosunu yazdı. Chiba, Suzuki'nin yazıp yönettiği [Roaring Fire](film:roaring-fire-1981) (1981) filminde de başroldedir. 15 Mayıs 2014'te Musashino'da öldü.

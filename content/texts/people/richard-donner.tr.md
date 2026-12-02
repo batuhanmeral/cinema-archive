@@ -1,0 +1,5 @@
+Richard Donner 24 Nisan 1930'da Bronx'ta Richard Donald Schwartzberg adıyla doğdu. Büyükbabasının Brooklyn'deki sineması filmlerle ilk temasıydı. 1957'de televizyonda yönetmenliğe başladı, The Rifleman, The Twilight Zone ve The Fugitive gibi dizilerde çalıştı. İlk uzun metrajı, düşük bütçeli havacılık draması X-15'i 1961'de çekti.
+
+Asıl çıkışını [Gregory Peck](person:gregory-peck) ve [Lee Remick](person:lee-remick)'li korku filmi [Kehanet](film:the-omen-1976) (1976) ile yaptı. Film bir Oscar kazandı ve arşivin [Yeni Hollywood](movement:new-hollywood) seçkisinde yer alıyor. İki yıl sonra Christopher Reeve'in başrolde olduğu [Superman](film:superman-1978) (1978) filmini yönetti.
+
+[Define Avcıları](film:the-goonies-1985) (1985) filminin yapımcısı ve yönetmeni oldu, ardından Scrooged'u ve Lethal Weapon filmlerini çekti. Tales from the Crypt dizisinin yapımcılığını üstlendi, DC için çizgi roman yazılarına ortak oldu. Altmış yılı aşan kariyerinin ardından 5 Temmuz 2021'de West Hollywood'da öldü.

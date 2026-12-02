@@ -1,0 +1,5 @@
+Ernst Marischka was born in Vienna on 2 January 1893, the brother of Hubert Marischka. Between 1913 and 1962 he wrote for more than ninety films, and from 1915 he directed twenty-nine. A Song to Remember (1945) brought him an Oscar nomination for original screenplay.
+
+His best-known work is a trilogy about the life of Empress Elisabeth of Austria, which he wrote, produced and directed in three successive years: [Sissi](film:sissi-1955) (1955), [Sissi: The Young Empress](film:sissi-the-young-empress-1956) (1956) and [Sissi: The Fateful Years of an Empress](film:sissi-the-fateful-years-of-an-empress-1957) (1957).
+
+He kept the same company for all three films. [Romy Schneider](person:romy-schneider) plays Elisabeth and [Karlheinz Böhm](person:karlheinz-bohm) plays Emperor Franz Joseph, and [Magda Schneider](person:magda-schneider), [Gustav Knuth](person:gustav-knuth), [Josef Meinrad](person:josef-meinrad) and [Vilma Degischer](person:vilma-degischer) return in each part. He died in Chur on 12 May 1963.

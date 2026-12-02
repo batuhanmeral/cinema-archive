@@ -1,0 +1,5 @@
+Ang Lee 23 Ekim 1954'te Tayvan'ın Pingtung ilçesine bağlı Chaozhou'da doğdu. Ailesi Çin İç Savaşı'ndan sonra Jiangxi'den Tayvan'a gelmişti. Babası Hualien'deki bir öğretmen okuluna müdür olunca aile oraya taşındı.
+
+1975'te sonradan Tayvan Ulusal Sanat Üniversitesi adını alacak okuldan mezun olup ABD'ye gitti. Pushing Hands'le başlayan aile filmleri üçlemesini, senaryosunu da yazdığı [Eat Drink Man Woman](film:eat-drink-man-woman-1994) (1994) ile kapattı. Bu filmi yapımcı Hsu Li-kong'un çağrısıyla Tayvan'a dönüp Taipei'de çekti.
+
+Yapımcılığını da üstlendiği [Kaplan ve Ejderha](film:crouching-tiger-hidden-dragon-2000) (2000) için ABD, Tayvan, Hong Kong, Malezya ve Çin'den bir ekip kurdu. Eileen Chang'in kısa romanından uyarladığı, yapımcısı da olduğu [Dikkat Şehvet](film:lust-caution-2007) (2007) Venedik'te Altın Aslan kazandı. İki film de arşivin [Hong Kong Dövüş ve Aksiyon Sineması](collection:hong-kong-martial-arts-and-action) koleksiyonunda. Altın Ayı'yı iki kez kazanan tek yönetmen olan Lee'ye 2020'de BAFTA Fellowship ödülü verildi.

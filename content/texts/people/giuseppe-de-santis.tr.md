@@ -1,0 +1,5 @@
+Giuseppe De Santis 11 Şubat 1917'de Fondi'de doğdu. Felsefe ve edebiyat okuduktan sonra Roma'da sinema okuluna gitti. Cinema dergisinde yazması, onu Cesare Zavattini çevresindeki yeni bir İtalyan sineması tartışmalarına soktu. Kardeşi Pasqualino görüntü yönetmeni oldu, eşi Gordana Miletić oyunculuktan önce balerindi.
+
+Arşivdeki beş filmi de [İtalyan Yeni Gerçekçiliği](movement:italian-neorealism) seçkisinde yer alıyor. Sinemaya senarist olarak girdi. [Luchino Visconti](person:luchino-visconti)'nin ilk filmi [Tutku](film:obsession-1943) (1943) ile Aldo Vergano'nun [Il Sole sorge ancora](film:outcry-1946) (1946) filminin senaryosunda çalıştı.
+
+Ortak yazıp yönettiği üçüncü filmi [Riso amaro](film:bitter-rice-1949) (1949), pirinç tarlalarında çalışan kadınların arasında geçer ve Silvana Mangano'yu yıldız yaptı. Ardından anlatıcılığını da yaptığı [Non c'è pace tra gli ulivi](film:under-the-olive-tree-1950) (1950) ve [Roma, ore 11](film:rome-11-00-1952) (1952) geldi. [Raf Vallone](person:raf-vallone) bu son üç filmde oynar. [Carlo Lizzani](person:carlo-lizzani) Il Sole sorge ancora'dan itibaren senaryolarına ortak oldu. 16 Mayıs 1997'de Roma'da öldü.

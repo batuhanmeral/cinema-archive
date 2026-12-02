@@ -1,0 +1,5 @@
+Bob Rafelson was born in New York City on 21 February 1933. He co-founded the production company Raybert, later BBS, where he directed his own films and produced other people's, among them [Easy Rider](film:easy-rider-1969) (1969) and [The Last Picture Show](film:the-last-picture-show-1971) (1971). Both belong to the archive's [New Hollywood](movement:new-hollywood) selection.
+
+His first feature, [Head](film:head-1968) (1968), starred the Monkees; he co-wrote it with [Jack Nicholson](person:jack-nicholson). He then produced and directed [Five Easy Pieces](film:five-easy-pieces-1970) (1970), with Nicholson in the lead and his wife Toby Rafelson as production designer. Easy Rider, Five Easy Pieces and The Last Picture Show were all later added to the National Film Registry.
+
+Nicholson worked with him a third time on [The Postman Always Rings Twice](film:the-postman-always-rings-twice-1981) (1981), which Rafelson produced and directed and which is in the archive's [Neo-Noir](collection:neo-noir) collection. He died in Aspen on 23 July 2022.

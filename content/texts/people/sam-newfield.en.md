@@ -1,0 +1,5 @@
+Sam Newfield was born Samuel Neufeld in New York City on 6 December 1899 and sometimes directed under the names Sherman Scott and Peter Stewart. From the silent era until 1958 he directed more than 250 features, at times over twenty in a single year, and he has been called the most prolific director of the sound era.
+
+Many of his films were cheap westerns made for PRC Pictures, the studio his brother Sigmund ran. He also made one- and two-reel comedies, training and industrial films and television episodes. [The Terror of Tiny Town](film:the-terror-of-tiny-town-1938) (1938) and the horror film [The Mad Monster](film:the-mad-monster-1942) (1942) come from these years.
+
+He directed the science fiction adventure [Lost Continent](film:lost-continent-1951) (1951), with [Cesar Romero](person:cesar-romero) and [John Hoyt](person:john-hoyt), which is in the archive's [1950s B-Movie Science Fiction](collection:1950s-b-movie-science-fiction) collection. He died in Los Angeles on 10 November 1964.

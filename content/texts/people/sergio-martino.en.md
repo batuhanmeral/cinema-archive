@@ -1,0 +1,5 @@
+Sergio Martino was born in Rome on 19 July 1938. His brother Luciano, a producer, was one of his first employers, and he assisted [Mario Bava](person:mario-bava) on The Whip and the Body before directing. He has worked in television as well as cinema, as a writer and producer as well as a director.
+
+He is best known for his gialli of the early 1970s, sometimes more than one a year, and all four of his films in the archive are in its [Giallo](collection:giallo) collection. [Edwige Fenech](person:edwige-fenech) and [Ivan Rassimov](person:ivan-rassimov) act in the first three: [The Strange Vice of Mrs. Wardh](film:the-strange-vice-of-mrs-wardh-1971) (1971), [All the Colours of the Dark](film:all-the-colours-of-the-dark-1972) (1972), in which Martino appears briefly himself, and [Your Vice Is a Locked Room and Only I Have the Key](film:your-vice-is-a-locked-room-and-only-i-have-the-key-1972) (1972).
+
+He wrote [Torso](film:torso-1973) (1973) with Ernesto Gastaldi and directed it, with [Suzy Kendall](person:suzy-kendall) in the lead.

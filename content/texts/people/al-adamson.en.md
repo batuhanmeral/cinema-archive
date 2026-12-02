@@ -1,0 +1,5 @@
+Al Adamson was born in Hollywood on 25 July 1929 to two silent-film performers, Victor Adamson and Dolores Booth. His father acted under the names Denver Dixon and Art Mix, and the boy appeared in his father's Desert Mesa. Later he assisted his father on Halfway to Hell.
+
+With Sam Sherman he founded Independent-International Pictures, which produced many of the 33 features he directed. [Horror of the Blood Monsters](film:horror-of-the-blood-monsters-1970) (1970) reached drive-ins under that title with a poster by the comic book artist Neal Adams; Adamson also played an uncredited vampire in it. In 1971 he produced and directed [Brain of Blood](film:brain-of-blood-1971) and [Dracula vs. Frankenstein](film:dracula-vs-frankenstein-1971). The nightclub he managed served as a location for Psycho-A-Go-Go, and his wife, the singer and actress Regina Carrol, worked in many of his films.
+
+In the early 1980s he left filmmaking for real estate. In 1995 he was murdered by a contractor he had hired to work on his house in Indio.

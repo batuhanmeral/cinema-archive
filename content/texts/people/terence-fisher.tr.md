@@ -1,0 +1,5 @@
+Terence Fisher 23 Şubat 1904'te Londra'da doğdu. On altı yaşında okulu bırakıp beş yıl ticaret gemilerinde çalıştı. 1933'te Lime Grove stüdyolarında klaket tutarak sinemaya girdi, ardından kurguya geçti.
+
+Hammer, ilk renkli korku filmi [Frankenstein'ın Laneti](film:the-curse-of-frankenstein-1957) (1957) için onu yönetmen olarak seçti. Film, stüdyonun gotik korkuyla uzun süren ilişkisini başlattı ve [Peter Cushing](person:peter-cushing) ile [Christopher Lee](person:christopher-lee)'yi dönemin önde gelen korku oyuncuları yaptı. Ardından Dracula (1958), The Mummy (1959) ve Cushing'in yine başrolde olduğu başarılı devam filmi [The Revenge of Frankenstein](film:the-revenge-of-frankenstein-1958) (1958) geldi.
+
+Hammer dışında, Planet Film Productions için çektiği bilimkurgu filmi [Island of Terror](film:island-of-terror-1966) (1966) filminde Cushing'i yeniden yönetti. Hammer'a dönünce Lee'yle birlikte Dennis Wheatley'nin romanından [The Devil Rides Out](film:the-devil-rides-out-1968) (1968) filmini yaptı. Film en iyi işleri arasında sayılır. 18 Haziran 1980'de Twickenham'da öldü.

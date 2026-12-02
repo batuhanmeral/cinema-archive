@@ -1,0 +1,5 @@
+Andrei Tarkovsky 4 Nisan 1932'de, Moskova'nın 500 kilometre kadar doğusunda, Yuryevets yakınlarındaki Zavrajye köyünde doğdu. Babası şair ve çevirmen Arseni Tarkovsky'ydi. Devlet sinema okulu VGIK'te okudu, hocası ve akıl hocası Mihail Romm'du. Daha öğrenciyken Mosfilm'e bir senaryo sattı.
+
+İlk uzun filmi [İvan'ın Çocukluğu](film:ivan-s-childhood-1962) (1962), Venedik'te Altın Aslan kazandı. İkinci filmi [Andrei Rublev](film:andrei-rublev-1966) (1966) oldu. [Solaris](film:solaris-1972)'i (1972) yazıp yönetti. Ayna'dan (1975) sonra [İz Sürücü](film:stalker-1979)'yü (1979) çekti. [Mykola Hrynko](person:mykola-hrynko) bu dört filmin hepsinde, [Anatoliy Solonitsyn](person:anatoliy-solonitsyn) son üçünde oynar.
+
+İlk beş uzun filmini Sovyetler Birliği'nde çekti ve devletin sinema yöneticileriyle yıllarca çatıştı. 1982'de İtalya'ya gitti ve orada Nostalji'yi (1983) çekti. Mosfilm projeden çekilince filmi RAI finanse etti. 10 Temmuz 1984'te Milano'da Sovyetler Birliği'ne dönmeyeceğini açıkladı. Yurt dışında çektiği Kurban (1986) BAFTA ödülü aldı. 29 Aralık 1986'da Paris'te kanserden öldü. 1990'da, ölümünden sonra Lenin Ödülü'ne layık görüldü.

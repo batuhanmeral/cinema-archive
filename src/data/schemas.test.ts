@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { makeFilm } from './fixtures'
-import { filmSchema, movementSchema } from './schemas'
+import { makeFilm, makePersonPage } from './fixtures'
+import { filmSchema, movementSchema, partialDateSchema, personPagesFileSchema } from './schemas'
 
 describe('filmSchema', () => {
   it('accepts the fixture film', () => expect(filmSchema.parse(makeFilm())).toEqual(makeFilm()))
@@ -41,4 +41,38 @@ describe('movementSchema', () => {
     expect(parse({ years: { start: 1966, end: 1958 } }).success).toBe(false))
   it('rejects empty countries', () => expect(parse({ countries: [] }).success).toBe(false))
   it('rejects empty filmIds', () => expect(parse({ filmIds: [] }).success).toBe(false))
+})
+
+describe('partialDateSchema', () => {
+  it('accepts year, month and day precision', () => {
+    for (const value of ['1930', '1930-12', '1930-12-03']) {
+      expect(partialDateSchema.safeParse(value).success, value).toBe(true)
+    }
+  })
+  it('rejects other shapes', () => {
+    for (const value of ['', '30', '1930-1', '1930-12-3', '1930-12-03T00:00:00Z']) {
+      expect(partialDateSchema.safeParse(value).success, value).toBe(false)
+    }
+  })
+})
+
+describe('personPagesFileSchema', () => {
+  it('accepts pages sorted by id', () =>
+    expect(
+      personPagesFileSchema.safeParse([makePersonPage({ tmdbId: 1 }), makePersonPage({ tmdbId: 2 })])
+        .success,
+    ).toBe(true))
+  it('rejects a duplicate id', () =>
+    expect(personPagesFileSchema.safeParse([makePersonPage(), makePersonPage()]).success).toBe(
+      false,
+    ))
+  it('rejects unsorted ids', () =>
+    expect(
+      personPagesFileSchema.safeParse([makePersonPage({ tmdbId: 2 }), makePersonPage({ tmdbId: 1 })])
+        .success,
+    ).toBe(false))
+  it('rejects a lowercase country code', () =>
+    expect(personPagesFileSchema.safeParse([makePersonPage({ countries: ['fr'] })]).success).toBe(
+      false,
+    ))
 })

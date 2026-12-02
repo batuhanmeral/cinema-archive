@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { ArchiveFilm, ArchiveGroup } from '@/features/archive/schemas'
+import type { ArchiveFilm, ArchiveGroup, SearchPerson } from '@/features/archive/schemas'
 import type { Matcher } from './matcher'
 import { buildDropdownRows } from './rows'
 
@@ -26,8 +26,17 @@ const group = (kind: ArchiveGroup['kind'], i: number, filmCount: number): Archiv
   image: '/image.jpg',
 })
 
-function stub(films: ArchiveFilm[], groups: ArchiveGroup[]): Matcher {
+const person = (i: number, role: SearchPerson['role'], films: number): SearchPerson => ({
+  slug: `person-${i}`,
+  name: `Person ${i}`,
+  role,
+  films,
+  image: i === 1 ? '/face.jpg' : null,
+})
+
+function stub(films: ArchiveFilm[], groups: ArchiveGroup[], people: SearchPerson[] = []): Matcher {
   return {
+    people: () => people.map((p, i) => ({ person: p, score: i / 100 })),
     films: () => films.map((f, i) => ({ film: f, score: i / 100 })),
     groups: () => groups.map((g, i) => ({ group: g, score: i / 100 })),
   }
@@ -104,5 +113,45 @@ describe('buildDropdownRows', () => {
   it('cleans the query in the archive link', () => {
     const result = buildDropdownRows(stub(tenFilms, []), '  iz sürücü ', 'en')
     expect(result.archiveHref).toBe('/en/archive?q=iz%20s%C3%BCr%C3%BCc%C3%BC')
+  })
+
+  it('puts up to two people first, then movements, collections, films', () => {
+    const people = [person(1, 'director', 9), person(2, 'actor', 12), person(3, 'actor', 4)]
+    const { rows, filmTotal } = buildDropdownRows(stub(tenFilms, mixed, people), 'godard', 'tr')
+    expect(rows.map((row) => `${row.kind}:${row.title}`)).toEqual([
+      'person:Person 1',
+      'person:Person 2',
+      'movement:movement 1',
+      'movement:movement 2',
+      'collection:collection 1',
+      'collection:collection 2',
+    ])
+    expect(filmTotal).toBe(10)
+  })
+
+  it('writes person type lines, links and images', () => {
+    const people = [person(1, 'director', 9), person(2, 'actor', 12)]
+    const tr = buildDropdownRows(stub(tenFilms, [], people), 'godard', 'tr').rows
+    expect(tr[0]).toEqual({
+      kind: 'person',
+      href: '/person/person-1',
+      title: 'Person 1',
+      typeLine: 'Yönetmen · 9 film',
+      image: '/face.jpg',
+    })
+    expect(tr[1]!.typeLine).toBe('Oyuncu · 12 film')
+    expect(tr[1]!.image).toBeNull()
+    const en = buildDropdownRows(stub(tenFilms, [], people), 'godard', 'en').rows
+    expect(en[0]!.typeLine).toBe('Director · 9 films')
+    expect(en[1]!.typeLine).toBe('Actor · 12 films')
+    expect(en[1]!.href).toBe('/en/person/person-2')
+    expect(en.slice(2).every((row) => row.kind === 'film')).toBe(true)
+    expect(en).toHaveLength(6)
+  })
+
+  it('keeps a person row without an archive link when only people match', () => {
+    const result = buildDropdownRows(stub([], [], [person(1, 'actor', 1)]), 'person', 'en')
+    expect(result.rows[0]!.typeLine).toBe('Actor · 1 film')
+    expect(result.archiveHref).toBeNull()
   })
 })

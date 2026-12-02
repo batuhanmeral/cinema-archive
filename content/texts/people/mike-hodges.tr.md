@@ -1,0 +1,5 @@
+Mike Hodges 29 Temmuz 1932'de Bristol'da doğdu. Muhasebeci olarak diploma aldı, askerliğini bir mayın tarama gemisinde yaptı. Televizyonda prompter operatörü olarak başladı. Stüdyonun çalışmasını izlemek onu senaryo yazmaya, ardından yönetmenliğe götürdü.
+
+Ted Lewis'in romanından uyarladığı ilk uzun metrajı [Alçaklar](film:get-carter-1971) (1971) filminde başrolde [Michael Caine](person:michael-caine) vardı. Film eleştirmenlerden ve seyirciden ilgi gördü, sonradan BFI'ın en iyi 100 İngiliz filmi listesine girdi. Ardından komik gerilim Pulp (1972) ve bilimkurgu korku filmi The Terminal Man (1974) geldi.
+
+Arşivin [80'ler Aksiyon Klasikleri](collection:1980s-action-classics) koleksiyonundaki süper kahraman filmi [Fezada Çarpışanlar](film:flash-gordon-1980) (1980) filmini, ardından A Prayer for the Dying'i (1987) yönetti. [Clive Owen](person:clive-owen)'lı [Croupier](film:croupier-1998) (1998), arşivin [Neo-Noir](collection:neo-noir) koleksiyonunda. I'll Sleep When I'm Dead (2003) son filmlerinden biriydi. 17 Aralık 2022'de Dorset'te öldü.

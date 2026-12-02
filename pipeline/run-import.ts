@@ -1,9 +1,11 @@
-import type { Collection, Film, Genre, Movement, Person } from '../src/data/schemas'
+import type { Collection, Film, Genre, Movement, Person, PersonPage } from '../src/data/schemas'
 import { gatherCollectionFacts } from './collections/facts'
 import { buildCollections } from './collections/rules'
 import { type MatchedFilm, updateLock } from './lock'
 import {
+  collectionListRows,
   createMovieLoader,
+  decideCollectionRow,
   decideRow,
   expandSeries,
   loadMovies,
@@ -20,9 +22,10 @@ import {
   type MovementGathering,
   toMovement,
 } from './movements/gather'
-import { buildPeople } from './people'
+import { buildPeople, pageWorthyIds } from './people'
 import type {
   CollectionContent,
+  CollectionList,
   GroupReport,
   ImportReport,
   KeywordStat,
@@ -35,6 +38,7 @@ import type {
   YesilcamRow,
 } from './schemas'
 import type { TmdbMovie, TmdbSearchHit } from './sources/tmdb'
+import type { PersonFacts } from './sources/wikidata'
 import type { CultListEntry } from './sources/wikipedia'
 import { collectPeople, toFilm } from './transform/film'
 
@@ -49,9 +53,11 @@ export type ImportDeps = {
   categoryMembers(category: string): Promise<string[]>
   articleFilmLinks(article: string): Promise<string[]>
   genreQids(ids: number[]): Promise<Map<number, string[]>>
+  personFacts(ids: number[]): Promise<Map<number, PersonFacts>>
   movements: MovementContent[]
   movementLists: MovementList[]
   collections: CollectionContent[]
+  collectionLists: CollectionList[]
   yesilcam: YesilcamRow[]
   prevLock: LockFile | null
   prevPeople: Person[] | null
@@ -65,6 +71,7 @@ export type ImportDeps = {
 export type ImportOutput = {
   films: Film[]
   people: Person[]
+  personPages: PersonPage[]
   genres: Genre[]
   lock: LockFile
   report: ImportReport
@@ -76,6 +83,7 @@ export type ImportOutput = {
 const CULT_LIST_SOURCE = 'cult-list'
 const YESILCAM_SOURCE = 'yesilcam'
 const movementSource = (slug: string) => `movement:${slug}`
+const collectionSource = (slug: string) => `collection:${slug}`
 
 function requireMovie(movie: TmdbMovie | null, id: number): TmdbMovie {
   if (!movie) throw new Error(`TMDB movie ${id} no longer exists but is in the lock`)
@@ -146,12 +154,20 @@ async function decideCultRows(
 }
 
 type ListResult = RowResult & { list: MovementList }
+type CollectionResult = RowResult & { list: CollectionList }
 
 // El satırlarının Wikidata kimliği yoktur; arama yolundan (ya da match-fixes'ten) eşlenir.
 async function decideHandRows(deps: ImportDeps, load: MovieLoader) {
   const known = new Set(deps.movements.map((movement) => movement.slug))
   const unknown = deps.movementLists.find((list) => !known.has(list.movement))
   if (unknown) throw new Error(`Movement list for unknown movement "${unknown.movement}"`)
+  const knownCollections = new Set(deps.collections.map((collection) => collection.slug))
+  const unknownCollection = deps.collectionLists.find(
+    (list) => !knownCollections.has(list.collection),
+  )
+  if (unknownCollection) {
+    throw new Error(`Collection list for unknown collection "${unknownCollection.collection}"`)
+  }
 
   const lists: ListResult[] = await Promise.all(
     deps.movementLists.flatMap(movementListRows).map(async ({ row, list }) => ({
@@ -162,11 +178,24 @@ async function decideHandRows(deps: ImportDeps, load: MovieLoader) {
   const yesilcam = await Promise.all(
     deps.yesilcam.map((film) => decideRow(yesilcamListRow(film), deps, load, [])),
   )
-  return { lists: expandSeries(lists), yesilcam: expandSeries(yesilcam) }
+  const collectionRows: CollectionResult[] = await Promise.all(
+    deps.collectionLists.flatMap(collectionListRows).map(async (item) => ({
+      ...(await decideCollectionRow(item, deps, load)),
+      list: item.list,
+    })),
+  )
+  return {
+    lists: expandSeries(lists),
+    yesilcam: expandSeries(yesilcam),
+    collectionRows: expandSeries(collectionRows),
+  }
 }
 
 const handRowCount = (deps: ImportDeps) =>
-  deps.movementLists.reduce((count, list) => count + list.films.length, 0) + deps.yesilcam.length
+  [...deps.movementLists, ...deps.collectionLists].reduce(
+    (count, list) => count + list.films.length,
+    0,
+  ) + deps.yesilcam.length
 
 const byStartThenSlug = (a: MovementContent, b: MovementContent) =>
   a.years.start - b.years.start || a.slug.localeCompare(b.slug)
@@ -237,7 +266,7 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
   const rows = await deps.loadCultList()
   const cultResults = await decideCultRows(rows, deps, load)
   const hand = await decideHandRows(deps, load)
-  const results = [...cultResults, ...hand.lists, ...hand.yesilcam]
+  const results = [...cultResults, ...hand.lists, ...hand.yesilcam, ...hand.collectionRows]
 
   const cultIds = matchedIds(cultResults)
   const movementGroups = await gatherMovements(deps, load, new Set(cultIds), hand.lists)
@@ -247,6 +276,10 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
     ...movementGroups.map(({ content, gathering }): [string, number[]] => [
       movementSource(content.slug),
       gathering.selection.map((candidate) => candidate.tmdbId),
+    ]),
+    ...deps.collectionLists.map(({ collection }): [string, number[]] => [
+      collectionSource(collection),
+      matchedIds(hand.collectionRows.filter(({ list }) => list.collection === collection)),
     ]),
   ])
 
@@ -276,6 +309,15 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
     for (const [id, ref] of collectPeople(movie)) if (!refs.has(id)) refs.set(id, ref)
   }
   const people = buildPeople(films, refs, deps.prevPeople)
+  // Sayfa hak eden her kişi dosyada yer alır; Wikidata'da olgusu yoksa boş kayıtla.
+  const pageIds = [...pageWorthyIds(films)].sort((a, b) => a - b)
+  const facts = await deps.personFacts(pageIds)
+  const personPages = pageIds.map((tmdbId): PersonPage => {
+    const found = facts.get(tmdbId)
+    return found
+      ? { tmdbId, ...found }
+      : { tmdbId, born: null, died: null, birthPlace: null, deathPlace: null, countries: [] }
+  })
   const reportParts = await buildReport(results, load)
   const movementAdults = movementGroups.flatMap(({ gathering }) => gathering.adultExcluded)
   for (const entry of movementAdults) {
@@ -304,7 +346,13 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
     }
   })
   const factsOf = await gatherCollectionFacts(deps.collections, films, deps)
-  const { collections, sizes } = buildCollections(deps.collections, films, factsOf)
+  const handIds = new Map(
+    deps.collectionLists.map(({ collection }) => [
+      collection,
+      matchedIds(hand.collectionRows.filter(({ list }) => list.collection === collection)),
+    ]),
+  )
+  const { collections, sizes } = buildCollections(deps.collections, films, factsOf, handIds)
   const groups: ImportReport['groups'] = {
     movements: movementResults.map(({ report }) => report),
     collections: deps.collections.map(({ slug }) => {
@@ -332,6 +380,7 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
   return {
     films,
     people,
+    personPages,
     genres: await deps.fetchGenres(),
     lock,
     report,

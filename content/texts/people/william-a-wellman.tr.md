@@ -1,0 +1,5 @@
+William A. Wellman 29 Şubat 1896'da Brookline'da doğdu. Askerî pilot olarak çalıştı, sinemaya oyuncu olarak girdi. Havacılık hem tutkusu hem sık işlediği bir konuydu: sessiz filmi Wings (1927), ilk Akademi Ödülleri'nde en iyi film ödülünü aldı.
+
+Ardından suç ve macera filmleri, hiciv komedileri çekti. The Public Enemy (1931), A Star Is Born'un ilk versiyonu (1937), Nothing Sacred (1937) ve The Ox-Bow Incident (1943) bunlardandır. 1931'de [Barbara Stanwyck](person:barbara-stanwyck) ve [Joan Blondell](person:joan-blondell)'ın oynadığı [Night Nurse](film:night-nurse-1931) filmini de yönetti.
+
+[Gary Cooper](person:gary-cooper) ve [Ray Milland](person:ray-milland)'ın oynadığı [Beau Geste](film:beau-geste-1939) (1939) filminin yapımcısı ve yönetmeni oldu. [Brian Donlevy](person:brian-donlevy) bu filmdeki rolüyle Oscar'a aday gösterildi. Wellman'ın yönetiminde Oscar adaylığı alan yedi oyuncudan biridir. Ardından [Roxie Hart](film:roxie-hart-1942) (1942) filminde [Ginger Rogers](person:ginger-rogers)'ı yönetti. 9 Aralık 1975'te Los Angeles'ta öldü.
