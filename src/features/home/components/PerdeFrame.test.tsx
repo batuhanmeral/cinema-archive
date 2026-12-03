@@ -207,7 +207,7 @@ describe('PerdeFrame', () => {
     expect(transitionTypes).toHaveBeenLastCalledWith('perde-prev')
     expect(screen.getByText(counterText('1 / 16'))).toBeInTheDocument()
   })
-  it('keeps focus on the arrow through three quick wipes', async () => {
+  it('types each of three quick presses and keeps focus on the arrow', async () => {
     await renderLoadedFrame()
     const next = screen.getByRole('button', { name: 'Sonraki film' })
     next.focus()
@@ -226,9 +226,68 @@ describe('PerdeFrame', () => {
     fireEvent.pointerUp(root, { pointerType: 'touch', clientX: 100, clientY: 65 })
     expect(transitionTypes).toHaveBeenLastCalledWith('perde-next')
   })
-  it('no longer uses the keyed opacity fade', async () => {
-    const { container } = await renderLoadedFrame()
-    expect(container.querySelector('.animate-perde-fade')).toBeNull()
+  it('keeps the same arrow and backdrop nodes across a change', async () => {
+    const { root } = await renderLoadedFrame()
+    const next = screen.getByRole('button', { name: 'Sonraki film' })
+    const backdrop = root.firstElementChild
+    fireEvent.click(next)
+    expect(screen.getByRole('button', { name: 'Sonraki film' })).toBe(next)
+    expect(root.firstElementChild).toBe(backdrop)
+  })
+  it('loads the backdrops eagerly once the films are loaded', async () => {
+    vi.mocked(fetch).mockResolvedValue(
+      response(films.map((film, i) => ({ ...film, image: `/still-${i + 1}.jpg` }))),
+    )
+    const { container } = render(
+      <PerdeFrame
+        frame={{ ...frame, films: [{ ...films[0]!, image: '/still-1.jpg' }] }}
+        locale="tr"
+      />,
+    )
+    expect(container.querySelector('img')).toHaveAttribute('loading', 'lazy')
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    await screen.findByText(counterText('2 / 16'))
+    expect(container.querySelector('img')).not.toHaveAttribute('loading', 'lazy')
+  })
+  it('preloads the neighbouring backdrops once the films are loaded', async () => {
+    vi.mocked(fetch).mockResolvedValue(
+      response(films.map((film, i) => ({ ...film, image: `/still-${i + 1}.jpg` }))),
+    )
+    const { container } = render(
+      <PerdeFrame
+        frame={{ ...frame, films: [{ ...films[0]!, image: '/still-1.jpg' }] }}
+        locale="tr"
+      />,
+    )
+    expect(container.querySelector('[data-perde-preload]')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    await screen.findByText(counterText('2 / 16'))
+    const preload = container.querySelector('[data-perde-preload]')!
+    expect(preload).toHaveAttribute('hidden')
+    const sources = [...preload.querySelectorAll('img')].map((img) => img.getAttribute('src'))
+    expect(sources).toEqual([
+      expect.stringContaining('still-1.jpg'),
+      expect.stringContaining('still-3.jpg'),
+    ])
+    expect(preload.querySelector('img[loading="lazy"]')).toBeNull()
+  })
+  it('finishes a running wipe before the next one starts', async () => {
+    await renderLoadedFrame()
+    const running = [
+      { effect: { pseudoElement: '::view-transition-new(_t_1_)' }, finish: vi.fn() },
+      { effect: { pseudoElement: null }, finish: vi.fn() },
+    ]
+    Object.defineProperty(document, 'getAnimations', {
+      value: () => running,
+      configurable: true,
+    })
+    try {
+      fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+      expect(running[0]!.finish).toHaveBeenCalledTimes(1)
+      expect(running[1]!.finish).not.toHaveBeenCalled()
+    } finally {
+      delete (document as { getAnimations?: unknown }).getAnimations
+    }
   })
   it('wipes once with the net direction when a press waited for the films', async () => {
     let resolve!: (value: ReturnType<typeof response>) => void

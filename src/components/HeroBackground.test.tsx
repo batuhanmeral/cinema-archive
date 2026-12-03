@@ -12,6 +12,14 @@ describe('HeroBackground', () => {
     rerender(<HeroBackground imagePath="/a.jpg" sizes="100vw" />)
     expect(container.querySelector('img')).not.toHaveAttribute('loading', 'lazy')
   })
+
+  it('loads a non-preloaded image eagerly when asked', () => {
+    const { container } = render(
+      <HeroBackground imagePath="/a.jpg" sizes="100vw" preload={false} lazy={false} />,
+    )
+    expect(container.querySelector('img')).not.toHaveAttribute('loading', 'lazy')
+    expect(container.querySelector('img')).toHaveAttribute('fetchpriority', 'high')
+  })
 })
 
 it('places one vignette above the hero overlay', () => {

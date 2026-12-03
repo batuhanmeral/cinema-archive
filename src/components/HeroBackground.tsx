@@ -5,10 +5,12 @@ export function HeroBackground({
   imagePath,
   sizes,
   preload = true,
+  lazy = !preload,
 }: {
   imagePath: string | null
   sizes: string
   preload?: boolean
+  lazy?: boolean
 }) {
   return (
     <div className="absolute inset-0 overflow-hidden">
@@ -18,7 +20,7 @@ export function HeroBackground({
           alt=""
           fill
           preload={preload}
-          loading={preload ? undefined : 'lazy'}
+          loading={lazy ? 'lazy' : preload ? undefined : 'eager'}
           fetchPriority={preload ? undefined : 'high'}
           sizes={sizes}
           className="scale-108 object-cover blur-[5px] brightness-(--hero-poster-brightness)"

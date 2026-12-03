@@ -223,14 +223,8 @@ html:active-view-transition-type(page-load)::view-transition-new(root) {
 
 /* Perde: yeni film sert dikey bir kenarla açılır, eski film aynı kenarla kapanır.
    İleri soldan sağa, geri sağdan sola. Kare tam opak olmayabilir (yüklenmemiş görsel,
-   yarı saydam örtü); eski kare kırpılmazsa açılan bölgede yeninin altından görünürdü. */
-::view-transition-old(.perde-wipe-next),
-::view-transition-old(.perde-wipe-prev),
-::view-transition-new(.perde-wipe-next),
-::view-transition-new(.perde-wipe-prev) {
-  mix-blend-mode: normal;
-}
-
+   yarı saydam örtü); eski kare kırpılmazsa açılan bölgede yeninin altından görünürdü.
+   Kırpmalar örtüşmez; tarayıcının plus-lighter karışımı kenar pikselini tam opak tutar. */
 ::view-transition-new(.perde-wipe-next) {
   animation: perde-reveal-next var(--motion-wipe) ease-in-out both;
 }

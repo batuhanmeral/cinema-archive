@@ -180,6 +180,22 @@ test('Perde films change with a wipe that follows the arrow', async ({ page }) =
   await expect(perde(page).getByRole('button', { name: 'Önceki film' })).toBeFocused()
 })
 
+test('each quick Perde press gets its own wipe', async ({ page }) => {
+  await page.goto('/')
+  const next = perde(page).getByRole('button', { name: 'Sonraki film' })
+  await next.click()
+  await expect(perde(page).getByText(/^2 \/ \d+$/)).toBeVisible()
+  await page.waitForTimeout(800)
+  const animations = await collectTransitionAnimations(page)
+  for (let press = 0; press < 3; press += 1) {
+    await next.click()
+    await page.waitForTimeout(150)
+  }
+  await expect(perde(page).getByText(/^5 \/ \d+$/)).toBeVisible()
+  expect(await animations.started()).toBe(3)
+  await expect(next).toBeFocused()
+})
+
 test.describe('with reduced motion', () => {
   test.use({ reducedMotion: 'reduce' })
 
@@ -188,8 +204,8 @@ test.describe('with reduced motion', () => {
     const animations = await collectTransitionAnimations(page)
     await perde(page).getByRole('button', { name: 'Sonraki film' }).click()
     await expect(perde(page).getByText(/^2 \/ \d+$/)).toBeVisible()
+    await expect.poll(animations.started).toBeGreaterThan(0)
     await page.waitForTimeout(800)
-    expect(await animations.started()).toBeGreaterThan(0)
     expect((await animations.read()).filter(({ duration }) => duration !== 0)).toEqual([])
   })
 })
