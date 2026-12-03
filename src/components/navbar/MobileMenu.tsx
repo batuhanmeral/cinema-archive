@@ -33,11 +33,36 @@ export function MobileMenu({
     [onOpenChange],
   )
   const buttonRef = useRef<HTMLButtonElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
+  const previousPathname = useRef(pathname)
 
-  const close = () => {
-    setOpen(false)
-    buttonRef.current?.focus()
-  }
+  useEffect(() => {
+    const changed = previousPathname.current !== pathname
+    previousPathname.current = pathname
+    if (open && changed) setOpen(false)
+  }, [open, pathname, setOpen])
+
+  useEffect(() => {
+    if (!open || !window.matchMedia) return
+    const desktop = window.matchMedia('(min-width: 768px)')
+    const onChange = (event: MediaQueryListEvent) => {
+      if (event.matches) setOpen(false)
+    }
+    desktop.addEventListener('change', onChange)
+    return () => desktop.removeEventListener('change', onChange)
+  }, [open, setOpen])
+
+  useEffect(() => {
+    if (!open) return
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target
+      if (!(target instanceof Node)) return
+      if (panelRef.current?.contains(target) || buttonRef.current?.contains(target)) return
+      setOpen(false)
+    }
+    document.addEventListener('pointerdown', onPointerDown)
+    return () => document.removeEventListener('pointerdown', onPointerDown)
+  }, [open, setOpen])
 
   useEffect(() => {
     if (!open) return
@@ -67,9 +92,10 @@ export function MobileMenu({
       {open && (
         // Bağlantıya tıklama menüyü kapatır; dil bağlantısı da dahil.
         <div
+          ref={panelRef}
           id={PANEL_ID}
           onClick={(event) => {
-            if ((event.target as HTMLElement).closest('a')) close()
+            if ((event.target as HTMLElement).closest('a')) setOpen(false)
           }}
           className="absolute inset-x-0 top-full border-b border-line bg-hall px-4 pt-4 pb-6"
         >
