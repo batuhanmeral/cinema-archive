@@ -67,19 +67,6 @@
   }
 }
 
-@theme {
-  --animate-perde-fade: perde-fade 300ms ease-out;
-
-  @keyframes perde-fade {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
-  }
-}
-
 html:not([data-nostalgia]) [data-nostalgia-layer] {
   display: none;
 }
@@ -232,6 +219,68 @@ html:active-view-transition-type(page-load)::view-transition-old(root) {
 
 html:active-view-transition-type(page-load)::view-transition-new(root) {
   animation: page-fade-in var(--motion-fade-in) ease-out var(--motion-fade-out) both;
+}
+
+/* Perde: yeni film sert dikey bir kenarla açılır, eski film aynı kenarla kapanır.
+   İleri soldan sağa, geri sağdan sola. Kare tam opak olmayabilir (yüklenmemiş görsel,
+   yarı saydam örtü); eski kare kırpılmazsa açılan bölgede yeninin altından görünürdü. */
+::view-transition-old(.perde-wipe-next),
+::view-transition-old(.perde-wipe-prev),
+::view-transition-new(.perde-wipe-next),
+::view-transition-new(.perde-wipe-prev) {
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(.perde-wipe-next) {
+  animation: perde-reveal-next var(--motion-wipe) ease-in-out both;
+}
+
+::view-transition-old(.perde-wipe-next) {
+  animation: perde-cover-next var(--motion-wipe) ease-in-out both;
+}
+
+::view-transition-new(.perde-wipe-prev) {
+  animation: perde-reveal-prev var(--motion-wipe) ease-in-out both;
+}
+
+::view-transition-old(.perde-wipe-prev) {
+  animation: perde-cover-prev var(--motion-wipe) ease-in-out both;
+}
+
+@keyframes perde-reveal-next {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes perde-cover-next {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 100%);
+  }
+}
+
+@keyframes perde-reveal-prev {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes perde-cover-prev {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+  to {
+    clip-path: inset(0 100% 0 0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

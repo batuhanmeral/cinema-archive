@@ -146,3 +146,50 @@ test.describe('with reduced motion', () => {
     expect((await animations.read()).filter(({ duration }) => duration !== 0)).toEqual([])
   })
 })
+
+const perde = (page: Page) => page.locator('[data-perde-slot]:visible')
+const wipe = (side: 'old' | 'new', name: string, duration: number) => ({
+  pseudo: expect.stringMatching(new RegExp(`^::view-transition-${side}\\(`)),
+  name,
+  duration,
+})
+
+test('Perde films change with a wipe that follows the arrow', async ({ page }) => {
+  await page.goto('/')
+  const animations = await collectTransitionAnimations(page)
+  await perde(page).getByRole('button', { name: 'Sonraki film' }).click()
+  await expect
+    .poll(animations.read)
+    .toEqual(
+      expect.arrayContaining([
+        wipe('new', 'perde-reveal-next', 700),
+        wipe('old', 'perde-cover-next', 700),
+      ]),
+    )
+  const fades = (await animations.read()).filter(({ name }) => name.startsWith('page-fade-'))
+  expect(fades).toEqual([])
+  await perde(page).getByRole('button', { name: 'Önceki film' }).click()
+  await expect
+    .poll(animations.read)
+    .toEqual(
+      expect.arrayContaining([
+        wipe('new', 'perde-reveal-prev', 700),
+        wipe('old', 'perde-cover-prev', 700),
+      ]),
+    )
+  await expect(perde(page).getByRole('button', { name: 'Önceki film' })).toBeFocused()
+})
+
+test.describe('with reduced motion', () => {
+  test.use({ reducedMotion: 'reduce' })
+
+  test('Perde films change instantly', async ({ page }) => {
+    await page.goto('/')
+    const animations = await collectTransitionAnimations(page)
+    await perde(page).getByRole('button', { name: 'Sonraki film' }).click()
+    await expect(perde(page).getByText(/^2 \/ \d+$/)).toBeVisible()
+    await page.waitForTimeout(800)
+    expect(await animations.started()).toBeGreaterThan(0)
+    expect((await animations.read()).filter(({ duration }) => duration !== 0)).toEqual([])
+  })
+})
