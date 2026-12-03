@@ -1,0 +1,80 @@
+import { expect, test } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { lockFileSchema } from '../pipeline/schemas'
+
+// Dağıtım sonrası duman denetimi: yalnızca SMOKE_URL verilince koşar (CI'da atlanır).
+// SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop
+// Üretim alan adı içindir: vercel.app önizlemeleri Vercel'in erişim korumasının ve kendi
+// HSTS başlığının arkasındadır, başlık denetimi orada yanlış nedenle düşebilir.
+const SMOKE_URL = process.env.SMOKE_URL
+const PRODUCTION_HOST = 'sinemaarsivi.com'
+const STALKER_TMDB_ID = 1398
+
+const lock = lockFileSchema.parse(JSON.parse(readFileSync('data/lock.json', 'utf8')))
+const stalkerEntry = lock.films.find((film) => film.tmdbId === STALKER_TMDB_ID)
+if (!stalkerEntry) throw new Error(`data/lock.json has no film with tmdbId ${STALKER_TMDB_ID}`)
+const stalker = stalkerEntry.slug
+const vercel = JSON.parse(readFileSync('vercel.json', 'utf8')) as {
+  headers: { source: string; headers: { key: string; value: string }[] }[]
+}
+const expectedHeaders = vercel.headers.find(({ source }) => source === '/(.*)')!.headers
+const host = SMOKE_URL ? new URL(SMOKE_URL).host : ''
+const production = host === PRODUCTION_HOST
+
+test.beforeEach(({}, testInfo) => {
+  test.skip(!SMOKE_URL, 'Set SMOKE_URL to check a deployment')
+  test.skip(testInfo.project.name !== 'desktop', 'The smoke check runs once, on desktop')
+})
+
+for (const path of ['/', `/film/${stalker}`, '/en']) {
+  test(`${path} responds 200 with the security headers of vercel.json`, async ({ request }) => {
+    const response = await request.get(path)
+    expect(response.status()).toBe(200)
+    const headers = response.headers()
+    for (const { key, value } of expectedHeaders) {
+      expect(headers[key.toLowerCase()], key).toBe(value)
+    }
+  })
+}
+
+test('a film page loads without Content Security Policy violations', async ({ page }) => {
+  const problems: string[] = []
+  page.on('console', (message) => {
+    if (/Content Security Policy/i.test(message.text())) problems.push(message.text())
+  })
+  await page.addInitScript(() => {
+    const seen: string[] = []
+    let evalProbes = 0
+    Object.defineProperty(window, '__cspViolations', { value: seen })
+    document.addEventListener('securitypolicyviolation', (event) => {
+      // Zod 4 belge başına bir kez Function("") ile eval desteğini yoklar, hatayı yakalar ve
+      // evalsiz çalışır; CSP bunu doğru engeller. Yalnızca bu ilk eval ihlali sayılmaz.
+      if (event.violatedDirective === 'script-src' && event.blockedURI === 'eval') {
+        evalProbes += 1
+        if (evalProbes === 1) return
+      }
+      seen.push(`${event.violatedDirective} ${event.blockedURI}`)
+    })
+  })
+  await page.goto(`/film/${stalker}`, { waitUntil: 'networkidle' })
+  const violations = await page.evaluate(
+    () => (window as unknown as { __cspViolations: string[] }).__cspViolations,
+  )
+  expect([...violations, ...problems]).toEqual([])
+})
+
+test('www redirects to the bare domain', async ({ request }) => {
+  test.skip(!production, 'Only the production host has the www domain')
+  const response = await request.get(`https://www.${host}/`, { maxRedirects: 0 })
+  expect(response.status()).toBe(308)
+  expect(response.headers()['location']).toBe(`https://${host}/`)
+})
+
+test('production loads Vercel Web Analytics', async ({ page }) => {
+  test.skip(!production, 'Analytics loads only on the production deployment')
+  const script = page.waitForResponse((response) =>
+    new URL(response.url()).pathname.endsWith('/insights/script.js'),
+  )
+  await page.goto('/')
+  expect((await script).status()).toBe(200)
+})
