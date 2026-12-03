@@ -79,7 +79,10 @@ html:not([data-nostalgia]) [data-nostalgia-layer] {
   display: none;
 }
 
-html[data-nostalgia],
+html[data-nostalgia] {
+  filter: grayscale(1);
+}
+
 html[data-nostalgia]::view-transition {
   filter: grayscale(1);
 }
