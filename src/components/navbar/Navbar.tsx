@@ -63,7 +63,7 @@ export function Navbar({ locale }: { locale: Locale }) {
   return (
     // data-hidden: arşivin yapışkan süzgeç çubuğu navbar gizlenince en üste çıkar.
     <header
-      style={{ height: NAV_HEIGHT }}
+      style={{ height: NAV_HEIGHT, viewTransitionName: 'site-header' }}
       data-hidden={hidden ? '' : undefined}
       className={`fixed inset-x-0 top-0 z-50 border-b text-[13px] transition-transform duration-200 motion-reduce:transition-none ${
         solid ? 'border-line bg-hall' : 'border-transparent'

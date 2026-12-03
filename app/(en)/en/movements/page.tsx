@@ -4,6 +4,8 @@ import { buildMovementsListMetadata } from '@/features/movement/metadata'
 import { buildMovementStrips } from '@/features/movement/view-model'
 import { store } from '@/lib/data'
 import { getSiteEnv } from '@/lib/env'
+import { PageTransition } from '@/components/PageTransition'
+import { movementsHref } from '@/lib/i18n/routes'
 
 export function generateMetadata(): Metadata {
   return buildMovementsListMetadata('en', getSiteEnv().siteUrl)
@@ -16,5 +18,9 @@ export default function Page() {
     people: store.people(),
     movements,
   })
-  return <MovementsListPage locale="en" strips={strips} />
+  return (
+    <PageTransition id={movementsHref('en')}>
+      <MovementsListPage locale="en" strips={strips} />
+    </PageTransition>
+  )
 }

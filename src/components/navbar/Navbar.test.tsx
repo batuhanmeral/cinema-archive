@@ -132,3 +132,8 @@ it('places nostalgia between random film and the language toggle', async () => {
     ).toBeTruthy()
   })
 })
+
+it('names the header for view transitions so it stays put between pages', async () => {
+  const header = await renderNavbar('tr')
+  expect(header.style.viewTransitionName).toBe('site-header')
+})

@@ -22,6 +22,11 @@
 }
 
 :root {
+  /* Geçiş süreleri: sayfa salona söner (200) ve salondan açılır (250); Perde silmesi; iris. */
+  --motion-fade-out: 200ms;
+  --motion-fade-in: 250ms;
+  --motion-wipe: 700ms;
+  --motion-iris: 450ms;
   /* Beyaz afiş alanı 128'e iner, %72 hall örtüsüyle zemin ≈ #373735 olur:
      muted 4.74:1, accent 5.57:1 (WCAG AA ≥ 4.5). */
   --hero-poster-brightness: 0.5;
@@ -147,5 +152,93 @@ html:active-view-transition-type(nostalgia)::view-transition-group(root) {
 @media (prefers-reduced-motion: reduce) {
   [data-nostalgia-grain] {
     animation: none;
+  }
+}
+
+/* Sayfa geçişi: eski sayfa salon rengine söner, yenisi ardından salondan açılır. */
+::view-transition {
+  background: var(--color-hall);
+  pointer-events: none;
+}
+
+::view-transition-old(.page-fade-out) {
+  animation: page-fade-out var(--motion-fade-out) ease-in both;
+}
+
+::view-transition-new(.page-fade-in) {
+  animation: page-fade-in var(--motion-fade-in) ease-out var(--motion-fade-out) both;
+}
+
+@keyframes page-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Navbar sabit kalır; eski görüntüsü gizlenir ki iki navbar görünmesin. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+
+::view-transition-old(site-header) {
+  display: none;
+}
+
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+/* Nostalji geçişinde navbar sayfayla birlikte 300 ms'de çapraz solar. */
+html:active-view-transition-type(nostalgia)::view-transition-old(site-header) {
+  display: block;
+  animation: page-fade-out 300ms ease both;
+}
+
+html:active-view-transition-type(nostalgia)::view-transition-new(site-header) {
+  animation: page-fade-in 300ms ease both;
+}
+
+/* Gren geçiş boyunca navbar'ın da üstünde kalır. */
+::view-transition-group(nostalgia-grain) {
+  z-index: 101;
+}
+
+/* Belgeler arası gezinmeler (dil değişimi, geri/ileri) aynı solmayı tarayıcıdan alır;
+   adres çubuğu ve yeniden yükleme geçişsizdir.
+   page-load türü yalnızca belgeler arası geçişte vardır; sayfa içi geçişlerde kök canlanmaz. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+    types: page-load;
+  }
+}
+
+html:active-view-transition-type(page-load)::view-transition-old(root) {
+  animation: page-fade-out var(--motion-fade-out) ease-in both;
+}
+
+html:active-view-transition-type(page-load)::view-transition-new(root) {
+  animation: page-fade-in var(--motion-fade-in) ease-out var(--motion-fade-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
   }
 }

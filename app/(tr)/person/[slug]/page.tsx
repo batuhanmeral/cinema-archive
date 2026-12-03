@@ -4,6 +4,8 @@ import { PersonPage } from '@/features/person/PersonPage'
 import { buildPersonMetadata } from '@/features/person/metadata'
 import { pagePeople, personBySlug, personView } from '@/features/person/queries'
 import { getSiteEnv } from '@/lib/env'
+import { PageTransition } from '@/components/PageTransition'
+import { personHref } from '@/lib/i18n/routes'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -21,5 +23,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  return <PersonPage slug={(await params).slug} locale="tr" />
+  const { slug } = await params
+  return (
+    <PageTransition id={personHref('tr', slug)}>
+      <PersonPage slug={slug} locale="tr" />
+    </PageTransition>
+  )
 }

@@ -4,6 +4,8 @@ import { FilmPage } from '@/features/film/FilmPage'
 import { buildFilmMetadata } from '@/features/film/metadata'
 import { store } from '@/lib/data'
 import { getSiteEnv } from '@/lib/env'
+import { PageTransition } from '@/components/PageTransition'
+import { filmHref } from '@/lib/i18n/routes'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -21,5 +23,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  return <FilmPage slug={(await params).slug} locale="en" />
+  const { slug } = await params
+  return (
+    <PageTransition id={filmHref('en', slug)}>
+      <FilmPage slug={slug} locale="en" />
+    </PageTransition>
+  )
 }
