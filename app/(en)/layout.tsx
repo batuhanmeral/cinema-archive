@@ -2,6 +2,7 @@ import { SkipLink } from '@/components/navbar/SkipLink'
 import { Navbar } from '@/components/navbar/Navbar'
 import { BUILD_TIME_MS } from '@/features/home/build-time'
 import { WeekStyle } from '@/features/home/components/WeekStyle'
+import { NostalgiaScript } from '@/features/nostalgia/components/NostalgiaScript'
 import { fontVariables } from '@/lib/fonts'
 import { weekIndex } from '@/lib/rotation'
 import '../globals.css'
@@ -15,6 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
     >
       <head>
+        <NostalgiaScript />
         <WeekStyle buildWeek={weekIndex(BUILD_TIME_MS)} />
       </head>
       <body className="bg-hall font-body text-text">
