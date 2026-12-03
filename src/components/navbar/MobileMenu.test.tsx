@@ -43,6 +43,18 @@ describe('MobileMenu', () => {
     expect(button).toHaveFocus()
   })
 
+  it('closes with the menu button and returns focus to it', async () => {
+    render(<MobileMenu locale="tr" />)
+    const button = screen.getByRole('button', { name: 'Menü' })
+    await userEvent.click(button)
+    const link = screen.getByRole('link', { name: 'Akımlar' })
+    link.focus()
+    fireEvent.click(button)
+    expect(link).not.toBeInTheDocument()
+    expect(button).toHaveAttribute('aria-expanded', 'false')
+    expect(button).toHaveFocus()
+  })
+
   it('closes without returning focus when a link is activated', async () => {
     render(<MobileMenu locale="tr" />)
     const button = screen.getByRole('button', { name: 'Menü' })

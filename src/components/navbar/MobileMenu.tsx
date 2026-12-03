@@ -35,6 +35,11 @@ export function MobileMenu({
   const buttonRef = useRef<HTMLButtonElement>(null)
   const panelRef = useRef<HTMLDivElement>(null)
   const previousPathname = useRef(pathname)
+  // Escape ve menü düğmesi kapatınca odak düğmeye döner.
+  const closeAndFocus = useCallback(() => {
+    setOpen(false)
+    buttonRef.current?.focus()
+  }, [setOpen])
 
   useEffect(() => {
     const changed = previousPathname.current !== pathname
@@ -67,13 +72,11 @@ export function MobileMenu({
   useEffect(() => {
     if (!open) return
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return
-      setOpen(false)
-      buttonRef.current?.focus()
+      if (event.key === 'Escape') closeAndFocus()
     }
     document.addEventListener('keydown', onKeyDown)
     return () => document.removeEventListener('keydown', onKeyDown)
-  }, [open, setOpen])
+  }, [open, closeAndFocus])
 
   const Icon = open ? X : Menu
   return (
@@ -84,7 +87,7 @@ export function MobileMenu({
         aria-expanded={open}
         aria-controls={PANEL_ID}
         aria-label={messages[locale].nav.menu}
-        onClick={() => setOpen(!open)}
+        onClick={() => (open ? closeAndFocus() : setOpen(true))}
         className="inline-flex size-11 items-center justify-center transition-colors duration-200 hover:bg-surface hover:text-accent"
       >
         <Icon aria-hidden="true" size={24} />
