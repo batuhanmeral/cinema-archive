@@ -34,6 +34,12 @@ jobs:
       - run: pnpm build
         env:
           SITE_URL: https://sinemaarsivi.com
+      # Dışa aktarım bütçesi (ADR-010): en fazla 80.000 dosya
+      - name: Export budget
+        run: |
+          count=$(find out -type f | wc -l)
+          echo "Export files: $count"
+          test "$count" -le 80000
 
   e2e:
     name: e2e
