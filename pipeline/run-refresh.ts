@@ -34,6 +34,12 @@ export type RefreshOutput = {
 
 // Yayındaki film kümesi değişecekse yenileme durur; bunu liste güncellemesi yapar (ADR-005).
 function assertAdultFlags(deps: RefreshDeps, movies: TmdbMovie[]): void {
+  const locked = new Set(deps.lock.films.map((entry) => entry.slug))
+  for (const slug of deps.publishedSlugs) {
+    if (!locked.has(slug)) {
+      throw new Error(`Film ${slug} is published but not in the lock; run the list update`)
+    }
+  }
   deps.lock.films.forEach((entry, i) => {
     const adult = movies[i]!.adult
     const published = deps.publishedSlugs.has(entry.slug)
@@ -47,13 +53,35 @@ function assertAdultFlags(deps: RefreshDeps, movies: TmdbMovie[]): void {
 }
 
 const sameOrder = (a: number[], b: number[]) => a.every((id, i) => id === b[i])
+const sameSet = (a: number[], b: number[]) =>
+  a.length === b.length &&
+  sameOrder(
+    [...a].sort((x, y) => x - y),
+    [...b].sort((x, y) => x - y),
+  )
 
-function pageRefs(pages: PersonPage[], except: PersonPage[], people: Person[]) {
+// Sitenin gösterdiği öncüler data/movements.json'dadır; içerikle ayrışmışsa liste güncellemesi gerekir.
+function pioneerContent(movement: Movement, contents: MovementContent[]): MovementContent {
+  const content = contents.find((entry) => entry.slug === movement.slug)
+  if (!content) throw new Error(`Movement "${movement.slug}" is not in content/movements.json`)
+  if (!sameSet(content.pioneerIds, movement.pioneerIds)) {
+    throw new Error(
+      `Movement "${movement.slug}" pioneers differ from content/movements.json; run the list update`,
+    )
+  }
+  return content
+}
+
+function pageRefs(pages: PersonPage[], except: PersonPage[], people: Person[][]) {
   const skip = new Set(except.map((page) => page.tmdbId))
-  const nameById = new Map(people.map((person) => [person.tmdbId, person.name]))
+  const nameById = new Map(people.flat().map((person) => [person.tmdbId, person.name]))
   return pages
     .filter((page) => !skip.has(page.tmdbId))
-    .map(({ tmdbId }) => ({ tmdbId, name: nameById.get(tmdbId) ?? String(tmdbId) }))
+    .map(({ tmdbId }) => {
+      const name = nameById.get(tmdbId)
+      if (name === undefined) throw new Error(`Person ${tmdbId} has a page but no name`)
+      return { tmdbId, name }
+    })
 }
 
 // Üyeliği koruyan yenileme: kilit, slug'lar ve grupların film kümeleri aynı kalır; yalnızca
@@ -76,8 +104,7 @@ export async function runRefresh(deps: RefreshDeps): Promise<RefreshOutput> {
     return { ...group, filmIds }
   }
   const movements = deps.movements.map((movement) => {
-    const content = deps.movementContents.find((entry) => entry.slug === movement.slug)
-    if (!content) throw new Error(`Movement "${movement.slug}" is not in content/movements.json`)
+    const content = pioneerContent(movement, deps.movementContents)
     const sorted = resort(movement)
     assertPioneers(
       content,
@@ -96,8 +123,8 @@ export async function runRefresh(deps: RefreshDeps): Promise<RefreshOutput> {
   const report: RefreshReport = {
     generatedAt: deps.now,
     counts: { films: films.length, personPages: personPages.length },
-    personPagesAdded: pageRefs(personPages, deps.personPages, people),
-    personPagesRemoved: pageRefs(deps.personPages, personPages, people),
+    personPagesAdded: pageRefs(personPages, deps.personPages, [people, deps.people]),
+    personPagesRemoved: pageRefs(deps.personPages, personPages, [people, deps.people]),
     groupOrderChanged,
   }
   return {

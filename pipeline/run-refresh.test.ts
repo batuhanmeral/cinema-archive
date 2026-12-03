@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { makeCollection, makeMovement, makePerson, makePersonPage } from '../src/data/fixtures'
 import { HttpError } from './lib/http'
 import { type RefreshDeps, runRefresh } from './run-refresh'
-import type { LockFile, MovementContent } from './schemas'
+import { type LockFile, type MovementContent, refreshReportSchema } from './schemas'
 import type { TmdbMovie } from './sources/tmdb'
 
 const actor = (id: number, order = 1) => ({
@@ -207,5 +207,67 @@ describe('runRefresh', () => {
       slug: 'former-person',
     })
     expect(out.people.find((person) => person.tmdbId === 900)).toMatchObject({ slug: 'actor-900' })
+  })
+
+  it('writes a report that passes its schema and sends only published films to the award query', async () => {
+    const asked: number[][] = []
+    const out = await runRefresh(
+      fakeDeps(undefined, {
+        awardCounts: async (ids) => {
+          asked.push(ids)
+          return new Map()
+        },
+      }),
+    )
+    expect(refreshReportSchema.parse(out.report)).toEqual(out.report)
+    expect(asked).toEqual([[1, 2, 3]])
+  })
+
+  it('lists a collection whose order changed', async () => {
+    const deps = fakeDeps(withMovie(3, { release_date: '1959-01-01' }), {
+      collections: [makeCollection({ slug: 'early', filmIds: [2, 3] })],
+    })
+    const out = await runRefresh(deps)
+    expect(out.collections[0]!.filmIds).toEqual([3, 2])
+    expect(out.report.groupOrderChanged).toEqual(['new-wave', 'early'])
+  })
+
+  it('fails when a movement has no content entry', async () => {
+    await expect(runRefresh(fakeDeps(undefined, { movementContents: [] }))).rejects.toThrow(
+      'Movement "new-wave" is not in content/movements.json',
+    )
+  })
+
+  it('fails when the movement pioneers differ from content', async () => {
+    const deps = fakeDeps(undefined, {
+      movementContents: [{ ...content, pioneerIds: [801, 803] }],
+    })
+    await expect(runRefresh(deps)).rejects.toThrow(
+      'Movement "new-wave" pioneers differ from content/movements.json; run the list update',
+    )
+  })
+
+  it('accepts the same pioneers in another order', async () => {
+    const deps = fakeDeps(undefined, {
+      movementContents: [{ ...content, pioneerIds: [803, 801] }],
+      movements: [makeMovement({ slug: 'new-wave', pioneerIds: [801, 803], filmIds: [1, 2, 3] })],
+    })
+    await expect(runRefresh(deps)).resolves.toBeDefined()
+  })
+
+  it('fails when a published film is not in the lock', async () => {
+    const deps = fakeDeps(undefined, {
+      publishedSlugs: new Set(['film-1-1960', 'film-2-1960', 'film-3-1961', 'stray-1999']),
+    })
+    await expect(runRefresh(deps)).rejects.toThrow(
+      'Film stray-1999 is published but not in the lock; run the list update',
+    )
+  })
+
+  it('fails when a removed person page has no name anywhere', async () => {
+    const deps = fakeDeps(undefined, {
+      personPages: [801, 803, 900, 950].map((tmdbId) => makePersonPage({ tmdbId })),
+    })
+    await expect(runRefresh(deps)).rejects.toThrow('Person 950 has a page but no name')
   })
 })
