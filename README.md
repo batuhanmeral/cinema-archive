@@ -16,3 +16,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 - Site search in the navbar (press "/"). Find films by Turkish, English or original title or by director, and open people, movements and collections directly.
 - A "Random film" button that opens a film page at random.
 - Nostalgia mode shows the archive in grayscale with a vignette and film grain. Your browser remembers the setting.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE). Film data in `data/` comes from TMDB and Wikidata and is subject to their terms.
