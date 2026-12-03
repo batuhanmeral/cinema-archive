@@ -10,17 +10,28 @@ import {
   movementsFileSchema,
   peopleFileSchema,
   type Person,
+  type PersonPage,
   personPagesFileSchema,
 } from '../src/data/schemas'
-import { importReportSchema, keywordStatSchema, type LockFile, lockFileSchema } from './schemas'
+import {
+  importReportSchema,
+  keywordStatSchema,
+  type LockFile,
+  lockFileSchema,
+  refreshReportSchema,
+} from './schemas'
 import { parseOrThrow } from './lib/validate'
 import type { ImportOutput } from './run-import'
+import type { RefreshOutput } from './run-refresh'
 
 const keywordsFileSchema = z.array(keywordStatSchema)
 
 type Part = { path: string; data: unknown }
 
-function buildParts(output: ImportOutput): Part[] {
+// Liste güncellemesi ve yenilemenin ortak yazdığı site verisi; önce hepsi doğrulanır.
+type SiteData = Omit<RefreshOutput, 'report'>
+
+function siteParts(output: SiteData): Part[] {
   const slugs = new Set<string>()
   const filmParts = output.films.map((film) => {
     const path = `films/${film.slug}.json`
@@ -36,8 +47,6 @@ function buildParts(output: ImportOutput): Part[] {
     { path: 'genres.json', data: output.genres },
     { path: 'movements.json', data: output.movements },
     { path: 'collections.json', data: output.collections },
-    { path: 'lock.json', data: output.lock },
-    { path: 'reports/import-report.json', data: output.report },
     { path: 'reports/keywords.json', data: output.keywords },
   ]
   parseOrThrow(peopleFileSchema, 'people.json', output.people)
@@ -45,10 +54,19 @@ function buildParts(output: ImportOutput): Part[] {
   parseOrThrow(genresFileSchema, 'genres.json', output.genres)
   parseOrThrow(movementsFileSchema, 'movements.json', output.movements)
   parseOrThrow(collectionsFileSchema, 'collections.json', output.collections)
-  parseOrThrow(lockFileSchema, 'lock.json', output.lock)
-  parseOrThrow(importReportSchema, 'reports/import-report.json', output.report)
   parseOrThrow(keywordsFileSchema, 'reports/keywords.json', output.keywords)
   return parts
+}
+
+function buildParts(output: ImportOutput): Part[] {
+  const parts = siteParts(output)
+  parseOrThrow(lockFileSchema, 'lock.json', output.lock)
+  parseOrThrow(importReportSchema, 'reports/import-report.json', output.report)
+  return [
+    ...parts,
+    { path: 'lock.json', data: output.lock },
+    { path: 'reports/import-report.json', data: output.report },
+  ]
 }
 
 const writeJson = (dataDir: string, { path, data }: Part) =>
@@ -91,6 +109,25 @@ export async function writeImportOutput(dataDir: string, output: ImportOutput): 
   for (const part of parts.filter((p) => p.path === 'lock.json')) await writeJson(dataDir, part)
 }
 
+// Yenileme yayındaki film kümesini değiştiremez: kilit ve import raporu hiç yazılmaz, film
+// dosyalarının adları aynı kalmalıdır. Önce her parça doğrulanır; hata varsa hiçbir şey yazılmaz.
+export async function writeRefreshOutput(dataDir: string, output: RefreshOutput): Promise<void> {
+  const parts = siteParts(output)
+  parseOrThrow(refreshReportSchema, 'reports/refresh-report.json', output.report)
+  const current = new Set(await listFilmFiles(dataDir))
+  const next = new Set(output.films.map((film) => `${film.slug}.json`))
+  const changed = [
+    ...[...next].filter((name) => !current.has(name)),
+    ...[...current].filter((name) => !next.has(name)),
+  ].sort()
+  if (changed.length > 0) {
+    throw new Error(`Refresh would add or remove film files: ${changed.join(', ')}`)
+  }
+  await mkdir(join(dataDir, 'reports'), { recursive: true })
+  for (const part of parts) await writeJson(dataDir, part)
+  await writeJson(dataDir, { path: 'reports/refresh-report.json', data: output.report })
+}
+
 async function readJsonIfExists(dataDir: string, name: string, schema: z.ZodType) {
   let text: string
   try {
@@ -112,6 +149,7 @@ async function readJsonIfExists(dataDir: string, name: string, schema: z.ZodType
 type PreviousState = {
   lock: LockFile | null
   people: Person[] | null
+  personPages: PersonPage[] | null
   movements: Movement[] | null
   collections: Collection[] | null
 }
@@ -120,6 +158,8 @@ export async function readPreviousState(dataDir: string): Promise<PreviousState>
   return {
     lock: (await readJsonIfExists(dataDir, 'lock.json', lockFileSchema)) as LockFile | null,
     people: (await readJsonIfExists(dataDir, 'people.json', peopleFileSchema)) as Person[] | null,
+    personPages: (await readJsonIfExists(dataDir, 'person-pages.json', personPagesFileSchema)) as
+      PersonPage[] | null,
     movements: (await readJsonIfExists(dataDir, 'movements.json', movementsFileSchema)) as
       Movement[] | null,
     collections: (await readJsonIfExists(dataDir, 'collections.json', collectionsFileSchema)) as
