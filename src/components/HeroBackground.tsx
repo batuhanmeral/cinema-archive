@@ -25,6 +25,7 @@ export function HeroBackground({
         />
       )}
       <div className="absolute inset-0 bg-hall/72" />
+      <div aria-hidden data-nostalgia-layer="hero-vignette" className="absolute inset-0" />
     </div>
   )
 }

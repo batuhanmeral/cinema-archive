@@ -45,6 +45,12 @@ describe('MobileMenu', () => {
     expect(archive).toHaveClass('text-[40px]')
     const random = screen.getByRole('button', { name: 'Rastgele film' })
     const toggle = screen.getByRole('link', { name: /İngilizce/ })
-    expect(random.compareDocumentPosition(toggle) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    const nostalgia = screen.getByRole('button', { name: 'Nostalji' })
+    expect(
+      random.compareDocumentPosition(nostalgia) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy()
+    expect(
+      nostalgia.compareDocumentPosition(toggle) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy()
   })
 })

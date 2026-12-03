@@ -2,6 +2,7 @@ import { SkipLink } from '@/components/navbar/SkipLink'
 import { Navbar } from '@/components/navbar/Navbar'
 import { BUILD_TIME_MS } from '@/features/home/build-time'
 import { WeekStyle } from '@/features/home/components/WeekStyle'
+import { NostalgiaLayers } from '@/features/nostalgia/components/NostalgiaLayers'
 import { NostalgiaScript } from '@/features/nostalgia/components/NostalgiaScript'
 import { fontVariables } from '@/lib/fonts'
 import { weekIndex } from '@/lib/rotation'
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SkipLink locale="en" />
         <Navbar locale="en" />
         {children}
+        <NostalgiaLayers />
       </body>
     </html>
   )

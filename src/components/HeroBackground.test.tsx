@@ -13,3 +13,10 @@ describe('HeroBackground', () => {
     expect(container.querySelector('img')).not.toHaveAttribute('loading', 'lazy')
   })
 })
+
+it('places one vignette above the hero overlay', () => {
+  const { container } = render(<HeroBackground imagePath={null} sizes="100vw" />)
+  const layers = container.querySelectorAll('[data-nostalgia-layer="hero-vignette"]')
+  expect(layers).toHaveLength(1)
+  expect(layers[0]?.previousElementSibling).toHaveClass('bg-hall/72')
+})

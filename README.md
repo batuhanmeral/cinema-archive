@@ -15,3 +15,4 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 - An archive of every film, filtered by genre, theme, country, decade and language, sorted by year, title or popularity; the filters live in the URL, so any view can be shared.
 - Site search in the navbar (press "/"). Find films by Turkish, English or original title or by director, and open people, movements and collections directly.
 - A "Random film" button that opens a film page at random.
+- Nostalgia mode shows the archive in grayscale with a vignette and film grain. Your browser remembers the setting.
