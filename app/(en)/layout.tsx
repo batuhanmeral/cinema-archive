@@ -1,4 +1,5 @@
 import { SkipLink } from '@/components/navbar/SkipLink'
+import { SiteAnalytics } from '@/components/SiteAnalytics'
 import { Navbar } from '@/components/navbar/Navbar'
 import { BUILD_TIME_MS } from '@/features/home/build-time'
 import { WeekStyle } from '@/features/home/components/WeekStyle'
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar locale="en" />
         {children}
         <NostalgiaLayers />
+        <SiteAnalytics />
       </body>
     </html>
   )
