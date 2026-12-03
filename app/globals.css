@@ -277,6 +277,34 @@ html:active-view-transition-type(page-load)::view-transition-new(root) {
   }
 }
 
+/* Rastgele film: eski sayfa ekranın ortasına doğru bir irisle kapanır, salon görünür, yeni film
+   sayfası ortadan açılır. Yarıçap ekrana göredir; sayfa kutusu ekrandan çok uzun olabilir. */
+::view-transition-old(.iris-close) {
+  animation: iris-close var(--motion-iris) ease-in both;
+}
+
+::view-transition-new(.iris-open) {
+  animation: iris-open var(--motion-iris) ease-out var(--motion-iris) both;
+}
+
+@keyframes iris-close {
+  from {
+    clip-path: circle(75vmax at 50% var(--iris-y, 50vh));
+  }
+  to {
+    clip-path: circle(0 at 50% var(--iris-y, 50vh));
+  }
+}
+
+@keyframes iris-open {
+  from {
+    clip-path: circle(0 at 50% 50vh);
+  }
+  to {
+    clip-path: circle(75vmax at 50% 50vh);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-old(*),
   ::view-transition-new(*),

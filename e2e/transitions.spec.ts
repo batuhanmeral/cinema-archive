@@ -209,3 +209,35 @@ test.describe('with reduced motion', () => {
     expect((await animations.read()).filter(({ duration }) => duration !== 0)).toEqual([])
   })
 })
+
+test('a random film opens with an iris instead of the fade', async ({ page }) => {
+  await page.goto(`/film/${stalker}`)
+  const animations = await collectTransitionAnimations(page)
+  await page.getByRole('button', { name: 'Rastgele film' }).click()
+  await expect(page).toHaveURL(/\/film\/[^/]+$/)
+  await expect(page).not.toHaveURL(new RegExp(`/film/${stalker}$`))
+  await expect
+    .poll(animations.read)
+    .toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ ...wipe('old', 'iris-close', 450) }),
+        expect.objectContaining({ ...wipe('new', 'iris-open', 450) }),
+      ]),
+    )
+  const fades = (await animations.read()).filter(({ name }) => name.startsWith('page-fade-'))
+  expect(fades).toEqual([])
+})
+
+test.describe('with reduced motion', () => {
+  test.use({ reducedMotion: 'reduce' })
+
+  test('a random film opens instantly', async ({ page }) => {
+    await page.goto(`/film/${stalker}`)
+    const animations = await collectTransitionAnimations(page)
+    await page.getByRole('button', { name: 'Rastgele film' }).click()
+    await expect(page).not.toHaveURL(new RegExp(`/film/${stalker}$`))
+    await expect.poll(animations.started).toBeGreaterThan(0)
+    await page.waitForTimeout(600)
+    expect((await animations.read()).filter(({ duration }) => duration !== 0)).toEqual([])
+  })
+})
