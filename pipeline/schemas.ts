@@ -86,6 +86,18 @@ export const importReportSchema = z.object({
 })
 export type ImportReport = z.infer<typeof importReportSchema>
 
+const personRefSchema = z.object({ tmdbId: idSchema, name: z.string() })
+
+// Aylık yenilemenin raporu; PR gövdesi bundan yazılır. Liste güncellemesinin raporu ayrıdır.
+export const refreshReportSchema = z.object({
+  generatedAt: z.iso.datetime(),
+  counts: z.object({ films: z.number().int(), personPages: z.number().int() }),
+  personPagesAdded: z.array(personRefSchema),
+  personPagesRemoved: z.array(personRefSchema),
+  groupOrderChanged: z.array(slugSchema),
+})
+export type RefreshReport = z.infer<typeof refreshReportSchema>
+
 export const keywordStatSchema = z.object({
   id: idSchema,
   name: z.string().min(1),

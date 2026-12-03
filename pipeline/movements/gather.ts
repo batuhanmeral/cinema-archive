@@ -118,7 +118,16 @@ export async function gatherMovement(
 const directs = (film: Film, personId: number) =>
   film.crew.some((member) => member.job === 'director' && member.personId === personId)
 
-// Yalnızca yayındaki seçilmiş filmler üye olur; öncü yönetmen people.json'da kalsın diye denetlenir.
+// Öncü yönetmen people.json'da kalsın diye en az bir üye filmi yönetmiş olmalı.
+export function assertPioneers(content: MovementContent, members: Film[]): void {
+  for (const pioneer of content.pioneerIds) {
+    if (!members.some((film) => directs(film, pioneer))) {
+      throw new Error(`Movement "${content.slug}" pioneer ${pioneer} directs none of its films`)
+    }
+  }
+}
+
+// Yalnızca yayındaki seçilmiş filmler üye olur.
 export function toMovement(
   content: MovementContent,
   selection: MovementCandidate[],
@@ -127,11 +136,7 @@ export function toMovement(
   const byId = new Map(films.map((film) => [film.tmdbId, film]))
   const members = selection.flatMap(({ tmdbId }) => byId.get(tmdbId) ?? [])
   if (members.length === 0) throw new Error(`Movement "${content.slug}" has no published films`)
-  for (const pioneer of content.pioneerIds) {
-    if (!members.some((film) => directs(film, pioneer))) {
-      throw new Error(`Movement "${content.slug}" pioneer ${pioneer} directs none of its films`)
-    }
-  }
+  assertPioneers(content, members)
   const { slug, name, years, countries, pioneerIds } = content
   return { slug, name, years, countries, pioneerIds, filmIds: members.map((film) => film.tmdbId) }
 }
