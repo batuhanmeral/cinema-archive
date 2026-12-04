@@ -39,3 +39,15 @@ test('reduced motion shows every block at once', async ({ page }) => {
   await page.waitForLoadState('networkidle')
   await expect(page.locator('[data-reveal]')).toHaveCount(0)
 })
+
+test('a poster lifts and gets an accent frame on hover', async ({ page }) => {
+  await page.goto('/archive')
+  const card = page.locator('#content .group.relative').first()
+  await card.scrollIntoViewIfNeeded()
+  await page.mouse.wheel(0, 100)
+  const frame = card.locator('.aspect-2\\/3')
+  await expect(frame).toHaveCSS('outline-color', 'rgba(0, 0, 0, 0)')
+  await card.hover()
+  await expect(frame).toHaveCSS('translate', '0px -8px')
+  await expect(frame).toHaveCSS('outline-color', 'rgb(226, 166, 59)')
+})
