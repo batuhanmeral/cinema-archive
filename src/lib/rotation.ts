@@ -19,7 +19,8 @@ export const ROTATION: readonly string[] = [
   'romanian-new-wave',
 ]
 
-export const ROTATION_EPOCH_MS = Date.UTC(2026, 0, 4, 21)
+// İstanbul'da pazartesi 00:00. Sahip isteğiyle (2026-12-04) bir hafta geri alındı, rotasyon bir hafta öne geçti.
+export const ROTATION_EPOCH_MS = Date.UTC(2025, 11, 28, 21)
 export const WEEK_MS = 604_800_000
 
 export function weekIndex(nowMs: number, count = ROTATION.length): number {
