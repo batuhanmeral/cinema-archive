@@ -1,4 +1,5 @@
 import { SkipLink } from '@/components/navbar/SkipLink'
+import { ScrollReveal } from '@/components/ScrollReveal'
 import { SiteAnalytics } from '@/components/SiteAnalytics'
 import { Navbar } from '@/components/navbar/Navbar'
 import { BUILD_TIME_MS } from '@/features/home/build-time'
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SkipLink locale="en" />
         <Navbar locale="en" />
         {children}
+        <ScrollReveal />
         <NostalgiaLayers />
         <SiteAnalytics />
       </body>
