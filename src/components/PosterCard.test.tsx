@@ -15,3 +15,18 @@ describe('PosterCard', () => {
     expect(container.querySelector('img')).toHaveAttribute('sizes', '50vw')
   })
 })
+
+// Sahip isteği (2026-12-04): üzerine gelince ya da klavyeyle odaklanınca afiş kalkar, sarı çerçeve çıkar.
+it('lifts the poster and frames it in the accent colour on hover or focus', () => {
+  const { container, rerender } = render(<PosterCard {...props} />)
+  const frames = () => container.querySelector('.aspect-2\\/3')!
+  for (const poster of ['/a.jpg', null]) {
+    rerender(<PosterCard {...props} posterPath={poster} />)
+    expect(frames()).toHaveClass(
+      'group-hover:outline-accent',
+      'group-focus-within:outline-accent',
+      'motion-safe:group-hover:-translate-y-2',
+      'motion-safe:group-focus-within:-translate-y-2',
+    )
+  }
+})
