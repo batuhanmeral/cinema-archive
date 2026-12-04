@@ -46,6 +46,16 @@ The site is built only from the JSON files in `data/`. Two commands write them; 
 
 Every merge to `main` deploys to Vercel at [sinemaarsivi.com](https://sinemaarsivi.com); pull requests get preview deployments. On the 1st of each month a GitHub Actions workflow runs the data refresh and opens a pull request that merges itself once the required checks pass. It needs two GitHub environments limited to `main`: `data-refresh` with the secret `TMDB_ACCESS_TOKEN`, and `data-publish` with the secret `REFRESH_APP_PRIVATE_KEY` and the variable `REFRESH_APP_CLIENT_ID` of the GitHub App that opens the pull request.
 
+## Screenshots
+
+![Home page: the movement of the week on a full-screen hero, with one of its films, its summary and a counter](.github/readme/home.webp)
+
+The home page shows the movement of the week, one film at a time.
+
+![Film page for Stalker (1979): title, tags, summary and credits over the blurred poster](.github/readme/film.webp)
+
+A film page with its tags, summary and credits.
+
 ## License
 
 MIT, see [`LICENSE`](LICENSE). Film data in `data/` comes from TMDB and Wikidata and is subject to their terms.
