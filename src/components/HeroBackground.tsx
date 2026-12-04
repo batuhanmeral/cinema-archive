@@ -23,7 +23,7 @@ export function HeroBackground({
           loading={lazy ? 'lazy' : preload ? undefined : 'eager'}
           fetchPriority={preload ? undefined : 'high'}
           sizes={sizes}
-          className="scale-108 object-cover blur-[5px] brightness-(--hero-poster-brightness)"
+          className="scale-108 object-cover blur-[2px] brightness-(--hero-poster-brightness)"
         />
       )}
       <div className="absolute inset-0 bg-hall/72" />

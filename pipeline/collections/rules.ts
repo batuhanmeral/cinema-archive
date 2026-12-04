@@ -45,7 +45,7 @@ export function buildCollections(
 ): { collections: Collection[]; sizes: Map<string, number> } {
   const collections: Collection[] = []
   const sizes = new Map<string, number>()
-  for (const { slug, name, rule } of contents) {
+  for (const { slug, name, rule, coverTmdbId } of contents) {
     const hand = new Set(handIds.get(slug) ?? [])
     const excluded = new Set(rule.excludeTmdbIds ?? [])
     const handFilms = films.filter((film) => hand.has(film.tmdbId) && !excluded.has(film.tmdbId))
@@ -57,7 +57,12 @@ export function buildCollections(
       .sort(byYear)
       .map((film) => film.tmdbId)
     sizes.set(slug, handFilms.length + ruleFilms.length)
-    if (filmIds.length > 0) collections.push({ slug, name, filmIds })
+    if (coverTmdbId !== undefined && !filmIds.includes(coverTmdbId)) {
+      throw new Error(`Collection "${slug}" cover ${coverTmdbId} is not one of its films`)
+    }
+    if (filmIds.length > 0) {
+      collections.push({ slug, name, filmIds, ...(coverTmdbId !== undefined && { coverTmdbId }) })
+    }
   }
   return { collections, sizes }
 }

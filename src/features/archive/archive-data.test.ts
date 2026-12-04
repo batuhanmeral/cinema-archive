@@ -89,7 +89,7 @@ describe('archive data files', () => {
     expect(archiveIndexSchema.safeParse(tr).success).toBe(true)
     expect(tr.films).toHaveLength(3147)
     expect(tr.groups.filter((g) => g.kind === 'movement')).toHaveLength(18)
-    expect(tr.groups.filter((g) => g.kind === 'collection')).toHaveLength(23)
+    expect(tr.groups.filter((g) => g.kind === 'collection')).toHaveLength(21)
     expect(gzipSync(JSON.stringify(tr)).length).toBeLessThanOrEqual(300_000)
     expect(filmSlugsSchema.parse(archiveDataBody('film-slugs.json'))).toHaveLength(
       store.films().length,

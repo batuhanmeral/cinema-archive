@@ -2,4 +2,4 @@ William Asher was born in Manhattan on 8 August 1921. His father was a producer 
 
 In the cinema he directed the science fiction film [The 27th Day](film:the-27th-day-1957) (1957), with [Gene Barry](person:gene-barry), now in the archive's [1950s B-Movie Science Fiction](collection:1950s-b-movie-science-fiction) collection. For American International Pictures he directed [Beach Party](film:beach-party-1963) (1963) and went on to co-write and direct several of its sequels, including Muscle Beach Party and Beach Blanket Bingo. He later called their scripts "sheer nonsense" but fun.
 
-Much later he directed [Butcher, Baker, Nightmare Maker](film:butcher-baker-nightmare-maker-1981) (1981), with [Susan Tyrrell](person:susan-tyrrell), which the archive includes in its [1980s Slasher Films](collection:1980s-slasher) collection. He died in Palm Desert on 16 July 2012.
+Much later he directed [Butcher, Baker, Nightmare Maker](film:butcher-baker-nightmare-maker-1981) (1981), with [Susan Tyrrell](person:susan-tyrrell). He died in Palm Desert on 16 July 2012.

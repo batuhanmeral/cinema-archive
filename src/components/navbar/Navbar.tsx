@@ -72,9 +72,12 @@ export function Navbar({ locale }: { locale: Locale }) {
       <nav className="wrap flex h-full items-center justify-between">
         <Link
           href={homeHref(locale)}
-          className="font-display text-2xl leading-none font-extrabold transition-colors duration-150 hover:text-accent"
+          className="text-2xl leading-none transition-colors duration-150 hover:text-accent"
         >
-          Sinema Arşivi<span className="sr-only"> – {messages[locale].nav.home}</span>
+          <span lang="tr" className="wordmark">
+            Sinema Arşivi
+          </span>
+          <span className="sr-only"> – {messages[locale].nav.home}</span>
         </Link>
         <div className="flex items-center">
           <div className="hidden lg:block">
@@ -85,7 +88,7 @@ export function Navbar({ locale }: { locale: Locale }) {
             open={overlay === 'search'}
             onOpenChange={(open) => setOverlay(open ? 'search' : null)}
           />
-          <div className="hidden items-center md:flex">
+          <div className="nav-label hidden items-center max-xl:*:px-2 md:flex">
             <NavLinks locale={locale} pathname={pathname} variant="bar" />
             <RandomFilmButton locale={locale} variant="bar" />
             <NostalgiaButton locale={locale} variant="bar" />

@@ -132,6 +132,8 @@ export const collectionSchema = z.object({
   slug: slugSchema,
   name: localizedSchema,
   filmIds: z.array(idSchema).min(1),
+  // Elle seçilen kapak filmi; yoksa en çok oy alan üye kapak olur.
+  coverTmdbId: idSchema.optional(),
 })
 export type Collection = z.infer<typeof collectionSchema>
 

@@ -1,5 +1,5 @@
 John McTiernan was born in Albany on 8 January 1951. [Arnold Schwarzenegger](person:arnold-schwarzenegger) was impressed by the tension McTiernan had built on a small budget in his first feature, and hired him to direct [Predator](film:predator-1987) (1987). The film cost about $15 million, and its first reviews were mostly negative.
 
-[Die Hard](film:die-hard-1988) (1988) was made for $28 million and earned more than $140 million in cinemas worldwide; it started a series with four sequels. Both films are in the archive's [1980s Action Classics](collection:1980s-action-classics) collection. The Hunt for Red October followed in 1990.
+[Die Hard](film:die-hard-1988) (1988) was made for $28 million and earned more than $140 million in cinemas worldwide; it started a series with four sequels. Both films are in the archive's [American Action Classics](collection:american-action-classics) collection. The Hunt for Red October followed in 1990.
 
 He produced and directed [Last Action Hero](film:last-action-hero-1993) (1993), his second film with Schwarzenegger. [Shane Black](person:shane-black) acted in Predator and co-wrote Last Action Hero. In 1999 he released both The Thomas Crown Affair and The 13th Warrior. His career stalled in the mid-2000s, when he pleaded guilty to lying to an FBI investigator and later also to perjury.

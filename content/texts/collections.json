@@ -65,19 +65,14 @@
     "en": "Science fiction about alien visitors and oversized creatures, much of it made cheaply. The B label comes from the cheaper film that played after the main one in a two-film programme."
   },
   {
-    "slug": "1980s-action-classics",
-    "tr": "Fiziksel aksiyon sahneleri üzerine kurulu, komediye ve bilimkurguya da uzanan Amerikan filmleri: Indiana Jones: Kutsal Hazine Avcıları, New York'tan Kaçış, Cazcı Kardeşler, Tron ve Zor Ölüm.",
-    "en": "American films built around physical set pieces, reaching into comedy and science fiction as well: Raiders of the Lost Ark, Escape from New York, The Blues Brothers, Tron and Die Hard."
+    "slug": "american-action-classics",
+    "tr": "1970'lerin başından 1990'ların sonuna Amerikan aksiyon filmleri; Kirli Adam ve Savaşçılar'dan Terminatör, Zor Ölüm ve Hız Tuzağı'na, yer yer bilimkurguya ve komediye uzanıyor.",
+    "en": "American action films from the early 1970s to the end of the 1990s, from Dirty Harry and The Warriors to The Terminator, Die Hard and Speed, with turns into science fiction and comedy."
   },
   {
-    "slug": "1980s-coming-of-age",
-    "tr": "Okulda ve evden uzakta geçen, gençleri anlatan Amerikan filmleri; John Hughes komedilerinden Coppola'nın Dışarıdakiler'ine, yaz kampında geçen slasher'lara kadar.",
-    "en": "American films about teenagers at school and away from home, from John Hughes comedies and Coppola's The Outsiders to slashers set at summer camp."
-  },
-  {
-    "slug": "1990s-independent-crime",
-    "tr": "Amerikan bağımsız sinemasından, birçoğu küçük bütçeli suç filmleri; Rezervuar Köpekleri ve Gitarım ve Silahım'dan Gregg Araki'ye ve Coen kardeşlere.",
-    "en": "Crime films from the American independent scene, many on small budgets, from Reservoir Dogs and El Mariachi to Gregg Araki and the Coen brothers."
+    "slug": "coming-of-age",
+    "tr": "Büyümeyi anlatan filmler; Yol Türküsü ve Asi Gençlik'ten Benimle Kal, Cennet Sineması, Tanrı Kent ve Ananı Da!'ya. Ghibli'nin Küçük Cadı Kiki ve Ruhların Kaçışı da aralarında.",
+    "en": "Films about growing up, from Pather Panchali and Rebel Without a Cause to Stand by Me, Cinema Paradiso, City of God and Y Tu Mamá También. Ghibli's Kiki's Delivery Service and Spirited Away are among them."
   },
   {
     "slug": "gangster-and-heist-epics",
@@ -103,11 +98,6 @@
     "slug": "cult-animation",
     "tr": "Disney uzun metrajlarından ve Chuck Jones'un kısalarından Hayao Miyazaki'ye, Ralph Bakshi'nin Fritz the Cat'ine ve Jan Švankmajer'in Alice'ine uzanan animasyonlar.",
     "en": "Animation ranging from Disney features and Chuck Jones shorts to Hayao Miyazaki, Ralph Bakshi's Fritz the Cat and Jan Švankmajer's Alice."
-  },
-  {
-    "slug": "1980s-slasher",
-    "tr": "Bir katilin bir grup genci genellikle teker teker öldürdüğü korku filmleri; 13. Cuma ve Elm Sokağında Kâbus'tan Argento ile Fulci'nin İtalyan filmlerine.",
-    "en": "Horror in which one murderer works through a group of young people, from Friday the 13th and A Nightmare on Elm Street to Italian films by Argento and Fulci."
   },
   {
     "slug": "body-horror",

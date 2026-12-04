@@ -33,5 +33,47 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/collection/1980s-action-classics",
+      "destination": "/collection/american-action-classics",
+      "permanent": true
+    },
+    {
+      "source": "/collection/1980s-coming-of-age",
+      "destination": "/collection/coming-of-age",
+      "permanent": true
+    },
+    {
+      "source": "/collection/1990s-independent-crime",
+      "destination": "/collections",
+      "permanent": true
+    },
+    {
+      "source": "/collection/1980s-slasher",
+      "destination": "/collections",
+      "permanent": true
+    },
+    {
+      "source": "/en/collection/1980s-action-classics",
+      "destination": "/en/collection/american-action-classics",
+      "permanent": true
+    },
+    {
+      "source": "/en/collection/1980s-coming-of-age",
+      "destination": "/en/collection/coming-of-age",
+      "permanent": true
+    },
+    {
+      "source": "/en/collection/1990s-independent-crime",
+      "destination": "/en/collections",
+      "permanent": true
+    },
+    {
+      "source": "/en/collection/1980s-slasher",
+      "destination": "/en/collections",
+      "permanent": true
+    }
   ]
 }

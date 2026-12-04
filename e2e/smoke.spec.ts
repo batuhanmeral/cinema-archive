@@ -70,11 +70,34 @@ test('www redirects to the bare domain', async ({ request }) => {
   expect(response.headers()['location']).toBe(`https://${host}/`)
 })
 
-test('production loads Vercel Web Analytics', async ({ page }) => {
+// SDK betiği adresi Vercel'in projeye özel yoluna göre değişir; betik SDK işaretinden bulunur.
+test('production loads Vercel Web Analytics', async ({ page, request }) => {
   test.skip(!production, 'Analytics loads only on the production deployment')
-  const script = page.waitForResponse((response) =>
-    new URL(response.url()).pathname.endsWith('/insights/script.js'),
-  )
   await page.goto('/')
-  expect((await script).status()).toBe(200)
+  const script = page.locator('script[data-sdkn^="@vercel/analytics"]')
+  await expect(script).toHaveCount(1)
+  const src = new URL((await script.getAttribute('src')) ?? '', page.url())
+  expect(src.origin).toBe(new URL(page.url()).origin)
+  expect((await request.get(src.href)).status()).toBe(200)
+})
+
+// vercel.json yönlendirmeleri: yalnızca dağıtımda çalışır, yerel sunucu onları okumaz.
+test('old collection addresses redirect permanently', async ({ request }) => {
+  const renamed = await request.get('/collection/1980s-action-classics', { maxRedirects: 0 })
+  expect(renamed.status()).toBe(308)
+  expect(renamed.headers()['location']).toMatch(/\/collection\/american-action-classics$/)
+  const removed = await request.get('/en/collection/1980s-slasher', { maxRedirects: 0 })
+  expect(removed.status()).toBe(308)
+  expect(removed.headers()['location']).toMatch(/\/en\/collections$/)
+})
+
+// Arama motorları: robots.txt sitemap'i adlandırır, sitemap XML olarak sunulur.
+test('robots.txt and the sitemap are served for search engines', async ({ request }) => {
+  const robots = await request.get('/robots.txt')
+  expect(robots.status()).toBe(200)
+  expect(await robots.text()).toContain(`Sitemap: https://${PRODUCTION_HOST}/sitemap.xml`)
+  const sitemap = await request.get('/sitemap.xml')
+  expect(sitemap.status()).toBe(200)
+  expect(sitemap.headers()['content-type']).toMatch(/xml/)
+  expect(await sitemap.text()).toContain(`<loc>https://${PRODUCTION_HOST}/</loc>`)
 })

@@ -12,12 +12,17 @@ describe('weekly rotation', () => {
     expect(slotAttr(5)).toBe('w5')
   })
   it.each([
-    [Date.UTC(2026, 0, 4, 21), 0],
-    [Date.UTC(2026, 0, 4, 20, 59), 17],
-    [Date.UTC(2026, 0, 11, 21), 1],
-    [Date.parse('2026-01-11T13:30:00-08:00'), 1],
+    [Date.UTC(2025, 11, 28, 21), 0],
+    [Date.UTC(2025, 11, 28, 20, 59), 17],
+    [Date.UTC(2026, 0, 4, 21), 1],
+    [Date.parse('2026-01-04T13:30:00-08:00'), 1],
   ])('selects the Istanbul week at %s', (now, expected) => {
     expect(weekIndex(now)).toBe(expected)
+  })
+  // Sahip isteği (2026-12-04): rotasyon bir hafta öne alındı.
+  it('shows Hong Kong New Wave in the Istanbul week of 30 November 2026, then New Taiwan Cinema', () => {
+    expect(ROTATION[weekIndex(Date.UTC(2026, 11, 4, 17))]).toBe('hong-kong-new-wave')
+    expect(ROTATION[weekIndex(Date.UTC(2026, 11, 6, 21))]).toBe('new-taiwan-cinema')
   })
   it('wraps both sides of the epoch', () => {
     expect(weekIndex(ROTATION_EPOCH_MS + 18 * WEEK_MS)).toBe(0)

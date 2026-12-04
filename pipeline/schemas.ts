@@ -196,6 +196,7 @@ export const collectionContentSchema = z.object({
   slug: slugSchema,
   name: localizedSchema,
   rule: collectionRuleSchema,
+  coverTmdbId: z.number().int().positive().optional(),
 })
 export type CollectionContent = z.infer<typeof collectionContentSchema>
 export const collectionContentFileSchema = z

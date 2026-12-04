@@ -111,7 +111,8 @@
     "rule": {
       "wikipediaCategories": ["Giallo films"],
       "excludeTmdbIds": [5155]
-    }
+    },
+    "coverTmdbId": 20345
   },
   {
     "slug": "midnight-movies",
@@ -139,7 +140,8 @@
         "start": 1970,
         "end": 1979
       }
-    }
+    },
+    "coverTmdbId": 482
   },
   {
     "slug": "1950s-b-movie-science-fiction",
@@ -157,49 +159,33 @@
     }
   },
   {
-    "slug": "1980s-action-classics",
+    "slug": "american-action-classics",
     "name": {
-      "tr": "80'ler Aksiyon Klasikleri",
-      "en": "1980s Action Classics"
+      "tr": "Amerikan Aksiyon Klasikleri",
+      "en": "American Action Classics"
     },
     "rule": {
       "tmdbGenres": [28],
       "countries": ["US"],
       "years": {
-        "start": 1980,
-        "end": 1989
-      }
-    }
-  },
-  {
-    "slug": "1980s-coming-of-age",
-    "name": {
-      "tr": "80'ler Gençlik ve Büyüme Filmleri",
-      "en": "1980s Coming-of-Age Films"
-    },
-    "rule": {
-      "wikidataGenres": ["Q102429885", "Q1146335"],
-      "countries": ["US"],
-      "years": {
-        "start": 1980,
-        "end": 1989
-      }
-    }
-  },
-  {
-    "slug": "1990s-independent-crime",
-    "name": {
-      "tr": "90'lar Bağımsız Suç Filmleri",
-      "en": "1990s Independent Crime Films"
-    },
-    "rule": {
-      "wikipediaCategories": ["American independent films"],
-      "tmdbGenres": [80],
-      "years": {
-        "start": 1990,
+        "start": 1970,
         "end": 1999
-      }
-    }
+      },
+      "excludeTmdbIds": [11416, 11953]
+    },
+    "coverTmdbId": 562
+  },
+  {
+    "slug": "coming-of-age",
+    "name": {
+      "tr": "Gençlik ve Büyüme Filmleri",
+      "en": "Coming-of-Age Films"
+    },
+    "rule": {
+      "wikidataGenres": ["Q102429885"],
+      "excludeTmdbIds": [11, 1880, 9638, 15018]
+    },
+    "coverTmdbId": 235
   },
   {
     "slug": "gangster-and-heist-epics",
@@ -209,7 +195,8 @@
     },
     "rule": {
       "wikidataGenres": ["Q7444356", "Q496523"]
-    }
+    },
+    "coverTmdbId": 111
   },
   {
     "slug": "cyberpunk-and-dystopia",
@@ -239,7 +226,8 @@
     },
     "rule": {
       "wikidataGenres": ["Q628165", "Q1341051"]
-    }
+    },
+    "coverTmdbId": 8810
   },
   {
     "slug": "cult-animation",
@@ -249,20 +237,6 @@
     },
     "rule": {
       "tmdbGenres": [16]
-    }
-  },
-  {
-    "slug": "1980s-slasher",
-    "name": {
-      "tr": "80'ler Slasher Filmleri",
-      "en": "1980s Slasher Films"
-    },
-    "rule": {
-      "wikidataGenres": ["Q853630"],
-      "years": {
-        "start": 1980,
-        "end": 1989
-      }
     }
   },
   {

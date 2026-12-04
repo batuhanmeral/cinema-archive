@@ -28,3 +28,9 @@ it('places one vignette above the hero overlay', () => {
   expect(layers).toHaveLength(1)
   expect(layers[0]?.previousElementSibling).toHaveClass('bg-hall/72')
 })
+
+// Sahip isteği (2026-12-04): sahne seçilsin diye bulanıklık 5 px'ten 2 px'e indi.
+it('blurs the poster only lightly so the scene stays recognisable', () => {
+  const { container } = render(<HeroBackground imagePath="/a.jpg" sizes="100vw" />)
+  expect(container.querySelector('img')).toHaveClass('blur-[2px]')
+})

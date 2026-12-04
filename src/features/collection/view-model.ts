@@ -94,12 +94,21 @@ function byVotes(films: Film[]): Film[] {
   return [...films].sort((a, b) => b.voteCount - a.voteCount || a.tmdbId - b.tmdbId)
 }
 
-function heroPoster(films: Film[], locale: Locale): string | null {
-  return byVotes(films).find((film) => film.poster[locale])?.poster[locale] ?? null
+// Elle seçilen kapak filmi öne alınır; görseli yoksa sıradaki en çok oy alan üyeye düşülür.
+function coverFirst(collection: Collection, films: Film[]): Film[] {
+  const ranked = byVotes(films)
+  const cover = ranked.find((film) => film.tmdbId === collection.coverTmdbId)
+  return cover ? [cover, ...ranked.filter((film) => film !== cover)] : ranked
 }
 
-function tileBackdrop(films: Film[]): string | null {
-  return byVotes(films).find((film) => film.backdrops.length > 0)?.backdrops[0] ?? null
+function heroPoster(collection: Collection, films: Film[], locale: Locale): string | null {
+  return coverFirst(collection, films).find((film) => film.poster[locale])?.poster[locale] ?? null
+}
+
+function tileBackdrop(collection: Collection, films: Film[]): string | null {
+  return (
+    coverFirst(collection, films).find((film) => film.backdrops.length > 0)?.backdrops[0] ?? null
+  )
 }
 
 function directorsOf(film: Film, locale: Locale, people: Map<number, Person>): LinkItem[] {
@@ -141,7 +150,7 @@ function otherTile(
     name: collection.name[locale],
     href: collectionHref(locale, collection.slug),
     meta: collectionCount(films.length, locale),
-    imagePath: tileBackdrop(films),
+    imagePath: tileBackdrop(collection, films),
   }
 }
 
@@ -161,8 +170,8 @@ export function buildCollectionView(
   return {
     name: collection.name[locale],
     meta: collectionMeta(collection, films, locale),
-    heroImage: heroPoster(films, locale),
-    tileImage: tileBackdrop(films),
+    heroImage: heroPoster(collection, films, locale),
+    tileImage: tileBackdrop(collection, films),
     description: ctx.description ?? null,
     rows: films.map((film, i) => row(film, i + 1, locale, ctx)),
     others: nextCollections(collection, ctx.collections).map((c) => otherTile(c, locale, ctx)),
