@@ -137,3 +137,19 @@ it('names the header for view transitions so it stays put between pages', async 
   const header = await renderNavbar('tr')
   expect(header.style.viewTransitionName).toBe('site-header')
 })
+
+// Sahip isteği (2026-12-04): navbar öğeleri ve logo Big Shoulders, normal yazım (seçenek B).
+it('sets the wordmark and the bar items in the display face', async () => {
+  await renderNavbar('en')
+  const bar = screen.getByRole('link', { name: 'Movements' }).closest('.nav-label')
+  expect(bar).not.toBeNull()
+  for (const name of ['Random film', 'Nostalgia']) {
+    expect(bar).toContainElement(screen.getAllByRole('button', { name })[0]!)
+  }
+  expect(screen.getByText('Sinema Arşivi')).toHaveClass('wordmark')
+})
+
+it('marks the wordmark as Turkish on English pages', async () => {
+  await renderNavbar('en')
+  expect(screen.getByText('Sinema Arşivi')).toHaveAttribute('lang', 'tr')
+})

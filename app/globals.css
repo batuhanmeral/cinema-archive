@@ -39,6 +39,29 @@
   }
 }
 
+/* Logo ve navbar öğeleri: Big Shoulders Display, normal yazım (sahip, 2026-12-04, seçenek B). */
+@utility wordmark {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 72;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+/* 1280 px altında 18 px İngilizce satıra rahat sığmaz; orada 17 px ve dar yan boşluk. */
+@utility nav-label {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 72;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+
+  @variant xl {
+    font-size: 18px;
+  }
+}
+
 /* İçerik en fazla --wrap genişliğinde ortalanır; öğenin kendisi (kenarlık, zemin) tam genişlikte kalır. */
 @utility wrap {
   padding-inline: max(var(--side), calc((100% - var(--wrap)) / 2));

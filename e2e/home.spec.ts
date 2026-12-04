@@ -214,3 +214,31 @@ test('the home page loads neither the archive index nor Fuse.js', async ({ page 
   await page.waitForTimeout(1000)
   expect(requests).toEqual([])
 })
+
+test('the navbar keeps the wordmark and every bar item in normal case on one line from 768px', async ({
+  page,
+}, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop', 'The bar items show from 768px')
+  for (const width of [768, 900, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 800 })
+    for (const path of ['/', '/en']) {
+      await page.goto(path)
+      const items = page.locator('header nav .nav-label > *')
+      await expect(items).toHaveCount(6)
+      for (const item of await items.all()) {
+        await expect(item, `${width} ${path}`).toHaveCSS('text-transform', 'none')
+        await expect(item, `${width} ${path}`).toHaveCSS('height', '32px')
+        expect(await item.evaluate((el) => el.getClientRects().length), `${width} ${path}`).toBe(1)
+      }
+      const wordmark = page.locator('header .wordmark')
+      await expect(wordmark, `${width} ${path}`).toHaveCSS('text-transform', 'none')
+      expect(await wordmark.evaluate((el) => el.getClientRects().length), `${width} ${path}`).toBe(
+        1,
+      )
+      const nav = page.locator('header nav')
+      expect(await nav.evaluate((el) => el.scrollWidth <= el.clientWidth), `${width} ${path}`).toBe(
+        true,
+      )
+    }
+  }
+})
