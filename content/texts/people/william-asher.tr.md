@@ -2,4 +2,4 @@ William Asher 8 Ağustos 1921'de Manhattan'da doğdu. Babası yapımcı, annesi 
 
 Sinemada, arşivin [50'lerin "B-Tipi" Bilimkurguları](collection:1950s-b-movie-science-fiction) koleksiyonundaki [Gene Barry](person:gene-barry)'li bilimkurgu filmi [The 27th Day](film:the-27th-day-1957) (1957) filmini yönetti. American International Pictures için [Beach Party](film:beach-party-1963) (1963) filmini çekti, Muscle Beach Party ve Beach Blanket Bingo gibi devam filmlerini ortak yazıp yönetti. Bu filmlerin senaryolarını sonradan "tamamen saçma" ama eğlenceli diye anlattı.
 
-Çok sonra [Susan Tyrrell](person:susan-tyrrell)'li [Butcher, Baker, Nightmare Maker](film:butcher-baker-nightmare-maker-1981) (1981) filmini yönetti. Arşiv bu filmi [80'ler Slasher Filmleri](collection:1980s-slasher) koleksiyonuna alıyor. 16 Temmuz 2012'de Palm Desert'te öldü.
+Çok sonra [Susan Tyrrell](person:susan-tyrrell)'li [Butcher, Baker, Nightmare Maker](film:butcher-baker-nightmare-maker-1981) (1981) filmini yönetti. 16 Temmuz 2012'de Palm Desert'te öldü.

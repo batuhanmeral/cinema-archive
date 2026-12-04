@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-11-27T09:33:51.314Z",
+  "generatedAt": "2026-12-04T17:26:36.790Z",
   "counts": {
     "listRows": 2994,
     "films": 3147,
-    "added": 1,
+    "added": 0,
     "missingFromSources": 0,
     "review": 0,
     "adultExcluded": 11,
     "skipped": 8
   },
-  "added": [
-    {
-      "tmdbId": 30874,
-      "slug": "the-new-york-ripper-1982"
-    }
-  ],
+  "added": [],
   "missingFromSources": [],
   "review": [],
   "adultExcluded": [
@@ -305,9 +300,7 @@
         "slug": "giallo",
         "films": 21,
         "candidates": 21,
-        "added": [
-          30874
-        ],
+        "added": [],
         "removed": []
       },
       {
@@ -332,23 +325,22 @@
         "removed": []
       },
       {
-        "slug": "1980s-action-classics",
-        "films": 59,
-        "candidates": 59,
-        "added": [],
-        "removed": []
+        "slug": "american-action-classics",
+        "films": 100,
+        "candidates": 133,
+        "added": [
+          7227,
+          13938
+        ],
+        "removed": [
+          11953,
+          11416
+        ]
       },
       {
-        "slug": "1980s-coming-of-age",
-        "films": 30,
-        "candidates": 30,
-        "added": [],
-        "removed": []
-      },
-      {
-        "slug": "1990s-independent-crime",
-        "films": 27,
-        "candidates": 27,
+        "slug": "coming-of-age",
+        "films": 69,
+        "candidates": 69,
         "added": [],
         "removed": []
       },
@@ -384,13 +376,6 @@
         "slug": "cult-animation",
         "films": 78,
         "candidates": 78,
-        "added": [],
-        "removed": []
-      },
-      {
-        "slug": "1980s-slasher",
-        "films": 22,
-        "candidates": 22,
         "added": [],
         "removed": []
       },

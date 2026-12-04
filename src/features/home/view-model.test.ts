@@ -91,7 +91,7 @@ describe('home view model', () => {
     expect(view.strips.map((strip) => strip.rotationSlot)).toEqual(
       view.frames.map((frame) => frame.slot),
     )
-    expect(view.collections).toHaveLength(23)
+    expect(view.collections).toHaveLength(21)
     expect(view.initialCollections).toEqual(view.collections.slice(0, 6))
     expect(view.posters).toHaveLength(16)
     expect(view.directors).toHaveLength(12)
