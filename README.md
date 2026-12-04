@@ -17,6 +17,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 - A "Random film" button that opens a film page at random.
 - Nostalgia mode shows the archive in grayscale with a vignette and film grain. Your browser remembers the setting.
 - Cinema cuts between views: pages fade through black, films on the home page change with a wipe, and "Random film" opens with an iris. With reduced motion turned on, everything changes instantly.
+- A sitemap of every page in both languages, with language alternates, and a `robots.txt` that points search engines to it.
 
 ## Development
 
@@ -32,7 +33,7 @@ pnpm build      # static export into out/
 pnpm e2e        # Playwright end-to-end tests against out/ (run pnpm build first)
 ```
 
-After a deployment, `SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop` checks the live site: status codes, security headers, the `www` redirect, analytics and the redirects from old collection addresses.
+After a deployment, `SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop` checks the live site: status codes, security headers, the `www` redirect, analytics, the redirects from old collection addresses, `robots.txt` and the sitemap.
 
 ## Data
 

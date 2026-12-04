@@ -90,3 +90,14 @@ test('old collection addresses redirect permanently', async ({ request }) => {
   expect(removed.status()).toBe(308)
   expect(removed.headers()['location']).toMatch(/\/en\/collections$/)
 })
+
+// Arama motorları: robots.txt sitemap'i adlandırır, sitemap XML olarak sunulur.
+test('robots.txt and the sitemap are served for search engines', async ({ request }) => {
+  const robots = await request.get('/robots.txt')
+  expect(robots.status()).toBe(200)
+  expect(await robots.text()).toContain(`Sitemap: https://${PRODUCTION_HOST}/sitemap.xml`)
+  const sitemap = await request.get('/sitemap.xml')
+  expect(sitemap.status()).toBe(200)
+  expect(sitemap.headers()['content-type']).toMatch(/xml/)
+  expect(await sitemap.text()).toContain(`<loc>https://${PRODUCTION_HOST}/</loc>`)
+})
