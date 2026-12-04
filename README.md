@@ -32,7 +32,7 @@ pnpm build      # static export into out/
 pnpm e2e        # Playwright end-to-end tests against out/ (run pnpm build first)
 ```
 
-After a deployment, `SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop` checks the live site: status codes, security headers, the `www` redirect and analytics.
+After a deployment, `SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop` checks the live site: status codes, security headers, the `www` redirect, analytics and the redirects from old collection addresses.
 
 ## Data
 

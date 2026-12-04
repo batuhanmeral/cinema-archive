@@ -80,3 +80,13 @@ test('production loads Vercel Web Analytics', async ({ page, request }) => {
   expect(src.origin).toBe(new URL(page.url()).origin)
   expect((await request.get(src.href)).status()).toBe(200)
 })
+
+// vercel.json yönlendirmeleri: yalnızca dağıtımda çalışır, yerel sunucu onları okumaz.
+test('old collection addresses redirect permanently', async ({ request }) => {
+  const renamed = await request.get('/collection/1980s-action-classics', { maxRedirects: 0 })
+  expect(renamed.status()).toBe(308)
+  expect(renamed.headers()['location']).toMatch(/\/collection\/american-action-classics$/)
+  const removed = await request.get('/en/collection/1980s-slasher', { maxRedirects: 0 })
+  expect(removed.status()).toBe(308)
+  expect(removed.headers()['location']).toMatch(/\/en\/collections$/)
+})
