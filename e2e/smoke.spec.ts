@@ -70,11 +70,13 @@ test('www redirects to the bare domain', async ({ request }) => {
   expect(response.headers()['location']).toBe(`https://${host}/`)
 })
 
-test('production loads Vercel Web Analytics', async ({ page }) => {
+// SDK betiği adresi Vercel'in projeye özel yoluna göre değişir; betik SDK işaretinden bulunur.
+test('production loads Vercel Web Analytics', async ({ page, request }) => {
   test.skip(!production, 'Analytics loads only on the production deployment')
-  const script = page.waitForResponse((response) =>
-    new URL(response.url()).pathname.endsWith('/insights/script.js'),
-  )
   await page.goto('/')
-  expect((await script).status()).toBe(200)
+  const script = page.locator('script[data-sdkn^="@vercel/analytics"]')
+  await expect(script).toHaveCount(1)
+  const src = new URL((await script.getAttribute('src')) ?? '', page.url())
+  expect(src.origin).toBe(new URL(page.url()).origin)
+  expect((await request.get(src.href)).status()).toBe(200)
 })
