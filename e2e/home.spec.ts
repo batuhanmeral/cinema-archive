@@ -215,6 +215,21 @@ test('the home page loads neither the archive index nor Fuse.js', async ({ page 
   expect(requests).toEqual([])
 })
 
+test('both languages link the site icons and every icon loads', async ({ page, request }) => {
+  for (const path of ['/', '/en']) {
+    await page.goto(path)
+    for (const selector of [
+      'link[rel="icon"][href^="/favicon.ico"]',
+      'link[rel="icon"][type="image/png"]',
+      'link[rel="apple-touch-icon"]',
+    ]) {
+      const href = await page.locator(selector).first().getAttribute('href')
+      expect(href, `${path} ${selector}`).toBeTruthy()
+      expect((await request.get(href!)).status(), href!).toBe(200)
+    }
+  }
+})
+
 test('the navbar keeps the wordmark and every bar item in normal case on one line from 768px', async ({
   page,
 }, testInfo) => {
