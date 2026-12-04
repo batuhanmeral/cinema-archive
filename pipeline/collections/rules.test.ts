@@ -216,3 +216,38 @@ describe('buildCollections hand lists', () => {
     expect(collections[0]?.filmIds).toEqual([1])
   })
 })
+
+describe('buildCollections cover', () => {
+  const films = [
+    makeFilm({ tmdbId: 1, year: 1950, voteCount: 900, countries: ['US'] }),
+    makeFilm({ tmdbId: 2, year: 1960, voteCount: 100, countries: ['US'] }),
+  ]
+
+  it('keeps a hand-picked cover that is a member', () => {
+    const { collections } = buildCollections(
+      [{ ...content('us', { countries: ['US'] }), coverTmdbId: 2 }],
+      films,
+      () => noFacts,
+    )
+    expect(collections[0]?.coverTmdbId).toBe(2)
+  })
+
+  it('writes no cover field when none is picked', () => {
+    const { collections } = buildCollections(
+      [content('us', { countries: ['US'] })],
+      films,
+      () => noFacts,
+    )
+    expect(collections[0]).not.toHaveProperty('coverTmdbId')
+  })
+
+  it('fails when the cover is not a member', () => {
+    expect(() =>
+      buildCollections(
+        [{ ...content('us', { countries: ['US'], excludeTmdbIds: [2] }), coverTmdbId: 2 }],
+        films,
+        () => noFacts,
+      ),
+    ).toThrow('Collection "us" cover 2 is not one of its films')
+  })
+})

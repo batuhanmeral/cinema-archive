@@ -152,6 +152,16 @@ describe('buildCollectionView', () => {
     expect(view.tileImage).toBe('/mid-bd.jpg')
   })
 
+  it('takes the hero poster and the tile image from the cover film when one is picked', () => {
+    const covered = { ...GIALLO, coverTmdbId: 3 }
+    const coveredView = buildCollectionView(covered, 'en', context([covered, ...OTHERS]))
+    expect(coveredView.heroImage).toBe('/later-en.jpg')
+    expect(coveredView.tileImage).toBe('/later-bd.jpg')
+    const tile = buildCollectionView(OTHERS[3]!, 'tr', context([...OTHERS, covered])).others[0]
+    expect(tile?.name).toBe('Giallo')
+    expect(tile?.imagePath).toBe('/later-bd.jpg')
+  })
+
   it('has no hero image when no member has a poster', () => {
     const bare = makeCollection({ filmIds: [4] })
     const bareView = buildCollectionView(bare, 'tr', context([bare]))
