@@ -117,3 +117,23 @@ describe('Navbar search', () => {
     expect(lens).toHaveFocus()
   })
 })
+
+it('places nostalgia between random film and the language toggle', async () => {
+  await renderNavbar('tr')
+  const controls = [
+    screen.getByRole('link', { name: 'Arşiv' }),
+    screen.getByRole('button', { name: 'Rastgele film' }),
+    screen.getByRole('button', { name: 'Nostalji' }),
+    screen.getByRole('link', { name: /İngilizce/ }),
+  ]
+  controls.slice(1).forEach((control, i) => {
+    expect(
+      controls[i]!.compareDocumentPosition(control) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy()
+  })
+})
+
+it('names the header for view transitions so it stays put between pages', async () => {
+  const header = await renderNavbar('tr')
+  expect(header.style.viewTransitionName).toBe('site-header')
+})

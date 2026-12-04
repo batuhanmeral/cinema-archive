@@ -4,7 +4,8 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { makeFilm, makePerson, makePersonPage } from '../src/data/fixtures'
 import type { ImportOutput } from './run-import'
-import { readPreviousState, writeImportOutput } from './write-output'
+import type { RefreshOutput } from './run-refresh'
+import { readPreviousState, writeImportOutput, writeRefreshOutput } from './write-output'
 
 function validOutput(overrides: Partial<ImportOutput> = {}): ImportOutput {
   return {
@@ -157,6 +158,7 @@ describe('writeImportOutput', () => {
     expect(await readPreviousState(dir)).toEqual({
       lock: output.lock,
       people: output.people,
+      personPages: output.personPages,
       movements: output.movements,
       collections: output.collections,
     })
@@ -166,6 +168,7 @@ describe('writeImportOutput', () => {
     expect(await readPreviousState(await tempDir())).toEqual({
       lock: null,
       people: null,
+      personPages: null,
       movements: null,
       collections: null,
     })
@@ -175,5 +178,97 @@ describe('writeImportOutput', () => {
     const dir = await tempDir()
     await writeFile(join(dir, 'lock.json'), '{ nope')
     await expect(readPreviousState(dir)).rejects.toThrow(/lock\.json/)
+  })
+})
+
+function refreshOutput(overrides: Partial<RefreshOutput> = {}): RefreshOutput {
+  const { films, people, personPages, genres, keywords, movements, collections } = validOutput()
+  return {
+    films: films.map((film) => ({ ...film, voteCount: film.voteCount + 10 })),
+    people,
+    personPages,
+    genres,
+    keywords,
+    movements,
+    collections,
+    report: {
+      generatedAt: '2026-12-01T03:00:00.000Z',
+      counts: { films: 1, personPages: 1 },
+      personPagesAdded: [],
+      personPagesRemoved: [],
+      groupOrderChanged: [],
+    },
+    ...overrides,
+  }
+}
+
+async function seededDir() {
+  const dir = await tempDir()
+  await writeImportOutput(dir, validOutput())
+  const read = (name: string) => readFile(join(dir, name), 'utf8')
+  return { dir, read }
+}
+
+describe('writeRefreshOutput', () => {
+  it('rewrites the site data but leaves the lock and the import report byte for byte', async () => {
+    const { dir, read } = await seededDir()
+    const lockBefore = await read('lock.json')
+    const importReportBefore = await read('reports/import-report.json')
+    await writeRefreshOutput(dir, refreshOutput())
+    expect(await read('lock.json')).toBe(lockBefore)
+    expect(await read('reports/import-report.json')).toBe(importReportBefore)
+    expect(JSON.parse(await read('films/stalker-1979.json')).voteCount).toBe(1510)
+    expect(JSON.parse(await read('reports/refresh-report.json'))).toEqual(refreshOutput().report)
+    expect((await readdir(join(dir, 'reports'))).sort()).toEqual([
+      'import-report.json',
+      'keywords.json',
+      'refresh-report.json',
+    ])
+  })
+
+  it('refuses to add a film file and changes nothing', async () => {
+    const { dir, read } = await seededDir()
+    const before = await read('films/stalker-1979.json')
+    const extra = makeFilm({ tmdbId: 2, slug: 'extra-2000' })
+    await expect(
+      writeRefreshOutput(dir, refreshOutput({ films: [...refreshOutput().films, extra] })),
+    ).rejects.toThrow('Refresh would add or remove film files: extra-2000.json')
+    expect(await read('films/stalker-1979.json')).toBe(before)
+    expect(await readdir(join(dir, 'films'))).toEqual(['stalker-1979.json'])
+  })
+
+  it('refuses to remove a film file and changes nothing', async () => {
+    const { dir, read } = await seededDir()
+    const peopleBefore = await read('people.json')
+    await expect(writeRefreshOutput(dir, refreshOutput({ films: [] }))).rejects.toThrow(
+      'Refresh would add or remove film files: stalker-1979.json',
+    )
+    expect(await read('people.json')).toBe(peopleBefore)
+  })
+
+  it('fails validation on a repeated person page before writing anything', async () => {
+    const { dir, read } = await seededDir()
+    const before = await read('films/stalker-1979.json')
+    const output = refreshOutput({ personPages: [makePersonPage(), makePersonPage()] })
+    await expect(writeRefreshOutput(dir, output)).rejects.toThrow(/person-pages\.json/)
+    expect(await read('films/stalker-1979.json')).toBe(before)
+    await expect(read('reports/refresh-report.json')).rejects.toThrow()
+  })
+
+  it('fails validation on a malformed report before writing anything', async () => {
+    const { dir, read } = await seededDir()
+    const before = await read('films/stalker-1979.json')
+    const report = { ...refreshOutput().report, groupOrderChanged: ['Not A Slug'] }
+    await expect(writeRefreshOutput(dir, refreshOutput({ report }))).rejects.toThrow(
+      /refresh-report\.json/,
+    )
+    expect(await read('films/stalker-1979.json')).toBe(before)
+  })
+})
+
+describe('readPreviousState person pages', () => {
+  it('reads person-pages.json', async () => {
+    const { dir } = await seededDir()
+    expect((await readPreviousState(dir)).personPages).toEqual([makePersonPage()])
   })
 })

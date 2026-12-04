@@ -3,6 +3,18 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import type { PerdeFrameData } from '../view-model'
 import { PerdeFrame } from './PerdeFrame'
 
+const transitionTypes = vi.hoisted(() => vi.fn<(type: string) => void>())
+vi.mock('react', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('react')>()
+  return {
+    ...actual,
+    addTransitionType: (type: string) => {
+      transitionTypes(type)
+      actual.addTransitionType(type)
+    },
+  }
+})
+
 const films = Array.from({ length: 16 }, (_, i) => ({
   href: `/film/film-${i + 1}`,
   title: `Film ${i + 1}`,
@@ -40,6 +52,7 @@ beforeEach(() => {
   )
 })
 afterEach(() => {
+  transitionTypes.mockClear()
   vi.unstubAllGlobals()
   vi.useRealTimers()
 })
@@ -47,6 +60,17 @@ afterEach(() => {
 function renderFrame() {
   const view = render(<PerdeFrame frame={frame} locale="tr" />)
   return { ...view, root: view.container.querySelector<HTMLElement>('[data-perde-slot]')! }
+}
+
+// İlk basış listeyi yükler; sonraki basışlar yüklü listede gezinir.
+async function renderLoadedFrame() {
+  const view = renderFrame()
+  fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+  await screen.findByText(counterText('2 / 16'))
+  fireEvent.click(screen.getByRole('button', { name: 'Önceki film' }))
+  expect(screen.getByText(counterText('1 / 16'))).toBeInTheDocument()
+  transitionTypes.mockClear()
+  return view
 }
 
 describe('PerdeFrame', () => {
@@ -75,7 +99,6 @@ describe('PerdeFrame', () => {
     const overview = screen.getByText(overviewText)
     const liveRegion = container.querySelector('[aria-live]')!
     expect(overview).toBeVisible()
-    expect(overview.closest('.animate-perde-fade')).not.toBeNull()
     expect(liveRegion).not.toContainElement(overview)
     expect(liveRegion).toHaveTextContent('Film 1')
     expect(liveRegion).toHaveTextContent('Director, 1960')
@@ -173,5 +196,129 @@ describe('PerdeFrame', () => {
     vi.useRealTimers()
     fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
     await waitFor(() => expect(screen.getByText(counterText('2 / 16'))).toBeInTheDocument())
+  })
+
+  it('wipes forward on next and backward on previous', async () => {
+    await renderLoadedFrame()
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    expect(transitionTypes).toHaveBeenLastCalledWith('perde-next')
+    expect(screen.getByText(counterText('2 / 16'))).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Önceki film' }))
+    expect(transitionTypes).toHaveBeenLastCalledWith('perde-prev')
+    expect(screen.getByText(counterText('1 / 16'))).toBeInTheDocument()
+  })
+  it('types each of three quick presses and keeps focus on the arrow', async () => {
+    await renderLoadedFrame()
+    const next = screen.getByRole('button', { name: 'Sonraki film' })
+    next.focus()
+    fireEvent.click(next)
+    fireEvent.click(next)
+    fireEvent.click(next)
+    expect(screen.getByText(counterText('4 / 16'))).toBeInTheDocument()
+    expect(transitionTypes.mock.calls).toEqual([['perde-next'], ['perde-next'], ['perde-next']])
+    expect(document.activeElement).toBe(next)
+  })
+  it('types arrow keys and swipes by direction', async () => {
+    const { root } = await renderLoadedFrame()
+    fireEvent.keyDown(root, { key: 'ArrowLeft' })
+    expect(transitionTypes).toHaveBeenLastCalledWith('perde-prev')
+    fireEvent.pointerDown(root, { pointerType: 'touch', clientX: 160, clientY: 60 })
+    fireEvent.pointerUp(root, { pointerType: 'touch', clientX: 100, clientY: 65 })
+    expect(transitionTypes).toHaveBeenLastCalledWith('perde-next')
+  })
+  it('keeps the same arrow and backdrop nodes across a change', async () => {
+    const { root } = await renderLoadedFrame()
+    const next = screen.getByRole('button', { name: 'Sonraki film' })
+    const backdrop = root.firstElementChild
+    fireEvent.click(next)
+    expect(screen.getByRole('button', { name: 'Sonraki film' })).toBe(next)
+    expect(root.firstElementChild).toBe(backdrop)
+  })
+  it('loads the backdrops eagerly once the films are loaded', async () => {
+    vi.mocked(fetch).mockResolvedValue(
+      response(films.map((film, i) => ({ ...film, image: `/still-${i + 1}.jpg` }))),
+    )
+    const { container } = render(
+      <PerdeFrame
+        frame={{ ...frame, films: [{ ...films[0]!, image: '/still-1.jpg' }] }}
+        locale="tr"
+      />,
+    )
+    expect(container.querySelector('img')).toHaveAttribute('loading', 'lazy')
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    await screen.findByText(counterText('2 / 16'))
+    expect(container.querySelector('img')).not.toHaveAttribute('loading', 'lazy')
+  })
+  it('preloads the neighbouring backdrops once the films are loaded', async () => {
+    vi.mocked(fetch).mockResolvedValue(
+      response(films.map((film, i) => ({ ...film, image: `/still-${i + 1}.jpg` }))),
+    )
+    const { container } = render(
+      <PerdeFrame
+        frame={{ ...frame, films: [{ ...films[0]!, image: '/still-1.jpg' }] }}
+        locale="tr"
+      />,
+    )
+    expect(container.querySelector('[data-perde-preload]')).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    await screen.findByText(counterText('2 / 16'))
+    const preload = container.querySelector('[data-perde-preload]')!
+    expect(preload).toHaveAttribute('hidden')
+    const sources = [...preload.querySelectorAll('img')].map((img) => img.getAttribute('src'))
+    expect(sources).toEqual([
+      expect.stringContaining('still-1.jpg'),
+      expect.stringContaining('still-3.jpg'),
+    ])
+    expect(preload.querySelector('img[loading="lazy"]')).toBeNull()
+  })
+  it('finishes a running wipe before the next one starts', async () => {
+    await renderLoadedFrame()
+    const running = [
+      { effect: { pseudoElement: '::view-transition-new(_t_1_)' }, finish: vi.fn() },
+      { effect: { pseudoElement: null }, finish: vi.fn() },
+    ]
+    Object.defineProperty(document, 'getAnimations', {
+      value: () => running,
+      configurable: true,
+    })
+    try {
+      fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+      expect(running[0]!.finish).toHaveBeenCalledTimes(1)
+      expect(running[1]!.finish).not.toHaveBeenCalled()
+    } finally {
+      delete (document as { getAnimations?: unknown }).getAnimations
+    }
+  })
+  it('wipes once with the net direction when a press waited for the films', async () => {
+    let resolve!: (value: ReturnType<typeof response>) => void
+    vi.mocked(fetch).mockReturnValue(
+      new Promise((done) => {
+        resolve = done
+      }) as Promise<Response>,
+    )
+    renderFrame()
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    expect(transitionTypes).not.toHaveBeenCalled()
+    await act(async () => {
+      resolve(response())
+    })
+    expect(screen.getByText(counterText('2 / 16'))).toBeInTheDocument()
+    expect(transitionTypes.mock.calls).toEqual([['perde-next']])
+  })
+  it('does not type the change when the waiting presses cancel out', async () => {
+    let resolve!: (value: ReturnType<typeof response>) => void
+    vi.mocked(fetch).mockReturnValue(
+      new Promise((done) => {
+        resolve = done
+      }) as Promise<Response>,
+    )
+    renderFrame()
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki film' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Önceki film' }))
+    await act(async () => {
+      resolve(response())
+    })
+    expect(screen.getByText(counterText('1 / 16'))).toBeInTheDocument()
+    expect(transitionTypes).not.toHaveBeenCalled()
   })
 })

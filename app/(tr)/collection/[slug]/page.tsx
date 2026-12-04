@@ -5,6 +5,8 @@ import { buildCollectionMetadata } from '@/features/collection/metadata'
 import { collectionBySlug } from '@/features/collection/queries'
 import { store } from '@/lib/data'
 import { getSiteEnv } from '@/lib/env'
+import { PageTransition } from '@/components/PageTransition'
+import { collectionHref } from '@/lib/i18n/routes'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -22,5 +24,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  return <CollectionPage slug={(await params).slug} locale="tr" />
+  const { slug } = await params
+  return (
+    <PageTransition id={collectionHref('tr', slug)}>
+      <CollectionPage slug={slug} locale="tr" />
+    </PageTransition>
+  )
 }

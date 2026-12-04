@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { RandomFilmButton } from '@/features/archive/components/RandomFilmButton'
+import { NostalgiaButton } from '@/features/nostalgia/components/NostalgiaButton'
 import { SearchBox } from '@/features/search/components/SearchBox'
 import { SearchPanel } from '@/features/search/components/SearchPanel'
 import { useSlashFocus } from '@/features/search/components/use-slash-focus'
@@ -62,7 +63,7 @@ export function Navbar({ locale }: { locale: Locale }) {
   return (
     // data-hidden: arşivin yapışkan süzgeç çubuğu navbar gizlenince en üste çıkar.
     <header
-      style={{ height: NAV_HEIGHT }}
+      style={{ height: NAV_HEIGHT, viewTransitionName: 'site-header' }}
       data-hidden={hidden ? '' : undefined}
       className={`fixed inset-x-0 top-0 z-50 border-b text-[13px] transition-transform duration-200 motion-reduce:transition-none ${
         solid ? 'border-line bg-hall' : 'border-transparent'
@@ -87,6 +88,7 @@ export function Navbar({ locale }: { locale: Locale }) {
           <div className="hidden items-center md:flex">
             <NavLinks locale={locale} pathname={pathname} variant="bar" />
             <RandomFilmButton locale={locale} variant="bar" />
+            <NostalgiaButton locale={locale} variant="bar" />
             <Suspense fallback={<LanguageToggleFallback locale={locale} />}>
               <LanguageToggle locale={locale} />
             </Suspense>

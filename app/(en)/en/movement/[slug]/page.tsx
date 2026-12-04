@@ -5,6 +5,8 @@ import { buildMovementMetadata } from '@/features/movement/metadata'
 import { movementBySlug } from '@/features/movement/queries'
 import { store } from '@/lib/data'
 import { getSiteEnv } from '@/lib/env'
+import { PageTransition } from '@/components/PageTransition'
+import { movementHref } from '@/lib/i18n/routes'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -22,5 +24,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  return <MovementPage slug={(await params).slug} locale="en" />
+  const { slug } = await params
+  return (
+    <PageTransition id={movementHref('en', slug)}>
+      <MovementPage slug={slug} locale="en" />
+    </PageTransition>
+  )
 }

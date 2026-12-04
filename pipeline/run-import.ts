@@ -22,7 +22,6 @@ import {
   type MovementGathering,
   toMovement,
 } from './movements/gather'
-import { buildPeople, pageWorthyIds } from './people'
 import type {
   CollectionContent,
   CollectionList,
@@ -37,10 +36,10 @@ import type {
   ReviewEntry,
   YesilcamRow,
 } from './schemas'
+import { buildPersonData, keywordStats, requireMovie, toFilms } from './site-data'
 import type { TmdbMovie, TmdbSearchHit } from './sources/tmdb'
 import type { PersonFacts } from './sources/wikidata'
 import type { CultListEntry } from './sources/wikipedia'
-import { collectPeople, toFilm } from './transform/film'
 
 export type ImportDeps = {
   loadCultList(): Promise<CultListEntry[]>
@@ -84,22 +83,6 @@ const CULT_LIST_SOURCE = 'cult-list'
 const YESILCAM_SOURCE = 'yesilcam'
 const movementSource = (slug: string) => `movement:${slug}`
 const collectionSource = (slug: string) => `collection:${slug}`
-
-function requireMovie(movie: TmdbMovie | null, id: number): TmdbMovie {
-  if (!movie) throw new Error(`TMDB movie ${id} no longer exists but is in the lock`)
-  return movie
-}
-
-function keywordStats(movies: TmdbMovie[]): KeywordStat[] {
-  const stats = new Map<number, KeywordStat>()
-  for (const movie of movies) {
-    for (const { id, name } of movie.keywords.keywords) {
-      const stat = stats.get(id) ?? { id, name, films: 0 }
-      stats.set(id, { ...stat, films: stat.films + 1 })
-    }
-  }
-  return [...stats.values()].sort((a, b) => b.films - a.films || a.id - b.id)
-}
 
 const toRef = ({ tmdbId, slug }: LockEntry) => ({ tmdbId, slug })
 
@@ -291,33 +274,13 @@ export async function runImport(deps: ImportDeps): Promise<ImportOutput> {
   const publishable = movies.filter((movie) => !movie.adult)
   const adultIds = new Set(movies.filter((movie) => movie.adult).map((movie) => movie.id))
   const awards = await deps.awardCounts(publishable.map((movie) => movie.id))
-  const slugById = new Map(lock.films.map((entry) => [entry.tmdbId, entry]))
-
-  const films = publishable
-    .map((movie) => {
-      const entry = slugById.get(movie.id) as LockEntry
-      return toFilm(movie, {
-        slug: entry.slug,
-        sources: entry.sources,
-        awards: awards.get(movie.id) ?? {},
-      })
-    })
-    .sort((a, b) => a.slug.localeCompare(b.slug))
-
-  const refs = new Map<number, { name: string; profilePath: string | null }>()
-  for (const movie of publishable) {
-    for (const [id, ref] of collectPeople(movie)) if (!refs.has(id)) refs.set(id, ref)
-  }
-  const people = buildPeople(films, refs, deps.prevPeople)
-  // Sayfa hak eden her kişi dosyada yer alır; Wikidata'da olgusu yoksa boş kayıtla.
-  const pageIds = [...pageWorthyIds(films)].sort((a, b) => a - b)
-  const facts = await deps.personFacts(pageIds)
-  const personPages = pageIds.map((tmdbId): PersonPage => {
-    const found = facts.get(tmdbId)
-    return found
-      ? { tmdbId, ...found }
-      : { tmdbId, born: null, died: null, birthPlace: null, deathPlace: null, countries: [] }
-  })
+  const films = toFilms(publishable, lock, awards)
+  const { people, personPages } = await buildPersonData(
+    films,
+    publishable,
+    deps.prevPeople,
+    deps.personFacts,
+  )
   const reportParts = await buildReport(results, load)
   const movementAdults = movementGroups.flatMap(({ gathering }) => gathering.adultExcluded)
   for (const entry of movementAdults) {

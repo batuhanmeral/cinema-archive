@@ -49,6 +49,7 @@ export type Messages = {
     closeSearch: string
     archive: string
     random: string
+    nostalgia: string
   }
   film: {
     sections: { trailer: string; cast: string; similar: string }
@@ -160,6 +161,7 @@ export const messages: Record<Locale, Messages> = {
       closeSearch: 'Aramayı kapat',
       archive: 'Arşiv',
       random: 'Rastgele film',
+      nostalgia: 'Nostalji',
     },
     film: {
       sections: {
@@ -326,6 +328,7 @@ export const messages: Record<Locale, Messages> = {
       closeSearch: 'Close search',
       archive: 'Archive',
       random: 'Random film',
+      nostalgia: 'Nostalgia',
     },
     film: {
       sections: {

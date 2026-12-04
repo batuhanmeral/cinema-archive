@@ -22,7 +22,9 @@ Next.js 16.4.3 (App Router, static export), React 19.3.0, TypeScript 5.9.3, Tail
 - Tests: `pnpm test` · one test: `pnpm vitest run <file> -t "<name>"`
 - E2E: `pnpm e2e` (serves `out/` via `pnpm serve:out`, so run `pnpm build` first)
 - Lint and types: `pnpm lint` · `pnpm typecheck`
-- Data import (list update; re-reads sources and rewrites `data/movements.json`/`data/collections.json`): `pnpm data:import` (reuses cached responses in `.cache/http` forever) · bypass the cache: `pnpm data:import --fresh`. The M6 monthly refresh must not use it as is (see ADR-005).
+- Data import (list update; re-reads sources and rewrites `data/movements.json`/`data/collections.json`): `pnpm data:import` (reuses cached responses in `.cache/http` forever) · bypass the cache: `pnpm data:import --fresh`. Not for the monthly refresh.
+- Monthly refresh (keeps membership, slugs and `data/lock.json`; never uses `.cache/http`; writes `data/reports/refresh-report.json`): `pnpm data:refresh`. Runs monthly in `.github/workflows/refresh.yml` and lands as a GitHub App PR with auto-merge.
+- Smoke check of a deployment: `SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop`.
 - Env: copy `.env.example` to `.env.local`; validated in `src/lib/env.ts` (site) and `pipeline/env.ts` (import).
 
 ## Structure
@@ -31,7 +33,7 @@ Routes in `app/` stay thin; features in `src/features/<feature>/` (`components/`
 
 ## Security
 
-`.github/workflows/security.yml` runs on PRs, pushes to `main`, weekly (Mon 05:00 UTC) and manually: `secrets` (gitleaks, full history, redacted), `sast` (Semgrep: `.semgrep/` custom rule + p/typescript, p/react, p/nextjs, p/github-actions, ERROR/WARNING block; then zizmor on the workflows, medium and up block), `dependencies` (Trivy on `pnpm-lock.yaml`, dev deps included, fixable CRITICAL/HIGH block), `dependency-review` (PRs only, high and up block), `sbom` (CycloneDX, not on PRs), `zap` (ZAP baseline on the static export served with the `serve.json` headers; FAIL rules in `security/zap-rules.tsv` block). `ci.yml` runs `check` and `e2e`. Actions are SHA-pinned; scanner images are pinned by tag and digest in the `env:` block of `security.yml` (Dependabot cannot update them; change tag and digest together). `.github/dependabot.yml` opens weekly grouped npm and Actions PRs with a 7-day cooldown. Vulnerability reports: `SECURITY.md`.
+`.github/workflows/security.yml` runs on PRs, pushes to `main`, weekly (Mon 05:00 UTC) and manually: `secrets` (gitleaks, full history, redacted), `sast` (Semgrep: `.semgrep/` custom rule + p/typescript, p/react, p/nextjs, p/github-actions, ERROR/WARNING block; then zizmor on the workflows, medium and up block), `dependencies` (Trivy on `pnpm-lock.yaml`, dev deps included, fixable CRITICAL/HIGH block), `dependency-review` (PRs only, high and up block), `sbom` (CycloneDX, not on PRs), `zap` (ZAP baseline on the static export served with the `serve.json` headers; FAIL rules in `security/zap-rules.tsv` block), and on the schedule and manual runs only `zap-production` (the same scan against https://sinemaarsivi.com). `ci.yml` runs `check` (fails above 80,000 exported files) and `e2e`. Actions are SHA-pinned; scanner images are pinned by tag and digest in the `env:` block of `security.yml` (Dependabot cannot update them; change tag and digest together). `.github/dependabot.yml` opens weekly grouped npm and Actions PRs with a 7-day cooldown. Vulnerability reports: `SECURITY.md`.
 
 Local gates (same images and flags as CI; copy the image values from `security.yml`, `ZAP_IMAGE` from the `zap` job's `docker_name`):
 
