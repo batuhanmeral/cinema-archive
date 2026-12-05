@@ -49,5 +49,5 @@ test('a poster lifts and gets an accent frame on hover', async ({ page }) => {
   await expect(frame).toHaveCSS('outline-color', 'rgba(0, 0, 0, 0)')
   await card.hover()
   await expect(frame).toHaveCSS('translate', '0px -8px')
-  await expect(frame).toHaveCSS('outline-color', 'rgb(226, 166, 59)')
+  await expect(frame).toHaveCSS('outline-color', 'rgb(247, 206, 145)')
 })

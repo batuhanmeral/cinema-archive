@@ -1,15 +1,16 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-hall: #1b1a18;
-  --color-text: #ece8e1;
-  --color-muted: #a8a299;
-  --color-line: #34322e;
-  --color-accent: #e2a63b;
-  --color-surface: rgba(236, 232, 225, 0.06);
-  --color-arrow: rgba(236, 232, 225, 0.45);
+  /* Sergi paleti (sahip, 2026-12-05, seçenek A): afiş galerisinin tonları. */
+  --color-hall: #171416;
+  --color-text: #fff5df;
+  --color-muted: #b9ab9b;
+  --color-line: #3a3135;
+  --color-accent: #f7ce91;
+  --color-surface: rgba(255, 245, 223, 0.06);
+  --color-arrow: rgba(255, 245, 223, 0.45);
   /* Arama önerileri: yarı saydam, bulanıklık yok. */
-  --color-dropdown: rgba(20, 19, 17, 0.88);
+  --color-dropdown: rgba(23, 20, 22, 0.88);
 
   --font-display: var(--font-big-shoulders), sans-serif;
   /* Big Shoulders'ın Display kesimi (en büyük optik boyut). */
@@ -27,8 +28,8 @@
   --motion-fade-in: 250ms;
   --motion-wipe: 700ms;
   --motion-iris: 450ms;
-  /* Beyaz afiş alanı 128'e iner, %72 hall örtüsüyle zemin ≈ #373735 olur:
-     muted 4.74:1, accent 5.57:1 (WCAG AA ≥ 4.5). */
+  /* Beyaz afiş alanı 128'e iner, %72 hall örtüsüyle zemin ≈ #343234 olur:
+     muted 5.66:1, accent 8.58:1 (WCAG AA ≥ 4.5). */
   --hero-poster-brightness: 0.5;
 }
 
