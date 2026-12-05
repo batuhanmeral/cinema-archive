@@ -13,6 +13,8 @@ test('blocks below the hero rise into view as the page scrolls', async ({ page }
   const block = page.locator(firstBlockBelowHero)
   await expect(block).toHaveAttribute('data-reveal', 'hidden')
   await expect(block).toHaveCSS('opacity', '0')
+  // Sahip, 2026-12-05: belirme 800 ms'den 500 ms'ye hızlandı.
+  await expect(block).toHaveCSS('transition-duration', '0.5s, 0.5s')
   await block.scrollIntoViewIfNeeded()
   await page.mouse.wheel(0, 200)
   await expect(block).toHaveCSS('opacity', '1')
