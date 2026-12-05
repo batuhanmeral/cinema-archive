@@ -6,8 +6,12 @@ for (const locale of ['tr', 'en'] as const) {
     const enter = page.getByRole('button', {
       name: locale === 'tr' ? 'Sergiye gir' : 'Enter exhibition',
     })
-    await enter.click()
     const gallery = page.getByRole('dialog')
+    // domcontentloaded hidrasyondan önce gelir; ilk tıklama boşa gidebilir, galeri açılana dek yinelenir.
+    await expect(async () => {
+      await enter.click()
+      await expect(gallery).toBeVisible({ timeout: 1000 })
+    }).toPass()
     const heading = gallery.getByRole('heading', { level: 2 })
     const initial = await heading.innerText()
     const next = gallery.getByRole('button', {
