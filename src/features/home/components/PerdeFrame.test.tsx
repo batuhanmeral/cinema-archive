@@ -74,6 +74,13 @@ async function renderLoadedFrame() {
 }
 
 describe('PerdeFrame', () => {
+  it('offers the exhibition from the weekly frame', () => {
+    renderFrame()
+    expect(screen.getByRole('button', { name: 'Sergiye gir' })).toHaveAttribute(
+      'aria-haspopup',
+      'dialog',
+    )
+  })
   it('renders linked movement and initial film without empty overview or image', () => {
     const { container, root } = renderFrame()
     expect(root).toHaveAttribute('data-perde-slot', 'w5')

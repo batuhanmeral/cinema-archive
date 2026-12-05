@@ -57,6 +57,7 @@ export function buildPerdeFilms(
       title: film.title[locale],
       caption: directorYearCaption(film, ctx.people),
       overview: presentOverview(film, locale),
+      posterPath: film.poster[locale],
       image: film.backdrops[0] ?? film.poster[locale],
     }))
 }

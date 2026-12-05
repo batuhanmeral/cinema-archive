@@ -44,6 +44,7 @@ describe('home view model', () => {
       '/stalker-tr.jpg',
       '/stalker-backdrop.jpg',
     ])
+    expect(result[0]).toHaveProperty('posterPath', '/stalker-tr.jpg')
     expect(result[2]!.overview).toBeNull()
     expect(result[0]!.caption).toBe('Andrei Tarkovsky, 1961')
   })

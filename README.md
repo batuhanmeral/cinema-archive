@@ -10,6 +10,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 - Film pages with credits, trailers, tags and similar films.
 - Movement histories, collection descriptions and a weekly rotating home page.
+- Enter the weekly poster exhibition, browse the featured movement with arrow keys or a swipe, and inspect each poster for film notes.
 - Person pages for directors and recurring cast members, with film credits and related people. Directors with at least three archive films have biographies in both languages.
 - A directors index ordered by number of archive films.
 - An archive of every film, filtered by genre, theme, country, decade and language, sorted by year, title or popularity; the filters live in the URL, so any view can be shared.

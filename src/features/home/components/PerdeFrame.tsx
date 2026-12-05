@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowLeft, ArrowRight } from 'lucide-react'
+import { ArrowLeft, ArrowRight, GalleryHorizontalEnd } from 'lucide-react'
 import Link from 'next/link'
 import {
   ViewTransition,
@@ -18,6 +18,8 @@ import { slotAttr } from '@/lib/rotation'
 import { perdeStep, swipeDirection } from '../perde-state'
 import { perdeFilmsFileSchema, type PerdeFilm } from '../schemas'
 import type { PerdeFrameData } from '../view-model'
+
+import { PosterGallery, galleryCopy } from './PosterGallery'
 
 const IDLE_DELAY_MS = 2000
 
@@ -50,6 +52,9 @@ const ARROW_CLASS =
 
 export function PerdeFrame({ frame, locale }: { frame: PerdeFrameData; locale: Locale }) {
   const root = useRef<HTMLDivElement>(null)
+  const [galleryOpen, setGalleryOpen] = useState(false)
+  const [galleryLoading, setGalleryLoading] = useState(false)
+  const enter = useRef<HTMLButtonElement>(null)
   const [films, setFilms] = useState(frame.films)
   const [index, setIndex] = useState(0)
   const loaded = useRef<PerdeFilm[] | null>(null)
@@ -108,6 +113,12 @@ export function PerdeFrame({ frame, locale }: { frame: PerdeFrameData; locale: L
       else window.clearTimeout(timer)
     }
   }, [load])
+
+  async function loadGallery() {
+    setGalleryLoading(true)
+    await load()
+    if (mounted.current) setGalleryLoading(false)
+  }
 
   function navigate(direction: -1 | 1) {
     const films = loaded.current
@@ -186,6 +197,18 @@ export function PerdeFrame({ frame, locale }: { frame: PerdeFrameData; locale: L
             <ArrowRight size={22} strokeWidth={1.5} aria-hidden />
           </button>
           <div className="relative min-w-0">
+            <button
+              ref={enter}
+              type="button"
+              aria-haspopup="dialog"
+              className="mb-4 inline-flex min-h-11 items-center gap-2 rounded-full border border-accent/60 bg-hall/75 px-4 text-sm font-semibold text-accent hover:bg-surface"
+              onClick={() => {
+                setGalleryOpen(true)
+                void loadGallery()
+              }}
+            >
+              <GalleryHorizontalEnd size={17} aria-hidden /> {galleryCopy[locale].enter}
+            </button>
             <h1 className="font-display text-[64px] leading-[.92] font-extrabold wrap-break-word md:text-[clamp(4rem,9.2vw,8.25rem)]">
               <Link href={frame.href} className="transition-colors hover:text-accent">
                 {frame.name}
@@ -223,6 +246,21 @@ export function PerdeFrame({ frame, locale }: { frame: PerdeFrameData; locale: L
           </div>
         </div>
       </ViewTransition>
+      {galleryOpen && (
+        <PosterGallery
+          locale={locale}
+          name={frame.name}
+          films={films}
+          initialIndex={index}
+          total={frame.total}
+          loading={galleryLoading}
+          retry={loadGallery}
+          onExit={() => {
+            setGalleryOpen(false)
+            enter.current?.focus()
+          }}
+        />
+      )}
       {/* React next/image görsellerini beklemez (onLoad verir); komşu posterler karenin
           dışında önceden yüklenir ki silme önbellekteki posteri açsın. */}
       {films !== frame.films && (

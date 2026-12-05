@@ -9,6 +9,7 @@ export const perdeFilmSchema = z.object({
   title: z.string().min(1),
   caption: z.string(),
   overview: z.string().nullable(),
+  posterPath: tmdbPathSchema.nullish(),
   image: tmdbPathSchema.nullable(),
 })
 export const posterItemSchema = z.object({
