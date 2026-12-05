@@ -23,6 +23,8 @@ it('lifts the poster and frames it in the accent colour on hover or focus', () =
   for (const poster of ['/a.jpg', null]) {
     rerender(<PosterCard {...props} posterPath={poster} />)
     expect(frames()).toHaveClass(
+      // Sahip, 2026-12-05: çerçeve 1 px'ten 2 px'e kalınlaştı.
+      'outline-2',
       'group-hover:outline-accent',
       'group-focus-within:outline-accent',
       'motion-safe:group-hover:-translate-y-2',

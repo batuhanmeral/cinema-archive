@@ -1,12 +1,13 @@
 @import 'tailwindcss';
 
 @theme {
-  /* Sergi paleti (sahip, 2026-12-05, seçenek A): afiş galerisinin tonları. */
+  /* Sergi paleti (sahip, 2026-12-05, seçenek A): afiş galerisinin tonları.
+     Vurgu krem metinden ayrılsın diye şeftali #f7ce91 yerine parlak altın (sahip, seçenek B). */
   --color-hall: #171416;
   --color-text: #fff5df;
   --color-muted: #b9ab9b;
   --color-line: #3a3135;
-  --color-accent: #f7ce91;
+  --color-accent: #f2b540;
   --color-surface: rgba(255, 245, 223, 0.06);
   --color-arrow: rgba(255, 245, 223, 0.45);
   /* Arama önerileri: yarı saydam, bulanıklık yok. */
@@ -29,7 +30,7 @@
   --motion-wipe: 700ms;
   --motion-iris: 450ms;
   /* Beyaz afiş alanı 128'e iner, %72 hall örtüsüyle zemin ≈ #343234 olur:
-     muted 5.66:1, accent 8.58:1 (WCAG AA ≥ 4.5). */
+     muted 5.66:1, accent 6.93:1 (WCAG AA ≥ 4.5). */
   --hero-poster-brightness: 0.5;
 }
 

@@ -6,7 +6,7 @@ import Link from 'next/link'
 const POSTER_SIZES = '(max-width: 767px) 120px, 156px'
 // Üzerine gelince ya da klavyeyle odaklanınca afiş kalkar, sarı çerçeve çıkar (sahip, 2026-12-04).
 const FRAME =
-  'outline outline-offset-3 outline-transparent transition-[translate,outline-color] duration-300 ease-[cubic-bezier(0.2,0.7,0.2,1)] group-hover:outline-accent group-focus-within:outline-accent motion-safe:group-hover:-translate-y-2 motion-safe:group-focus-within:-translate-y-2'
+  'outline-2 outline-offset-3 outline-transparent transition-[translate,outline-color] duration-300 ease-[cubic-bezier(0.2,0.7,0.2,1)] group-hover:outline-accent group-focus-within:outline-accent motion-safe:group-hover:-translate-y-2 motion-safe:group-focus-within:-translate-y-2'
 
 export function PosterCard({
   href,
