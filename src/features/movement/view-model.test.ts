@@ -2,8 +2,11 @@ import { describe, expect, it } from 'vitest'
 import { makeFilm, makeMovement, makePerson } from '@/data/fixtures'
 import type { Film, Person } from '@/data/schemas'
 import type { MovementText } from '@/lib/texts/parse'
+import { store } from '@/lib/data'
 import {
+  HERO_FILMS,
   buildMovementView,
+  movementImages,
   movementMeta,
   type MovementIndexKey,
   type MovementView,
@@ -219,6 +222,12 @@ describe('buildMovementView', () => {
     expect(oneView.stripImage).toBe('/blows.jpg')
   })
 
+  it('puts a chosen hero film first and keeps the strip on the next film by votes', () => {
+    const ranked = [FILMS[0]!, FILMS[1]!, FILMS[2]!]
+    expect(movementImages(ranked, 101)).toEqual({ hero: '/breathless-a.jpg', strip: '/blows.jpg' })
+    expect(movementImages(ranked, 999)).toEqual({ hero: '/blows.jpg', strip: '/breathless-a.jpg' })
+  })
+
   it('has no images when no member film has a backdrop', () => {
     const bare = makeMovement({ filmIds: [102] })
     const bareView = buildMovementView(bare, 'tr', makeContext())
@@ -335,5 +344,27 @@ describe('buildMovementView with a history text', () => {
     const plain = buildMovementView(FNW, 'en', makeContext())
     expect(plain.story).toBeNull()
     expect(plain.index.map((r) => r.key)).not.toContain('signature')
+  })
+})
+
+// Sahip, 2026-12-06: bu dört akımın kahraman görseli seçilen filmden gelir.
+describe('chosen movement hero films', () => {
+  it.each([
+    ['japanese-new-wave', 'onibaba-1964'],
+    ['new-hollywood', 'taxi-driver-1976'],
+    ['iranian-new-wave', 'taste-of-cherry-1997'],
+    ['new-turkish-cinema', 'distant-2002'],
+  ])('%s opens on %s', (slug, filmSlug) => {
+    const movement = store.movements().find((m) => m.slug === slug)!
+    const film = store.films().find((f) => f.slug === filmSlug)!
+    expect(HERO_FILMS[slug]).toBe(film.tmdbId)
+    expect(movement.filmIds).toContain(film.tmdbId)
+    const view = buildMovementView(movement, 'tr', {
+      films: store.filmById,
+      people: store.people(),
+      movements: store.movements(),
+    })
+    expect(view.heroImage).toBe(film.backdrops[0])
+    expect(view.stripImage).not.toBe(view.heroImage)
   })
 })

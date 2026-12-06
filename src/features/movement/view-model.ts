@@ -99,17 +99,28 @@ function memberFilms(movement: Movement, ctx: MovementViewContext): Film[] {
     .sort((a, b) => a.year - b.year)
 }
 
-// Görsel: en çok oy alan, sahnesi olan filmler; kahraman ilkinden, şerit ikincisinden.
-function backdropsByVotes(films: Film[]): string[] {
-  return films
-    .filter((film) => film.backdrops.length > 0)
-    .sort((a, b) => b.voteCount - a.voteCount || a.tmdbId - b.tmdbId)
-    .flatMap((film) => film.backdrops.slice(0, 1))
+// Sahip, 2026-12-06: bu akımların kahraman görseli en çok oy alan filmden değil, seçilen filmden.
+export const HERO_FILMS: Readonly<Record<string, number>> = {
+  'japanese-new-wave': 3763, // Onibaba
+  'new-hollywood': 103, // Taxi Driver
+  'iranian-new-wave': 30020, // Taste of Cherry
+  'new-turkish-cinema': 31026, // Distant
 }
 
-function images(films: Film[]): { hero: string | null; strip: string | null } {
-  const [first, second] = backdropsByVotes(films)
-  return { hero: first ?? null, strip: second ?? first ?? null }
+// Görsel: en çok oy alan, sahnesi olan filmler; kahraman ilkinden, şerit ikincisinden.
+// Seçilen kahraman filmi sıradan çıkıp başa geçer; şerit yine kalanların ikincisidir.
+export function movementImages(
+  films: Film[],
+  heroTmdbId?: number,
+): { hero: string | null; strip: string | null } {
+  const ranked = films
+    .filter((film) => film.backdrops.length > 0)
+    .sort((a, b) => b.voteCount - a.voteCount || a.tmdbId - b.tmdbId)
+  const chosen = ranked.find((film) => film.tmdbId === heroTmdbId)
+  const rest = ranked.filter((film) => film !== chosen)
+  const [first, second] = chosen ? [chosen, rest[1] ?? rest[0]] : rest
+  const hero = first?.backdrops[0] ?? null
+  return { hero, strip: second?.backdrops[0] ?? hero }
 }
 
 type Ranked = { person: Person; films: number }
@@ -221,7 +232,7 @@ function hallLink(movement: Movement, locale: Locale, ctx: MovementViewContext):
     rotationSlot: rotationSlot(movement.slug),
     href: movementHref(locale, movement.slug),
     meta: movementMeta(movement, locale),
-    imagePath: images(memberFilms(movement, ctx)).strip,
+    imagePath: movementImages(memberFilms(movement, ctx), HERO_FILMS[movement.slug]).strip,
   }
 }
 
@@ -246,7 +257,7 @@ export function buildMovementView(
     ctx.people,
     locale,
   )
-  const { hero, strip } = images(films)
+  const { hero, strip } = movementImages(films, HERO_FILMS[movement.slug])
   const { previous, next } = neighbours(movement, ctx.movements)
 
   return {
