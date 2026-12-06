@@ -32,6 +32,13 @@ export function rotationSlot(slug: string): number {
   return ROTATION.indexOf(slug)
 }
 
+// Sahip, 2026-12-06: perde bu akımda sabit kalır; null yapınca haftalık dönüş geri gelir.
+export const PINNED_MOVEMENT: string | null = 'hong-kong-new-wave'
+
+export function pinnedSlot(pinned = PINNED_MOVEMENT): number | null {
+  return pinned === null ? null : rotationSlot(pinned)
+}
+
 export function slotAttr(slot: number): string {
   return `w${slot}`
 }

@@ -12,4 +12,9 @@ describe('weekCss', () => {
     expect(css).not.toMatch(/["'<>]/)
     expect(weekCss.toString()).not.toMatch(/\bROTATION|slotAttr\b/)
   })
+  it('drops the next-week note when the screen is pinned', () => {
+    const css = weekCss(12, 18, false)
+    expect(css).toContain('[data-strip-slot=w12] [data-note=current]')
+    expect(css).not.toContain('[data-note=next]')
+  })
 })

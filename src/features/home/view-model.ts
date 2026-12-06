@@ -43,23 +43,30 @@ function byVotes(a: Film, b: Film): number {
   return b.voteCount - a.voteCount || a.year - b.year || a.slug.localeCompare(b.slug)
 }
 
+// Sahip, 2026-12-06: bu akımların perdesi oy sırası yerine seçilen filmle açılır.
+export const PERDE_LEAD_FILMS: Readonly<Record<string, number>> = {
+  'hong-kong-new-wave': 11104, // Chungking Express
+}
+
 export function buildPerdeFilms(
   movement: Movement,
   locale: Locale,
   ctx: MovementViewContext,
+  leadTmdbId: number | undefined = PERDE_LEAD_FILMS[movement.slug],
 ): PerdeFilm[] {
-  return movement.filmIds
+  const ranked = movement.filmIds
     .map((id) => ctx.films(id))
     .filter((film) => film !== undefined)
     .sort(byVotes)
-    .map((film) => ({
-      href: filmHref(locale, film.slug),
-      title: film.title[locale],
-      caption: directorYearCaption(film, ctx.people),
-      overview: presentOverview(film, locale),
-      posterPath: film.poster[locale],
-      image: film.backdrops[0] ?? film.poster[locale],
-    }))
+  const lead = ranked.find((film) => film.tmdbId === leadTmdbId)
+  return (lead ? [lead, ...ranked.filter((film) => film !== lead)] : ranked).map((film) => ({
+    href: filmHref(locale, film.slug),
+    title: film.title[locale],
+    caption: directorYearCaption(film, ctx.people),
+    overview: presentOverview(film, locale),
+    posterPath: film.poster[locale],
+    image: film.backdrops[0] ?? film.poster[locale],
+  }))
 }
 
 export function buildPosterPool(

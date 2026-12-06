@@ -1,11 +1,13 @@
 import { expect, type Locator, type Page, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 import { movementsFileSchema } from '../src/data/schemas'
-import { ROTATION, weekIndex } from '../src/lib/rotation'
+import { ROTATION, pinnedSlot, weekIndex } from '../src/lib/rotation'
 
 const MONDAY = Date.parse('2026-11-09T00:00:00+03:00')
 const movements = movementsFileSchema.parse(JSON.parse(readFileSync('data/movements.json', 'utf8')))
-const slot = weekIndex(MONDAY)
+// Sahip perdeyi sabitlediyse tarih ne olursa olsun o akım görünür.
+const pinned = pinnedSlot()
+const slot = pinned ?? weekIndex(MONDAY)
 const current = movements.find((movement) => movement.slug === ROTATION[slot])!
 const frame = (page: Page) => page.locator('[data-perde-slot]:visible')
 const counter = (root: Locator) => root.getByText(/^\d+ \/ \d+$/)
@@ -56,7 +58,7 @@ for (const now of [MONDAY, MONDAY - 60_000]) {
       requestAnimationFrame(sample)
     })
     await page.goto('/')
-    const expectedSlot = weekIndex(now)
+    const expectedSlot = pinned ?? weekIndex(now)
     await expectWeek(page, expectedSlot)
     const samples = await page.evaluate(
       () => (window as unknown as { __perdeSlotsSeen: string[][] }).__perdeSlotsSeen,
@@ -76,7 +78,13 @@ test('home notes and responsive section counts follow the weekly rotation', asyn
   const mobile = isMobile || testInfo.project.name === 'mobile'
   await expect(page.locator('[data-home-strip]:visible')).toHaveCount(mobile ? 2 : 4)
   await expect(page.locator(`[data-strip-slot=w${slot}] [data-note=current]`)).toBeVisible()
-  await expect(page.locator(`[data-strip-slot=w${(slot + 1) % 18}] [data-note=next]`)).toBeVisible()
+  if (pinned === null) {
+    await expect(
+      page.locator(`[data-strip-slot=w${(slot + 1) % 18}] [data-note=next]`),
+    ).toBeVisible()
+  } else {
+    await expect(page.locator('[data-note=next]:visible')).toHaveCount(0)
+  }
   await expect(page.locator('main > section').nth(2).locator('li:visible')).toHaveCount(
     mobile ? 2 : 6,
   )

@@ -48,6 +48,38 @@ describe('home view model', () => {
     expect(result[2]!.overview).toBeNull()
     expect(result[0]!.caption).toBe('Andrei Tarkovsky, 1961')
   })
+  it('puts a lead film first and keeps the rest in vote order', () => {
+    const films = [
+      makeFilm({ tmdbId: 1, slug: 'top', voteCount: 90 }),
+      makeFilm({ tmdbId: 2, slug: 'second', voteCount: 50 }),
+      makeFilm({ tmdbId: 3, slug: 'third', voteCount: 10 }),
+    ]
+    const ctx = {
+      films: (id: number) => films.find((film) => film.tmdbId === id),
+      people,
+      movements: [],
+    }
+    const movement = makeMovement({ filmIds: [1, 2, 3] })
+    expect(buildPerdeFilms(movement, 'tr', ctx, 2).map((film) => film.href)).toEqual([
+      '/film/second',
+      '/film/top',
+      '/film/third',
+    ])
+    expect(buildPerdeFilms(movement, 'tr', ctx, 99).map((film) => film.href)).toEqual([
+      '/film/top',
+      '/film/second',
+      '/film/third',
+    ])
+  })
+
+  // Sahip, 2026-12-06: Hong Kong Yeni Dalgası perdesi Chungking Express ile açılır.
+  it('opens the Hong Kong New Wave frame on Chungking Express', () => {
+    for (const locale of ['tr', 'en'] as const) {
+      const frame = buildHomeView(locale).frames.find((f) => f.href.endsWith('hong-kong-new-wave'))!
+      expect(frame.films[0]!.href).toMatch(/\/film\/chungking-express-1994$/)
+    }
+  })
+
   it('omits the director count in Perde movement metadata', () => {
     const movement = makeMovement({ years: { start: 1958, end: 1967 } })
     expect(movementMeta(movement, 'tr', { films: 16 })).toBe('1958–1967 · Fransa · 16 film')

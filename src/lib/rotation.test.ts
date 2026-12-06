@@ -1,6 +1,15 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { ROTATION, ROTATION_EPOCH_MS, WEEK_MS, rotationSlot, slotAttr, weekIndex } from './rotation'
+import {
+  PINNED_MOVEMENT,
+  ROTATION,
+  ROTATION_EPOCH_MS,
+  WEEK_MS,
+  pinnedSlot,
+  rotationSlot,
+  slotAttr,
+  weekIndex,
+} from './rotation'
 
 describe('weekly rotation', () => {
   it('includes each of the 18 movements regardless of data order', () => {
@@ -27,5 +36,11 @@ describe('weekly rotation', () => {
   it('wraps both sides of the epoch', () => {
     expect(weekIndex(ROTATION_EPOCH_MS + 18 * WEEK_MS)).toBe(0)
     expect(weekIndex(ROTATION_EPOCH_MS - 1)).toBe(17)
+  })
+  // Sahip, 2026-12-06: perde, sahip kaldırana kadar Hong Kong Yeni Dalgası'nda kalır.
+  it('pins the screen to Hong Kong New Wave until the pin is cleared', () => {
+    expect(PINNED_MOVEMENT).toBe('hong-kong-new-wave')
+    expect(pinnedSlot()).toBe(rotationSlot('hong-kong-new-wave'))
+    expect(pinnedSlot(null)).toBeNull()
   })
 })

@@ -1,7 +1,16 @@
-import { ROTATION, ROTATION_EPOCH_MS, WEEK_MS } from '@/lib/rotation'
+import { ROTATION, ROTATION_EPOCH_MS, WEEK_MS, pinnedSlot as currentPin } from '@/lib/rotation'
 import { weekCss } from '../week-css'
 
-export function WeekStyle({ buildWeek }: { buildWeek: number }) {
+export function WeekStyle({
+  buildWeek,
+  pinnedSlot = currentPin(),
+}: {
+  buildWeek: number
+  pinnedSlot?: number | null
+}) {
+  if (pinnedSlot !== null) {
+    return <style id="week-css">{weekCss(pinnedSlot, ROTATION.length, false)}</style>
+  }
   return (
     <>
       <style id="week-css" suppressHydrationWarning>

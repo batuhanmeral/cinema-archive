@@ -1,5 +1,6 @@
 // Kaynağı baştaki betiğe gömülür; dış kapsamdaki değişkenlere başvurmaz.
-export function weekCss(week: number, count: number): string {
+// Sabitlenmiş perdede "gelecek hafta" notu gösterilmez.
+export function weekCss(week: number, count: number, next = true): string {
   const a = `w${week}`
   const b = `w${(week + 1) % count}`
   const c = `w${(week + 2) % count}`
@@ -10,6 +11,8 @@ export function weekCss(week: number, count: number): string {
     `[data-home-strip=${a}]{order:0}[data-home-strip=${b}]{order:1}` +
     `[data-home-strip=${c}]{order:2}[data-home-strip=${d}]{order:3}` +
     `@media (max-width:767px){[data-home-strip=${c}],[data-home-strip=${d}]{display:none!important}}` +
-    `[data-strip-slot=${a}] [data-note=current],[data-strip-slot=${b}] [data-note=next]{display:inline!important}`
+    `[data-strip-slot=${a}] [data-note=current]` +
+    (next ? `,[data-strip-slot=${b}] [data-note=next]` : '') +
+    '{display:inline!important}'
   )
 }
