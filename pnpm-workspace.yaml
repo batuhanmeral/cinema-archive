@@ -6,5 +6,8 @@ allowBuilds:
 # serve 14.2.6 compression@1.8.1'i sabitliyor; GHSA-vc2v-76pw-4v95 (high) düzeltmesi 1.8.2'de.
 overrides:
   compression: 1.8.2
-  # Pin the fixed cross-spawn version used by ESLint (CVE-2026-137199).
-  cross-spawn@7.0.6: 7.1.0
+  # Pin the fixed cross-spawn version used by ESLint (CVE-2026-137197).
+  cross-spawn@7.0.6: 7.1.2
+  # cheerio 1.2.0 asks for parse5 7, but the fix for CVE-2026-133245 only exists in 8.1.1.
+  parse5@7.3.0: 8.1.1
+  parse5@8.0.1: 8.1.1
