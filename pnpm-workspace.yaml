@@ -11,3 +11,5 @@ overrides:
   # cheerio 1.2.0 asks for parse5 7, but the fix for CVE-2026-133245 only exists in 8.1.1.
   parse5@7.3.0: 8.1.1
   parse5@8.0.1: 8.1.1
+  # Local wrapper around domutils 4.1.2 for CVE-2026-145164; the reason is in its index.js.
+  domutils@3.2.2: file:pipeline/vendor/domutils
