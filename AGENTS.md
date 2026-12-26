@@ -20,10 +20,11 @@ Next.js 16.4.3 (App Router, static export), React 19.3.0, TypeScript 5.9.3, Tail
 
 - Dev: `pnpm dev`
 - Tests: `pnpm test` · one test: `pnpm vitest run <file> -t "<name>"`
+- Build: `pnpm build` also deletes every `__next._full.txt` from `out/`. They are byte-for-byte copies of the page's own `.txt`, the client never requests them, and they add 0.54 GB to each Vercel deployment. `e2e/transitions.spec.ts` fails if a page starts to ask for a missing file.
 - E2E: `pnpm e2e` (serves `out/` via `pnpm serve:out`, so run `pnpm build` first)
 - Lint and types: `pnpm lint` · `pnpm typecheck`
-- Data import (list update; re-reads sources and rewrites `data/movements.json`/`data/collections.json`): `pnpm data:import` (reuses cached responses in `.cache/http` forever) · bypass the cache: `pnpm data:import --fresh`. Not for the monthly refresh.
-- Monthly refresh (keeps membership, slugs and `data/lock.json`; never uses `.cache/http`; writes `data/reports/refresh-report.json`): `pnpm data:refresh`. Runs monthly in `.github/workflows/refresh.yml` and lands as a GitHub App PR with auto-merge.
+- Data import (list update; re-reads sources and rewrites `data/movements.json`/`data/collections.json`): `pnpm data:import` (reuses cached responses in `.cache/http` forever) · bypass the cache: `pnpm data:import --fresh`. Not for the data refresh.
+- Data refresh (keeps membership, slugs and `data/lock.json`; never uses `.cache/http`; writes `data/reports/refresh-report.json`): `pnpm data:refresh`. Started by hand in `.github/workflows/refresh.yml` and lands as a GitHub App PR with auto-merge.
 - Smoke check of a deployment: `SMOKE_URL=https://sinemaarsivi.com pnpm exec playwright test e2e/smoke.spec.ts --project=desktop`.
 - Env: copy `.env.example` to `.env.local`; validated in `src/lib/env.ts` (site) and `pipeline/env.ts` (import).
 

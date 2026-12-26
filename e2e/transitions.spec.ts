@@ -241,3 +241,30 @@ test.describe('with reduced motion', () => {
     expect((await animations.read()).filter(({ duration }) => duration !== 0)).toEqual([])
   })
 })
+
+// `pnpm build` deletes the duplicate __next._full.txt files. This fails if a Next.js upgrade
+// starts to request them, or if any other prefetched page data is missing from out/.
+test('client navigation finds all of its page data', async ({ page }) => {
+  const found: string[] = []
+  const missing: string[] = []
+  page.on('response', (response) => {
+    const { pathname } = new URL(response.url())
+    if (!pathname.endsWith('.txt')) return
+    if (response.ok()) found.push(pathname)
+    else missing.push(`${response.status()} ${pathname}`)
+  })
+
+  await page.goto(`/film/${stalker}`)
+  const person = page.locator('main a[href^="/person/"]').first()
+  await person.scrollIntoViewIfNeeded()
+  await person.click()
+  await page.waitForURL('**/person/**')
+  const film = page.locator('main a[href^="/film/"]').first()
+  await film.scrollIntoViewIfNeeded()
+  await film.click()
+  await page.waitForURL('**/film/**')
+  await page.waitForLoadState('networkidle')
+
+  expect(found).not.toEqual([])
+  expect(missing).toEqual([])
+})
