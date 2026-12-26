@@ -1,12 +1,9 @@
-# Aylık veri yenilemesi (ADR-005): yayındaki filmlerin TMDB ve Wikidata verisi tazelenir, üyelik
+# Elle başlatılan veri yenilemesi (ADR-005): yayındaki filmlerin TMDB ve Wikidata verisi tazelenir, üyelik
 # değişmez. Doğrulanan veri GitHub App jetonuyla açılan bir PR'la gelir; PR'ın zorunlu kontrolleri
 # geçince otomatik birleşir. Hata olursa canlı site olduğu gibi kalır ve bir issue açılır.
 name: Data refresh
 
 on:
-  schedule:
-    # Her ayın 1'i 03:00 UTC (İstanbul 06:00)
-    - cron: '0 3 1 * *'
   workflow_dispatch:
 
 permissions: {}
