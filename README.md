@@ -1,6 +1,6 @@
 # Sinema Arşivi
 
-A digital archive of more than 3,000 cult films, in Turkish and English: [sinemaarsivi.com](https://sinemaarsivi.com).
+Browse more than 3,000 cult films in Turkish and English at [sinemaarsivi.com](https://sinemaarsivi.com).
 
 ![Home page: Hong Kong New Wave on a full-screen hero, with one of its films, its summary and a counter](.github/readme/home.webp)
 
